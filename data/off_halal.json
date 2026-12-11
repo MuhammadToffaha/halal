@@ -1,59 +1,69 @@
 {
-"updated": "2026-10-21",
+"updated": "2026-12-11",
 "_help": "AUTO-GENERATED weekly from Open Food Facts / Open Beauty Facts (products sold in Germany with a halal label). Do not edit — put your own corrections in products.json (it wins).",
 "stats": {
-"total": 635,
+"total": 1022,
 "by_source": {
-"Open Food Facts": 635,
+"Open Food Facts": 1000,
 "Open Beauty Facts": 0
 },
 "by_store": {
-"Carrefour": 28,
-"EDEKA": 25,
-"REWE": 22,
-"Delhaize": 17,
-"Kaufland": 16,
-"Amazon": 13,
-"Colruyt": 12,
-"Auchan": 11,
-"Coop": 10,
-"Match": 10,
-"Magasins U": 9,
-"Woolworths": 9,
-"Netto": 9,
-"carrefour.fr": 8,
-"Jumbo": 7
+"Edeka": 37,
+"Carrefour": 33,
+"Rewe": 24,
+"Delhaize": 24,
+"Jumbo": 21,
+"Kaufland": 19,
+"Colruyt": 16,
+"Woolworths": 15,
+"Amazon": 15,
+"Netto": 15,
+"Coles": 15,
+"Auchan": 14,
+"Coop": 14,
+"Cora": 13,
+"Ah": 13
 }
 },
 "products": [
 {
-"barcode": "8693273018012",
+"barcode": "4003573488509",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8693273018012",
+"url": "https://world.openfoodfacts.org/product/4003573488509",
 "stores": ""
 },
 {
-"barcode": "0016212977573",
+"barcode": "4260059989053",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/0016212977573",
+"url": "https://world.openfoodfacts.org/product/4260059989053",
+"stores": "Spar"
+},
+{
+"barcode": "4040357002704",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4040357002704",
 "stores": ""
 },
 {
-"barcode": "7258894000009",
+"barcode": "5712876354600",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/7258894000009",
+"url": "https://world.openfoodfacts.org/product/5712876354600",
 "stores": ""
 },
 {
@@ -67,6 +77,36 @@
 "stores": ""
 },
 {
+"barcode": "7350057070017",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7350057070017",
+"stores": ""
+},
+{
+"barcode": "8693273018012",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8693273018012",
+"stores": ""
+},
+{
+"barcode": "4260235834030",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260235834030",
+"stores": ""
+},
+{
 "barcode": "4040357158074",
 "name": "",
 "brand": "",
@@ -77,13 +117,63 @@
 "stores": ""
 },
 {
-"barcode": "5060045051011",
+"barcode": "0898096051132",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/5060045051011",
+"url": "https://world.openfoodfacts.org/product/0898096051132",
+"stores": ""
+},
+{
+"barcode": "0016212977573",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0016212977573",
+"stores": ""
+},
+{
+"barcode": "03674161",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/03674161",
+"stores": ""
+},
+{
+"barcode": "0618455522215",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0618455522215",
+"stores": ""
+},
+{
+"barcode": "0907089300123",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0907089300123",
+"stores": ""
+},
+{
+"barcode": "7891515616120",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7891515616120",
 "stores": ""
 },
 {
@@ -107,33 +197,23 @@
 "stores": ""
 },
 {
-"barcode": "7891515616120",
+"barcode": "5060045051011",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/7891515616120",
+"url": "https://world.openfoodfacts.org/product/5060045051011",
 "stores": ""
 },
 {
-"barcode": "4260235834030",
+"barcode": "4260701191667",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260235834030",
-"stores": ""
-},
-{
-"barcode": "03674161",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/03674161",
+"url": "https://world.openfoodfacts.org/product/4260701191667",
 "stores": ""
 },
 {
@@ -147,23 +227,13 @@
 "stores": ""
 },
 {
-"barcode": "7350057070017",
+"barcode": "8600104007459",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/7350057070017",
-"stores": ""
-},
-{
-"barcode": "8713305817519",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8713305817519",
+"url": "https://world.openfoodfacts.org/product/8600104007459",
 "stores": ""
 },
 {
@@ -187,53 +257,73 @@
 "stores": ""
 },
 {
-"barcode": "8600104007459",
+"barcode": "7258894000009",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8600104007459",
+"url": "https://world.openfoodfacts.org/product/7258894000009",
 "stores": ""
 },
 {
-"barcode": "0907089300123",
+"barcode": "8690804378393",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/0907089300123",
+"url": "https://world.openfoodfacts.org/product/8690804378393",
 "stores": ""
 },
 {
-"barcode": "0898096051132",
+"barcode": "5901122272014",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/0898096051132",
+"url": "https://world.openfoodfacts.org/product/5901122272014",
 "stores": ""
 },
 {
-"barcode": "4260701191667",
+"barcode": "8720648759932",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260701191667",
+"url": "https://world.openfoodfacts.org/product/8720648759932",
 "stores": ""
 },
 {
-"barcode": "8690547101210",
+"barcode": "8711659038765",
 "name": "",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8690547101210",
+"url": "https://world.openfoodfacts.org/product/8711659038765",
+"stores": ""
+},
+{
+"barcode": "4170000006497",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4170000006497",
+"stores": ""
+},
+{
+"barcode": "8438001616555",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8438001616555",
 "stores": ""
 },
 {
@@ -254,6 +344,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4026279971182",
+"stores": ""
+},
+{
+"barcode": "4260193515293",
+"name": "360193515293",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260193515293",
 "stores": ""
 },
 {
@@ -337,6 +437,16 @@
 "stores": ""
 },
 {
+"barcode": "5407003034844",
+"name": "Big Jeff",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5407003034844",
+"stores": ""
+},
+{
 "barcode": "4251564101306",
 "name": "Bio Dattelsirup",
 "brand": "",
@@ -357,13 +467,23 @@
 "stores": ""
 },
 {
-"barcode": "4019467488302",
-"name": "Charly s",
+"barcode": "0032894011107",
+"name": "California garden hummus tahina ready to eat",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4019467488302",
+"url": "https://world.openfoodfacts.org/product/0032894011107",
+"stores": ""
+},
+{
+"barcode": "4026279974701",
+"name": "Chicken Pops",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279974701",
 "stores": ""
 },
 {
@@ -447,6 +567,16 @@
 "stores": ""
 },
 {
+"barcode": "8934777201181",
+"name": "Farine de Riz",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8934777201181",
+"stores": ""
+},
+{
 "barcode": "8711135571410",
 "name": "Fleischerzeugis aus Huhn Rindgescmak",
 "brand": "",
@@ -467,16 +597,6 @@
 "stores": ""
 },
 {
-"barcode": "4026279977207",
-"name": "Frikandeln",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4026279977207",
-"stores": ""
-},
-{
 "barcode": "4027394007534",
 "name": "Fulya Dilimli Tavuk Göğsü",
 "brand": "",
@@ -484,6 +604,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4027394007534",
+"stores": ""
+},
+{
+"barcode": "4589479572028",
+"name": "Funwari Kaoru Baumkuchen Plain",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4589479572028",
 "stores": ""
 },
 {
@@ -547,23 +677,23 @@
 "stores": ""
 },
 {
-"barcode": "8001408875216",
-"name": "Grana kinara",
+"barcode": "8719979201692",
+"name": "Golden Rolls cripsy Salted Caramel",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8001408875216",
+"url": "https://world.openfoodfacts.org/product/8719979201692",
 "stores": ""
 },
 {
-"barcode": "8684097390552",
-"name": "guma",
+"barcode": "6291007906103",
+"name": "Good day cashew",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8684097390552",
+"url": "https://world.openfoodfacts.org/product/6291007906103",
 "stores": ""
 },
 {
@@ -574,6 +704,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8684097390583",
+"stores": ""
+},
+{
+"barcode": "8684097390552",
+"name": "guma",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8684097390552",
 "stores": ""
 },
 {
@@ -617,13 +757,23 @@
 "stores": ""
 },
 {
-"barcode": "8807354215683",
-"name": "Honey Butter almond",
+"barcode": "9556019003828",
+"name": "Horlick original 900g",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8807354215683",
+"url": "https://world.openfoodfacts.org/product/9556019003828",
+"stores": ""
+},
+{
+"barcode": "4002823011306",
+"name": "Hähnchen",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002823011306",
 "stores": ""
 },
 {
@@ -707,23 +857,13 @@
 "stores": ""
 },
 {
-"barcode": "4260127932028",
-"name": "Kayseri Pastirma",
+"barcode": "4260193518218",
+"name": "Jumbo sade Sosis 1kg",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260127932028",
-"stores": ""
-},
-{
-"barcode": "4026279970000",
-"name": "Kebab",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4026279970000",
+"url": "https://world.openfoodfacts.org/product/4260193518218",
 "stores": ""
 },
 {
@@ -737,6 +877,16 @@
 "stores": ""
 },
 {
+"barcode": "8809275380693",
+"name": "Kimnori Chili",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8809275380693",
+"stores": ""
+},
+{
 "barcode": "4260643940262",
 "name": "Kirsche Ayran",
 "brand": "",
@@ -744,6 +894,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260643940262",
+"stores": ""
+},
+{
+"barcode": "4260688126539",
+"name": "Knoblauchwurst",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260688126539",
+"stores": ""
+},
+{
+"barcode": "8996001340325",
+"name": "Kopiko 3 in 1",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8996001340325",
 "stores": ""
 },
 {
@@ -797,16 +967,6 @@
 "stores": ""
 },
 {
-"barcode": "8693730020886",
-"name": "Lavas-Köy ekmegi",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8693730020886",
-"stores": ""
-},
-{
 "barcode": "4260061221202",
 "name": "Manga Sigir Sosis",
 "brand": "",
@@ -814,6 +974,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260061221202",
+"stores": ""
+},
+{
+"barcode": "4260613230027",
+"name": "Manuka Honig",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260613230027",
 "stores": ""
 },
 {
@@ -877,6 +1047,16 @@
 "stores": ""
 },
 {
+"barcode": "8809713911434",
+"name": "OKF black coffe",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8809713911434",
+"stores": ""
+},
+{
 "barcode": "2237616004797",
 "name": "Panierter Geflügelbratling",
 "brand": "",
@@ -897,6 +1077,16 @@
 "stores": ""
 },
 {
+"barcode": "4012012005504",
+"name": "Pastirma",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4012012005504",
+"stores": ""
+},
+{
 "barcode": "4050164054254",
 "name": "Pastirma",
 "brand": "",
@@ -907,13 +1097,13 @@
 "stores": ""
 },
 {
-"barcode": "4012012005504",
-"name": "Pastirma",
+"barcode": "6972007904381",
+"name": "Pelleing gummies",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4012012005504",
+"url": "https://world.openfoodfacts.org/product/6972007904381",
 "stores": ""
 },
 {
@@ -947,13 +1137,13 @@
 "stores": ""
 },
 {
-"barcode": "0089686386219",
-"name": "Racik bumbu tumis",
+"barcode": "4251837800813",
+"name": "ras el hanout",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/0089686386219",
+"url": "https://world.openfoodfacts.org/product/4251837800813",
 "stores": ""
 },
 {
@@ -964,26 +1154,6 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4251180203972",
-"stores": ""
-},
-{
-"barcode": "4022705028680",
-"name": "Rindswurst",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4022705028680",
-"stores": ""
-},
-{
-"barcode": "4260193515293",
-"name": "Saucisse etli hindi",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4260193515293",
 "stores": ""
 },
 {
@@ -1007,23 +1177,43 @@
 "stores": ""
 },
 {
-"barcode": "8719325004434",
-"name": "Seren Sucuk",
+"barcode": "4022813381691",
+"name": "Simple pops",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8719325004434",
+"url": "https://world.openfoodfacts.org/product/4022813381691",
 "stores": ""
 },
 {
-"barcode": "5904277721482",
-"name": "Sucuk",
+"barcode": "6938957111231",
+"name": "Spicy chicken noodle",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/5904277721482",
+"url": "https://world.openfoodfacts.org/product/6938957111231",
+"stores": ""
+},
+{
+"barcode": "8710998524168",
+"name": "Sriracha Soße",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8710998524168",
+"stores": ""
+},
+{
+"barcode": "8600104004540",
+"name": "Strudle",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8600104004540",
 "stores": ""
 },
 {
@@ -1037,6 +1227,16 @@
 "stores": ""
 },
 {
+"barcode": "5904277721482",
+"name": "Sucuk",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5904277721482",
+"stores": ""
+},
+{
 "barcode": "3858890203691",
 "name": "Sudzuk-Gavrilovic",
 "brand": "",
@@ -1044,6 +1244,46 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3858890203691",
+"stores": ""
+},
+{
+"barcode": "4806514650139",
+"name": "Sweet purple yam spread Ube",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4806514650139",
+"stores": ""
+},
+{
+"barcode": "4250239126828",
+"name": "Syrniki Pure Halal",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4250239126828",
+"stores": ""
+},
+{
+"barcode": "4604975000070",
+"name": "Süßgebäck Tschak Tschak",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4604975000070",
+"stores": ""
+},
+{
+"barcode": "0048753340004",
+"name": "Tandoor Brot",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0048753340004",
 "stores": ""
 },
 {
@@ -1057,6 +1297,16 @@
 "stores": ""
 },
 {
+"barcode": "4027394007565",
+"name": "Tavuk sosis",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394007565",
+"stores": ""
+},
+{
 "barcode": "4050164005973",
 "name": "Tavuk tuna paprika",
 "brand": "",
@@ -1067,13 +1317,13 @@
 "stores": ""
 },
 {
-"barcode": "5310133003782",
-"name": "topsi",
+"barcode": "0618455522017",
+"name": "Thai Sticky Rice Coconut Flavored",
 "brand": "",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/5310133003782",
+"url": "https://world.openfoodfacts.org/product/0618455522017",
 "stores": ""
 },
 {
@@ -1094,6 +1344,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4040357166710",
+"stores": ""
+},
+{
+"barcode": "5412586001299",
+"name": "Truthahnfleisch",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5412586001299",
 "stores": ""
 },
 {
@@ -1127,6 +1387,16 @@
 "stores": ""
 },
 {
+"barcode": "2482004193694",
+"name": "Vintage Chocolate",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/2482004193694",
+"stores": ""
+},
+{
 "barcode": "4250050110471",
 "name": "Virsle",
 "brand": "",
@@ -1137,16 +1407,6 @@
 "stores": ""
 },
 {
-"barcode": "4260195084353",
-"name": "Wassermelone",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4260195084353",
-"stores": ""
-},
-{
 "barcode": "4250018926144",
 "name": "Wassermelone",
 "brand": "",
@@ -1154,6 +1414,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4250018926144",
+"stores": ""
+},
+{
+"barcode": "4260195084353",
+"name": "Wassermelone",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260195084353",
 "stores": ""
 },
 {
@@ -1187,6 +1457,46 @@
 "stores": ""
 },
 {
+"barcode": "5900486111120",
+"name": "پەنیری Tmt",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5900486111120",
+"stores": ""
+},
+{
+"barcode": "5900486111144",
+"name": "پەنیری Tmt",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5900486111144",
+"stores": ""
+},
+{
+"barcode": "5900486111168",
+"name": "پەنیری Tmt",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5900486111168",
+"stores": ""
+},
+{
+"barcode": "5425600102353",
+"name": "Sau'cee Yammie-Sauce - Curry & Zwiebel",
+"brand": "Action",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5425600102353",
+"stores": "Action"
+},
+{
 "barcode": "4019467486896",
 "name": "Hot dog halal",
 "brand": "Adalya",
@@ -1205,6 +1515,26 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5412514936129",
 "stores": ""
+},
+{
+"barcode": "5319990708120",
+"name": "Pashtetë",
+"brand": "Adelina Gross",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5319990708120",
+"stores": "Oliven Eksotisk Mat"
+},
+{
+"barcode": "4270004930528",
+"name": "AGMA Energy Drink with natural caffein",
+"brand": "AGMA",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4270004930528",
+"stores": "Https://Www.Amazon.De/Dp/B0Ghzc5453, Https://Www.Tiktok.Com/@Agma4U, Www.Agma4U.Com"
 },
 {
 "barcode": "44081010921000800",
@@ -1237,6 +1567,36 @@
 "stores": ""
 },
 {
+"barcode": "8719497604562",
+"name": "Cevapcici",
+"brand": "Aknur",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8719497604562",
+"stores": ""
+},
+{
+"barcode": "8718347231729",
+"name": "Tavuk Burger",
+"brand": "Aknur",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8718347231729",
+"stores": ""
+},
+{
+"barcode": "5425004521040",
+"name": "chicken Nuggets",
+"brand": "Aktie",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5425004521040",
+"stores": ""
+},
+{
 "barcode": "8718185865933",
 "name": "Libanese brood",
 "brand": "Al baraka",
@@ -1247,14 +1607,34 @@
 "stores": ""
 },
 {
+"barcode": "6297000361321",
+"name": "DATE SYRUP",
+"brand": "Al Barakah Dates",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6297000361321",
+"stores": "Woolworths"
+},
+{
 "barcode": "4018342155766",
-"name": "Mini sosis",
+"name": "Aladin Mini sosis 400gr",
 "brand": "Aladin",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4018342155766",
 "stores": ""
+},
+{
+"barcode": "4800575120303",
+"name": "Classic Sweetened Condensed Filled Milk",
+"brand": "Alaska",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4800575120303",
+"stores": "S&R"
 },
 {
 "barcode": "20412074",
@@ -1268,7 +1648,7 @@
 },
 {
 "barcode": "8805957017345",
-"name": "Udon Hot Spicy",
+"name": "Udon Nudelsuppe",
 "brand": "All Groo",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
@@ -1287,6 +1667,16 @@
 "stores": ""
 },
 {
+"barcode": "7312930010787",
+"name": "Daim Schokoladen-Torte",
+"brand": "Almondy",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7312930010787",
+"stores": "Lidl"
+},
+{
 "barcode": "7312930004755",
 "name": "Milka Schokoladen & Haselnuss torte",
 "brand": "Almondy",
@@ -1297,6 +1687,26 @@
 "stores": ""
 },
 {
+"barcode": "4003573289021",
+"name": "AloeVera Gel",
+"brand": "AloVera",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4003573289021",
+"stores": ""
+},
+{
+"barcode": "8682354006147",
+"name": "Dubai Schokolade",
+"brand": "Alyan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8682354006147",
+"stores": "Aldi, Alteza"
+},
+{
 "barcode": "8008714001216",
 "name": "Afredo's Kartoffelchips mit Trüffelgeschmack",
 "brand": "Amica Chips",
@@ -1304,7 +1714,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8008714001216",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "5010928050013",
@@ -1319,7 +1729,7 @@
 {
 "barcode": "0078024311204",
 "name": "Sesam öl",
-"brand": "Amoy",
+"brand": "AMOY",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -1334,7 +1744,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4892773231202",
-"stores": "GoAsia, Asia Läden"
+"stores": "Asia Läden, Goasia"
 },
 {
 "barcode": "4841857000159",
@@ -1354,6 +1764,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4841857000166",
+"stores": ""
+},
+{
+"barcode": "5056555209813",
+"name": "Beef XP",
+"brand": "Applied nutrition",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5056555209813",
+"stores": ""
+},
+{
+"barcode": "5056555207369",
+"name": "Creatine Gummies",
+"brand": "Applied Nutrition",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5056555207369",
 "stores": ""
 },
 {
@@ -1399,12 +1829,42 @@
 {
 "barcode": "3838975566576",
 "name": "Huhn Halal",
-"brand": "Argeta",
+"brand": "ARGETA",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3838975566576",
-"stores": "REWE"
+"stores": "Jumbo"
+},
+{
+"barcode": "5202390015885",
+"name": "Tranches saveur Cheddar",
+"brand": "ARIVIA FOOD LIMITED LIABILITY COMPANY",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5202390015885",
+"stores": "Amazon, Carrefour, Carrefour Trifontaine, Colruyt, Cora, Delhaize"
+},
+{
+"barcode": "5202390015878",
+"name": "Violife 100% vegan original flavour slices",
+"brand": "ARIVIA FOOD LIMITED LIABILITY COMPANY",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5202390015878",
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
+},
+{
+"barcode": "5711953068881",
+"name": "Protein Chocolate Flavoured Milk Drink",
+"brand": "Arla PROTEIN",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5711953068881",
+"stores": "City Gross, Edeka, Føtex, Rema 1000, Superbrugsen, Willys"
 },
 {
 "barcode": "8005709204959",
@@ -1434,7 +1894,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0737069792637",
-"stores": "www.arnetica.com"
+"stores": "Www.Arnetica.Com"
 },
 {
 "barcode": "4260024450281",
@@ -1447,14 +1907,14 @@
 "stores": ""
 },
 {
-"barcode": "8851613106106",
-"name": "Kokosmilch",
+"barcode": "8851613101392",
+"name": "Coconut Milk",
 "brand": "Aroy-D",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8851613106106",
-"stores": "REWE"
+"url": "https://world.openfoodfacts.org/product/8851613101392",
+"stores": "Willy:S, Big C, Makro, Tesco Lotus"
 },
 {
 "barcode": "8851613101378",
@@ -1464,7 +1924,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8851613101378",
-"stores": "Kochhaus, supermarché asiatique indépendant, Amazon"
+"stores": "Amazon, Kochhaus, Supermarché Asiatique Indépendant"
 },
 {
 "barcode": "8851613003344",
@@ -1474,7 +1934,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8851613003344",
-"stores": ""
+"stores": "Billa"
+},
+{
+"barcode": "8851613106106",
+"name": "Small Coconut Milk",
+"brand": "Aroy-D",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8851613106106",
+"stores": "Rewe"
 },
 {
 "barcode": "0016229909819",
@@ -1484,7 +1954,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0016229909819",
-"stores": "supermarché asiatique indépendant, tang frères"
+"stores": "Supermarché Asiatique Indépendant, Tang Frères"
 },
 {
 "barcode": "5285002190590",
@@ -1527,6 +1997,26 @@
 "stores": ""
 },
 {
+"barcode": "8901552023450",
+"name": "Chana Pulao",
+"brand": "Ashoka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8901552023450",
+"stores": "Nisa"
+},
+{
+"barcode": "8901552011617",
+"name": "Onion paratha",
+"brand": "Ashoka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8901552011617",
+"stores": ""
+},
+{
 "barcode": "8901552021371",
 "name": "Palak Paneer (Tofu)",
 "brand": "Ashoka",
@@ -1544,7 +2034,27 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8901552005074",
-"stores": "Orient Store, Nisa"
+"stores": "Nisa, Orient Store"
+},
+{
+"barcode": "4031446820453",
+"name": "Krupuk",
+"brand": "ASIA",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4031446820453",
+"stores": "Netto"
+},
+{
+"barcode": "4045198908024",
+"name": "Dimsum shrimp",
+"brand": "Asian food",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4045198908024",
+"stores": ""
 },
 {
 "barcode": "8886390201027",
@@ -1554,7 +2064,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8886390201027",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "8886390203120",
@@ -1574,7 +2084,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8886390204011",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "8886390204035",
@@ -1594,7 +2104,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630691",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Jumbo, Leclarc"
 },
 {
 "barcode": "8053904630707",
@@ -1604,7 +2114,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630707",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Edeka, Esselunga"
 },
 {
 "barcode": "8053904630714",
@@ -1614,7 +2124,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630714",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Edeka, Esselunga"
 },
 {
 "barcode": "4260375090129",
@@ -1637,6 +2147,26 @@
 "stores": "Monoprix, G20, carrefour.fr, Intermarché"
 },
 {
+"barcode": "20310639",
+"name": "MELANGE DECRACKERS ASIA 250 g",
+"brand": "Baker & Patissier",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/20310639",
+"stores": ""
+},
+{
+"barcode": "8690804027703",
+"name": "Pâte Feuilletée -",
+"brand": "Baktat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690804027703",
+"stores": ""
+},
+{
 "barcode": "4040328033423",
 "name": "Saucisson de volaille halal",
 "brand": "Baktat",
@@ -1644,7 +2174,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4040328033423",
-"stores": "Epicerie, carrefour.fr"
+"stores": "Epicerie, Carrefour.Fr"
 },
 {
 "barcode": "4040328002382",
@@ -1662,9 +2192,19 @@
 "brand": "Baktatsuntat",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
-"note": "Certifier: halalcontrole extra kalite",
+"note": "",
 "url": "https://world.openfoodfacts.org/product/4040328040575",
-"stores": "Carrefour  carrefour.fr"
+"stores": "Carrefour  Carrefour.Fr"
+},
+{
+"barcode": "8681212008996",
+"name": "Bulgur",
+"brand": "Baladna",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8681212008996",
+"stores": ""
 },
 {
 "barcode": "8681506266736",
@@ -1684,6 +2224,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8681506260628",
+"stores": ""
+},
+{
+"barcode": "8995899980095",
+"name": "Wonton noodles",
+"brand": "Bali Bulan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8995899980095",
 "stores": ""
 },
 {
@@ -1744,7 +2294,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8600043000023",
-"stores": "Maxi, Idea"
+"stores": "Idea, Maxi"
 },
 {
 "barcode": "8600043022445",
@@ -1767,6 +2317,16 @@
 "stores": "Go Asia Supermarkt"
 },
 {
+"barcode": "8992735248654",
+"name": "Tom Yum Spice Mix",
+"brand": "bamboe Asia",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8992735248654",
+"stores": ""
+},
+{
 "barcode": "6260336000974",
 "name": "choco biscuit",
 "brand": "baraka",
@@ -1777,14 +2337,124 @@
 "stores": ""
 },
 {
-"barcode": "8076800195057",
-"name": "Spaghetti",
-"brand": "BARILLA NORGE AS",
+"barcode": "8076802085981",
+"name": "Barilla Fusilli",
+"brand": "Barilla",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
-"note": "Certifier: halal food council of europe",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076802085981",
+"stores": "Coles, Continente, Kaufland, Lidl, Pingo Doce"
+},
+{
+"barcode": "8076802085738",
+"name": "Barilla Penne Rigate Nº73",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076802085738",
+"stores": "Auchan, Coles, Meny, Penny"
+},
+{
+"barcode": "8076800195057",
+"name": "Barilla Spaghetti N°5 500g",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food council of europe, halal quality control",
 "url": "https://world.openfoodfacts.org/product/8076800195057",
-"stores": "Hyper U, Casino, Я Любимый, Intermarché, Magasins U, Woolworths"
+"stores": "Coles, Jumbo, Picnic"
+},
+{
+"barcode": "8076800195033",
+"name": "Barilla Spaghettini",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076800195033",
+"stores": "Carrefour, Coles, Magasins U, Woolworths, Carrefour.Fr"
+},
+{
+"barcode": "8076808150072",
+"name": "Barilla Spaghettoni n.7 Nudeln",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076808150072",
+"stores": "Auchan, Carrefour Fr, Coles, Delhaize, Franprix, Magasins U"
+},
+{
+"barcode": "8076809513456",
+"name": "Basilico",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076809513456",
+"stores": "Bennet, Carrefour, Coles, Coop, Esselunga, Tigros"
+},
+{
+"barcode": "8076800195019",
+"name": "Capellini n.1",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076800195019",
+"stores": "Carrefour, Coles, Coop, Delhaize, Edeka, Franprix"
+},
+{
+"barcode": "8076800195132",
+"name": "Linguine Nº13",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076800195132",
+"stores": "Aldi, Coles, Coop, Hofer, Le Marché Des Corbeaux, Mpreis"
+},
+{
+"barcode": "8076802085899",
+"name": "Rigatoni n.89",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076802085899",
+"stores": "Coles, Delhaize, Woolworths"
+},
+{
+"barcode": "8076809513388",
+"name": "Sauce Arrabbiata",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076809513388",
+"stores": "Coles, Consum, Franprix, K Market, Le Marché Des Corbeaux, Leclerc"
+},
+{
+"barcode": "8076809513692",
+"name": "Tomatensoße Napoletana",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076809513692",
+"stores": "Michus Supermercados, Netto, Carrefour Fr, Coles, Coop, Franprix"
+},
+{
+"barcode": "8690146160236",
+"name": "Bebeto wacky",
+"brand": "Bebeto",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690146160236",
+"stores": ""
 },
 {
 "barcode": "8690146650416",
@@ -1794,6 +2464,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8690146650416",
+"stores": ""
+},
+{
+"barcode": "8690146160144",
+"name": "Wacky sticks",
+"brand": "Bebeto",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690146160144",
+"stores": ""
+},
+{
+"barcode": "8690146160212",
+"name": "Wacky sticks",
+"brand": "Bebeto",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690146160212",
 "stores": ""
 },
 {
@@ -1807,14 +2497,74 @@
 "stores": ""
 },
 {
+"barcode": "8713305817519",
+"name": "",
+"brand": "Becky's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8713305817519",
+"stores": ""
+},
+{
 "barcode": "3073781176940",
 "name": "Kiri",
-"brand": "bel",
+"brand": "Bel",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3073781176940",
 "stores": ""
+},
+{
+"barcode": "8711327371002",
+"name": "Ben & Jerry's Half Baked",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327371002",
+"stores": "Jumbo"
+},
+{
+"barcode": "8711327667020",
+"name": "Bohemian Raspberry Vegan",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327667020",
+"stores": "Jumbo"
+},
+{
+"barcode": "8721274802214",
+"name": "Bookies & Cream Peaces",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8721274802214",
+"stores": "Ah"
+},
+{
+"barcode": "8711327666481",
+"name": "Brookieees & Cream",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/8711327666481",
+"stores": "Coop, Jumbo"
+},
+{
+"barcode": "8711327370708",
+"name": "Chocolate Fudge Brownie",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327370708",
+"stores": "Jumbo"
 },
 {
 "barcode": "8711327386303",
@@ -1824,7 +2574,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8711327386303",
-"stores": "Carrefour market"
+"stores": "Carrefour Market"
 },
 {
 "barcode": "0076840600021",
@@ -1834,7 +2584,47 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0076840600021",
-"stores": "Hyper U, Delhaize"
+"stores": "Delhaize, Hyper U"
+},
+{
+"barcode": "0076840620036",
+"name": "Half Baked",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0076840620036",
+"stores": "Delhaize, Edeka"
+},
+{
+"barcode": "8711327458659",
+"name": "Netflix & Chill'd Non-Dairy Ice Cream",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327458659",
+"stores": "Albert, Globus, Rewe"
+},
+{
+"barcode": "8711327629394",
+"name": "Spectacu-love",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327629394",
+"stores": "Jumbo"
+},
+{
+"barcode": "8711327539396",
+"name": "Sundae Oh My! Banoffee Pie!",
+"brand": "Ben & Jerry's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8711327539396",
+"stores": ""
 },
 {
 "barcode": "8711327613812",
@@ -1847,9 +2637,49 @@
 "stores": "REWE"
 },
 {
+"barcode": "4260045981740",
+"name": "Beslen Chicken Stips",
+"brand": "Beslen",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260045981740",
+"stores": ""
+},
+{
+"barcode": "8684059052719",
+"name": "Schwarze Sonnenblumenkerne mit Taco-Würzung",
+"brand": "besler",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8684059052719",
+"stores": "Alim Markt"
+},
+{
+"barcode": "8699424801267",
+"name": "Kleine scharfe Peperoni",
+"brand": "Beyco",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8699424801267",
+"stores": ""
+},
+{
+"barcode": "8697288521130",
+"name": "Dubai Waffel",
+"brand": "Beyoglu",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8697288521130",
+"stores": ""
+},
+{
 "barcode": "0850004207093",
-"name": "Beyond beef Plant-based Ground",
-"brand": "Beyond Meat",
+"name": "Beyond Beef Plant-Based Ground",
+"brand": "Beyond",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -1857,14 +2687,34 @@
 "stores": ""
 },
 {
+"barcode": "0852629004750",
+"name": "Beyond Sausage Plant-based Links Hot Italian-style Made With Avocado Oil",
+"brand": "Beyond",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0852629004750",
+"stores": ""
+},
+{
 "barcode": "1230000068017",
 "name": "Beyond Burger",
-"brand": "Beyond Meat",
+"brand": "BEYOND BURGER",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/1230000068017",
 "stores": "Kaufland"
+},
+{
+"barcode": "1230000156431",
+"name": "Jalapeno flavour",
+"brand": "Beyond Burger",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/1230000156431",
+"stores": "Jumbo"
 },
 {
 "barcode": "1230000068000",
@@ -1874,7 +2724,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/1230000068000",
-"stores": "Monoprix, Migros"
+"stores": "Jumbo"
 },
 {
 "barcode": "1230000068024",
@@ -1919,12 +2769,12 @@
 {
 "barcode": "1240000005226",
 "name": "Saucisse vegetale",
-"brand": "beyond meat",
+"brand": "Beyond Meat",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/1240000005226",
-"stores": "casino, Kaufland"
+"stores": "Kaufland, Casino"
 },
 {
 "barcode": "8011033008064",
@@ -1934,7 +2784,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8011033008064",
-"stores": "EDEKA"
+"stores": "Edeka"
 },
 {
 "barcode": "8011033010104",
@@ -1947,6 +2797,16 @@
 "stores": ""
 },
 {
+"barcode": "4016337960128",
+"name": "bibigo 비비고 biri beinidd Korean Style Fried Chicken",
+"brand": "Bibigo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4016337960128",
+"stores": "Ah, Auchan, Gigaboks"
+},
+{
 "barcode": "8935297103085",
 "name": "Bulgogi Marinade",
 "brand": "Bibigo",
@@ -1954,7 +2814,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8935297103085",
-"stores": "go asia"
+"stores": "Go Asia"
+},
+{
+"barcode": "0807176706442",
+"name": "CRISPY SEAWEED SNACKS SESAME",
+"brand": "Bibigo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0807176706442",
+"stores": ""
 },
 {
 "barcode": "8801007164366",
@@ -1964,16 +2834,56 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801007164366",
-"stores": "go asia"
+"stores": "Go Asia"
+},
+{
+"barcode": "8801007686257",
+"name": "Korean Seaweed",
+"brand": "Bibigo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801007686257",
+"stores": ""
+},
+{
+"barcode": "0807176706367",
+"name": "Seaweed Snacks Wasabi Flavour",
+"brand": "Bibigo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0807176706367",
+"stores": ""
+},
+{
+"barcode": "8801007997605",
+"name": "Sliced Kimchi",
+"brand": "Bibigo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801007997605",
+"stores": "Edeka"
 },
 {
 "barcode": "8801007814773",
 "name": "Sesamöl geröstet",
-"brand": "BibigoCheiljedang",
+"brand": "Bibigo Cheiljedang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801007814773",
+"stores": ""
+},
+{
+"barcode": "3760344350847",
+"name": "Buldak",
+"brand": "Bibimmyeon",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3760344350847",
 "stores": ""
 },
 {
@@ -1987,6 +2897,16 @@
 "stores": ""
 },
 {
+"barcode": "8680474940761",
+"name": "Pistazien-Teigfäden-Creme Dubai-Style",
+"brand": "Bind Chocolate",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8680474940761",
+"stores": "Aldi, Aldi Süd"
+},
+{
 "barcode": "8690504644866",
 "name": "Rindersuppenwürfel",
 "brand": "Bizim",
@@ -1997,14 +2917,24 @@
 "stores": ""
 },
 {
+"barcode": "4009286154700",
+"name": "Steak Pfanne",
+"brand": "Block House",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4009286154700",
+"stores": ""
+},
+{
 "barcode": "8854404000225",
 "name": "Thai Gelbe Currypaste",
-"brand": "BLUE ELEPHANT",
+"brand": "Blue Elephant",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8854404000225",
-"stores": ""
+"stores": "Spar"
 },
 {
 "barcode": "4250350532324",
@@ -2017,6 +2947,16 @@
 "stores": ""
 },
 {
+"barcode": "8684568301995",
+"name": "Dubai Chocolate",
+"brand": "Bolci",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8684568301995",
+"stores": ""
+},
+{
 "barcode": "8684568300967",
 "name": "Dubai Chocolate",
 "brand": "Bolçi",
@@ -2024,7 +2964,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8684568300967",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "4400191061518",
@@ -2047,8 +2987,48 @@
 "stores": ""
 },
 {
+"barcode": "5056086501318",
+"name": "SuperSourHardCandy",
+"brand": "BrainBlasterz",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5056086501318",
+"stores": ""
+},
+{
+"barcode": "00000602",
+"name": "Gran Duque de Alba (Jerez)",
+"brand": "Brandy",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/00000602",
+"stores": ""
+},
+{
+"barcode": "8801073142312",
+"name": "15001217 Carbonara Buldak Spicy Ramen",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073142312",
+"stores": "Oliven Eksotisk Mat, Woolworths, Supermarket"
+},
+{
+"barcode": "8801073113404",
+"name": "Artificial Spicy Chicken Flavor Curry",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073113404",
+"stores": "Tain Kim Heng"
+},
+{
 "barcode": "8801073144484",
-"name": "Buldak Carbonara Flavour Hot Chicken Flavour Ramen",
+"name": "Buldak Carbonara Flavour Hot Chicken Flavour Ramen carbonara flavour",
 "brand": "Buldak",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
@@ -2057,24 +3037,64 @@
 "stores": "Malina, Mango Supermarked"
 },
 {
-"barcode": "8801073113381",
-"name": "Hot Chicken Flavor Ramen Stew Type",
-"brand": "Buldak",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "Certifier: korea muslim federation halal committee",
-"url": "https://world.openfoodfacts.org/product/8801073113381",
-"stores": ""
-},
-{
-"barcode": "8801073116467",
-"name": "Hot Chicken Flavour Ramen Carbonara",
+"barcode": "8801073113312",
+"name": "Buldak Cheese Hot Chicken Flavor Ramen",
 "brand": "Buldak",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801073116467",
-"stores": "Malina"
+"url": "https://world.openfoodfacts.org/product/8801073113312",
+"stores": "Auchan"
+},
+{
+"barcode": "8801073411395",
+"name": "Buldak Hot Sauce 2x Spicy",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073411395",
+"stores": ""
+},
+{
+"barcode": "8801073113381",
+"name": "Hot Chicken Flavor Ramen Pasta",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073113381",
+"stores": ""
+},
+{
+"barcode": "8801073211216",
+"name": "Samyang 2x Spicy Hot Chicken Flavor Ramen",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073211216",
+"stores": "Woolworths"
+},
+{
+"barcode": "8801073143777",
+"name": "Samyang buldak habanero lime ramen",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073143777",
+"stores": "Mango Supermarked"
+},
+{
+"barcode": "8801073211667",
+"name": "Samyyang Buldak spicy Ramen hot chicken glavor",
+"brand": "Buldak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073211667",
+"stores": "Nah Und Frisch, Rewe"
 },
 {
 "barcode": "4036577913197",
@@ -2097,13 +3117,33 @@
 "stores": ""
 },
 {
-"barcode": "0032894011107",
-"name": "Homos Tahina Dip",
-"brand": "California Garden",
+"barcode": "7896295383989",
+"name": "Chickenbreast",
+"brand": "C.vale",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/0032894011107",
+"url": "https://world.openfoodfacts.org/product/7896295383989",
+"stores": ""
+},
+{
+"barcode": "5410522513257",
+"name": "Dark Callets 811",
+"brand": "Callebaut",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food council of europe",
+"url": "https://world.openfoodfacts.org/product/5410522513257",
+"stores": "Colruyt"
+},
+{
+"barcode": "6006507005757",
+"name": "RUB caribbean jerk seasoning",
+"brand": "Cape Herb & Spice",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6006507005757",
 "stores": ""
 },
 {
@@ -2127,6 +3167,16 @@
 "stores": ""
 },
 {
+"barcode": "4037719068539",
+"name": "Double Fruit Drops",
+"brand": "Cavendish & Harvey",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037719068539",
+"stores": "Noz"
+},
+{
 "barcode": "8690105000429",
 "name": "Caykur Gray Tea",
 "brand": "Caykur",
@@ -2147,6 +3197,56 @@
 "stores": ""
 },
 {
+"barcode": "4019467487701",
+"name": "Geflügel Bierschinken",
+"brand": "Charley’s Chicken",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal quality control",
+"url": "https://world.openfoodfacts.org/product/4019467487701",
+"stores": "Kaufland"
+},
+{
+"barcode": "4019467428995",
+"name": "Hähnchenbrustfilet - Classic",
+"brand": "Charly's Chicken",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467428995",
+"stores": ""
+},
+{
+"barcode": "4019467488302",
+"name": "GEFLÜGEL Mortadella Paprica",
+"brand": "Charly‘s Chicken",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467488302",
+"stores": "Kaufland"
+},
+{
+"barcode": "8858306003490",
+"name": "Jasminreis",
+"brand": "ChiaMeng",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8858306003490",
+"stores": ""
+},
+{
+"barcode": "6917541780213",
+"name": "Coconut",
+"brand": "Chunguang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food council of europe",
+"url": "https://world.openfoodfacts.org/product/6917541780213",
+"stores": ""
+},
+{
 "barcode": "5901549802269",
 "name": "Tortilla",
 "brand": "Ciloglu",
@@ -2154,6 +3254,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5901549802269",
+"stores": ""
+},
+{
+"barcode": "8004275058775",
+"name": "olio extravergine d'oliva",
+"brand": "Cirio",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8004275058775",
 "stores": ""
 },
 {
@@ -2168,12 +3278,22 @@
 },
 {
 "barcode": "8717953127471",
-"name": "RawRice",
+"name": "Raw Rice",
 "brand": "Clean Foods",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8717953127471",
+"stores": ""
+},
+{
+"barcode": "0066200912734",
+"name": "Montreal Chicken seasoning",
+"brand": "club house",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0066200912734",
 "stores": ""
 },
 {
@@ -2184,7 +3304,67 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/9556437002403",
-"stores": "asian food lovers, Tesco"
+"stores": "Tesco, Asian Food Lovers"
+},
+{
+"barcode": "0197644224241",
+"name": "Peeling Gummy Grape",
+"brand": "Cokoc",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0197644224241",
+"stores": ""
+},
+{
+"barcode": "6972007903605",
+"name": "Peeling Lychee",
+"brand": "Cokoc",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6972007903605",
+"stores": ""
+},
+{
+"barcode": "0851026007043",
+"name": "Roadted Chestnuts",
+"brand": "continental Gourmet",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0851026007043",
+"stores": ""
+},
+{
+"barcode": "7613356113770",
+"name": "Lychees",
+"brand": "Coop",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7613356113770",
+"stores": ""
+},
+{
+"barcode": "4006952003072",
+"name": "Choco Kränze Classic",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952003072",
+"stores": ""
+},
+{
+"barcode": "4006952003027",
+"name": "Eierplätzchen",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952003027",
+"stores": "Edeka, Netto Md"
 },
 {
 "barcode": "4006952008114",
@@ -2194,7 +3374,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4006952008114",
-"stores": "Netto"
+"stores": "Netto Marken Discount"
+},
+{
+"barcode": "4006952007063",
+"name": "Gewürz-Spekulatius",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952007063",
+"stores": ""
 },
 {
 "barcode": "4006952007940",
@@ -2212,13 +3402,43 @@
 "brand": "Coppenrath",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
-"note": "Certifier: halal certification service",
+"note": "",
 "url": "https://world.openfoodfacts.org/product/4006952007049",
-"stores": "EDEKA"
+"stores": "Edeka"
+},
+{
+"barcode": "4006952008190",
+"name": "Toledo Feingebäck",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952008190",
+"stores": ""
+},
+{
+"barcode": "4006952006974",
+"name": "Zuckerfrei Kokos Cookies",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952006974",
+"stores": ""
+},
+{
+"barcode": "4006952006943",
+"name": "zuckerfrei Wiener Sandringe",
+"brand": "Coppenrath",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952006943",
+"stores": ""
 },
 {
 "barcode": "4099200433554",
-"name": "Macinato di manzo",
+"name": "Rindfleisch halal",
 "brand": "Country Best",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
@@ -2247,6 +3467,26 @@
 "stores": "Magasins U, Kaufland"
 },
 {
+"barcode": "3800220283484",
+"name": "Chicken Strips",
+"brand": "Dalya",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3800220283484",
+"stores": ""
+},
+{
+"barcode": "8411500122888",
+"name": "Drawing Smiles",
+"brand": "Damel",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8411500122888",
+"stores": ""
+},
+{
 "barcode": "4011554763057",
 "name": "Putenbratwurst",
 "brand": "Damhus",
@@ -2257,14 +3497,74 @@
 "stores": "Marktkauf"
 },
 {
+"barcode": "8690997136565",
+"name": "Sour Belts Rainbow",
+"brand": "Damla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690997136565",
+"stores": ""
+},
+{
 "barcode": "8850206070084",
-"name": "Sweet Soy Sauce",
+"name": "Sladká sójová omáčka",
 "brand": "Dek Som Boon",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8850206070084",
 "stores": "Tamda"
+},
+{
+"barcode": "8850206060122",
+"name": "Sweet Soy Sauce",
+"brand": "Dek Som Boon",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850206060122",
+"stores": "Tamda"
+},
+{
+"barcode": "8809923470103",
+"name": "Tteokbokki",
+"brand": "Delief",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8809923470103",
+"stores": ""
+},
+{
+"barcode": "4260193512599",
+"name": "Suxhuk prizreni",
+"brand": "Demka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260193512599",
+"stores": ""
+},
+{
+"barcode": "4260193510595",
+"name": "Sohbet Eğri Jumbo Sosis",
+"brand": "Demka GmbH",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260193510595",
+"stores": ""
+},
+{
+"barcode": "8721122750285",
+"name": "Tortillas",
+"brand": "Denner",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8721122750285",
+"stores": ""
 },
 {
 "barcode": "4260193515132",
@@ -2304,6 +3604,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260467591190",
+"stores": ""
+},
+{
+"barcode": "4260193518317",
+"name": "Çıtır sosis",
+"brand": "Destan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260193518317",
+"stores": ""
+},
+{
+"barcode": "6926053802627",
+"name": "Spickzettel Hot Pot Base",
+"brand": "DeZhuang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6926053802627",
 "stores": ""
 },
 {
@@ -2347,6 +3667,16 @@
 "stores": ""
 },
 {
+"barcode": "8003007827344",
+"name": "torchetti",
+"brand": "di bari",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8003007827344",
+"stores": ""
+},
+{
 "barcode": "4001726003944",
 "name": "Zucker",
 "brand": "Diamant",
@@ -2357,9 +3687,19 @@
 "stores": ""
 },
 {
+"barcode": "5906660508908",
+"name": "Diet fettuccine",
+"brand": "Diet Food",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5906660508908",
+"stores": ""
+},
+{
 "barcode": "8600498173419",
 "name": "Tartar sos",
-"brand": "Dijamanz",
+"brand": "Dijamant",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2387,6 +3727,26 @@
 "stores": ""
 },
 {
+"barcode": "4036577906090",
+"name": "Weiße Bohnen, gekocht",
+"brand": "Dilek",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4036577906090",
+"stores": "Bayers, Netto"
+},
+{
+"barcode": "4800092331664",
+"name": "Ding Dong snack mix",
+"brand": "Ding Dong",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4800092331664",
+"stores": "Real Canadian Superstore"
+},
+{
 "barcode": "4262373861503",
 "name": "Mais-Chips Chili-Limette-Style",
 "brand": "DIPPLE",
@@ -2395,6 +3755,46 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4262373861503",
 "stores": ""
+},
+{
+"barcode": "3859893864155",
+"name": "Waffeln mit Kakaocremefüllung",
+"brand": "Divan Garden",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3859893864155",
+"stores": ""
+},
+{
+"barcode": "4032549053441",
+"name": "Adana Kebab Style scharf",
+"brand": "Dogan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4032549053441",
+"stores": ""
+},
+{
+"barcode": "4032549053427",
+"name": "Adana Kebap",
+"brand": "Dogan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4032549053427",
+"stores": ""
+},
+{
+"barcode": "4032549039834",
+"name": "Ayran",
+"brand": "Dogan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4032549039834",
+"stores": "Kaufland"
 },
 {
 "barcode": "8681506011251",
@@ -2407,6 +3807,16 @@
 "stores": "Mango Supermarked"
 },
 {
+"barcode": "5310119003911",
+"name": "Croissant",
+"brand": "Dolce Vita",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5310119003911",
+"stores": ""
+},
+{
 "barcode": "3850104263644",
 "name": "Torten Creme Schoko",
 "brand": "dolcela",
@@ -2414,6 +3824,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3850104263644",
+"stores": ""
+},
+{
+"barcode": "8606033420826",
+"name": "Burek",
+"brand": "Domovina",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8606033420826",
 "stores": ""
 },
 {
@@ -2427,6 +3847,26 @@
 "stores": ""
 },
 {
+"barcode": "6009710723586",
+"name": "GRILLED BARBEQUE FLAVOURED CORN CHIPS",
+"brand": "Doritos",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6009710723586",
+"stores": ""
+},
+{
+"barcode": "8693374243474",
+"name": "bulgur",
+"brand": "doruk",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8693374243474",
+"stores": ""
+},
+{
 "barcode": "5310146002642",
 "name": "Mama's hausgemachter Ajvar",
 "brand": "Dovgan",
@@ -2434,7 +3874,27 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5310146002642",
-"stores": "Woolworths, tegut..."
+"stores": "Woolworths, Tegut..."
+},
+{
+"barcode": "4032549034624",
+"name": "Mici Aus Rindfleisch",
+"brand": "Doğan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4032549034624",
+"stores": ""
+},
+{
+"barcode": "4006952008138",
+"name": "Choco Cookies",
+"brand": "Dr. Oetker Conditorei Coppenrath & Wiese",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4006952008138",
+"stores": "Edeka"
 },
 {
 "barcode": "4270003471572",
@@ -2444,7 +3904,47 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4270003471572",
-"stores": "Marktinn Online shop"
+"stores": "Marktinn Online Shop"
+},
+{
+"barcode": "8934663900372",
+"name": "Instant Reisnudelsuppe mit Hähnchenfleischgeschmack",
+"brand": "DUC-HOA GmbH",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8934663900372",
+"stores": "Kaufland"
+},
+{
+"barcode": "6210241014276",
+"name": "Tomatenpaste",
+"brand": "Durra",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6210241014276",
+"stores": "Mango Supermarked"
+},
+{
+"barcode": "4311501062968",
+"name": "frische fettarme Milch",
+"brand": "Edeka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4311501062968",
+"stores": "Cap Markt, Edeka, Picnic"
+},
+{
+"barcode": "4311501016138",
+"name": "Dürüm",
+"brand": "EDEKA GUT & GÜNSTIG",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4311501016138",
+"stores": ""
 },
 {
 "barcode": "8697407031915",
@@ -2497,6 +3997,16 @@
 "stores": ""
 },
 {
+"barcode": "5949040201044",
+"name": "Elephant Salt",
+"brand": "EL. Elephant",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5949040201044",
+"stores": "Famila"
+},
+{
 "barcode": "0618455522000",
 "name": "Brauner Jasminreis mit konjak",
 "brand": "Elf-Family",
@@ -2528,13 +4038,23 @@
 },
 {
 "barcode": "8690723162301",
-"name": "Original Grün",
+"name": "Uludağ Gazoz",
 "brand": "Erbak-Uludağ",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8690723162301",
-"stores": "Imbiss"
+"stores": "Netto Md"
+},
+{
+"barcode": "4011259042341",
+"name": "Pizza Acili Dilim",
+"brand": "Erciyes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4011259042341",
+"stores": ""
 },
 {
 "barcode": "4011259041306",
@@ -2545,6 +4065,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4011259041306",
 "stores": ""
+},
+{
+"barcode": "6194049100044",
+"name": "ERDEN MARKET GEWÜRZE Le Phare  Cap Bon Harissa Scharfe Gewürzpaste 70g 0.99€ 1kg 7.30€",
+"brand": "ERDEN MARKET GEWÜRZE Le Phare  Cap Bon",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6194049100044",
+"stores": "Jumbo"
 },
 {
 "barcode": "4040328077007",
@@ -2558,12 +4088,52 @@
 },
 {
 "barcode": "8719324585002",
-"name": "",
+"name": "caramel bar",
 "brand": "EU Vanhest",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8719324585002",
+"stores": ""
+},
+{
+"barcode": "6111249960971",
+"name": "Excelo Capri Choco 6111249960971Waffel gefüllt mit Schokoladencreme",
+"brand": "excelo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6111249960971",
+"stores": "Carrefour"
+},
+{
+"barcode": "8990044000024",
+"name": "Pocky Cookies & Cream",
+"brand": "Ezaki Glico",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8990044000024",
+"stores": ""
+},
+{
+"barcode": "4021122015037",
+"name": "Oliven",
+"brand": "FANI",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4021122015037",
+"stores": ""
+},
+{
+"barcode": "4099501100025",
+"name": "Hänchenkebab",
+"brand": "Farmers",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4099501100025",
 "stores": ""
 },
 {
@@ -2575,6 +4145,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8888440000574",
 "stores": ""
+},
+{
+"barcode": "8410525116711",
+"name": "fini",
+"brand": "Fini",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8410525116711",
+"stores": "Franprix"
 },
 {
 "barcode": "8410525116704",
@@ -2597,9 +4177,19 @@
 "stores": ""
 },
 {
+"barcode": "8853662056289",
+"name": "Flying Goose Brand Hoisin Sauce 455 ml",
+"brand": "Flying Goose",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8853662056289",
+"stores": "Coop Extra"
+},
+{
 "barcode": "8853662057866",
 "name": "Sriracha Hot Chilli Sauce",
-"brand": "Flying Goose Brand",
+"brand": "Flying Goose",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2609,12 +4199,52 @@
 {
 "barcode": "8853662056029",
 "name": "Sriracha scharfe Chilisauce",
-"brand": "Flying Goose Brand",
+"brand": "Flying Goose",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8853662056029",
 "stores": "Tesco"
+},
+{
+"barcode": "5021254908343",
+"name": "Vegan Whipped Cream",
+"brand": "Food Heaven",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5021254908343",
+"stores": ""
+},
+{
+"barcode": "8888090149029",
+"name": "fortune japanese silken tofu",
+"brand": "Fortune",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8888090149029",
+"stores": ""
+},
+{
+"barcode": "8888090149302",
+"name": "Japanese Silken Tofu 2 Pack",
+"brand": "FORTUNE",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8888090149302",
+"stores": ""
+},
+{
+"barcode": "6291102149481",
+"name": "Chicken Dippers",
+"brand": "Freshly Foods",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6291102149481",
+"stores": ""
 },
 {
 "barcode": "4045500011848",
@@ -2624,7 +4254,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4045500011848",
-"stores": "METRO"
+"stores": "Metro"
 },
 {
 "barcode": "4027394007589",
@@ -2637,19 +4267,59 @@
 "stores": ""
 },
 {
-"barcode": "4002566010901",
-"name": "4 in 1 Grillmix",
-"brand": "Gazi",
+"barcode": "4027394008494",
+"name": "teigfäden",
+"brand": "Fulya",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4002566010901",
-"stores": "REWE"
+"url": "https://world.openfoodfacts.org/product/4027394008494",
+"stores": ""
+},
+{
+"barcode": "4027394009033",
+"name": "Wraps 2 Stück",
+"brand": "Fulya",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394009033",
+"stores": "Intermarché"
+},
+{
+"barcode": "4589479572127",
+"name": "Baumkuchen Honey",
+"brand": "Funwari Kaoru",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4589479572127",
+"stores": ""
+},
+{
+"barcode": "4061461301842",
+"name": "Ramadan-Kalender",
+"brand": "Gama",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4061461301842",
+"stores": "Aldi Süd"
+},
+{
+"barcode": "4002566004191",
+"name": "Ayran",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal europe",
+"url": "https://world.openfoodfacts.org/product/4002566004191",
+"stores": ""
 },
 {
 "barcode": "4002566003194",
 "name": "Ayran",
-"brand": "GAZI",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2657,39 +4327,49 @@
 "stores": "Marktkauf"
 },
 {
-"barcode": "4002566006119",
-"name": "Gazi Hirtenkäse",
-"brand": "Gazi",
+"barcode": "4002566011250",
+"name": "Feta",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4002566006119",
-"stores": ""
+"url": "https://world.openfoodfacts.org/product/4002566011250",
+"stores": "Lidl"
+},
+{
+"barcode": "4002566003569",
+"name": "Gazi Hirtenkäse Traditionell",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566003569",
+"stores": "Aldi, Denner"
 },
 {
 "barcode": "4002566010703",
 "name": "Grill- und Pfannenkäse",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4002566010703",
-"stores": "EDEKA, Kaufland, Picnic"
+"stores": "Edeka, Kaufland, Picnic"
 },
 {
-"barcode": "4002566010710",
-"name": "Grill- und Pfannenkäse Natur",
-"brand": "Gazi",
+"barcode": "4002566011625",
+"name": "Grill- und Pfannenkäse",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4002566010710",
-"stores": "EDEKA"
+"url": "https://world.openfoodfacts.org/product/4002566011625",
+"stores": ""
 },
 {
 "barcode": "4002566010765",
-"name": "Grillkäse",
-"brand": "Gazi",
+"name": "Grill- und Pfannenkäse Honey-BBQ",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2697,9 +4377,19 @@
 "stores": ""
 },
 {
+"barcode": "4002566010710",
+"name": "Grill- und Pfannenkäse Natur",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566010710",
+"stores": "Edeka"
+},
+{
 "barcode": "4002566010079",
 "name": "Halloumi Basilikum",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2709,7 +4399,7 @@
 {
 "barcode": "4002566010109",
 "name": "Halloumi Natur",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2719,7 +4409,7 @@
 {
 "barcode": "4002566003507",
 "name": "Hirtenkäse leicht",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2727,19 +4417,29 @@
 "stores": ""
 },
 {
+"barcode": "4002566006119",
+"name": "Hirtenkäse traditionell (Gazi)",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566006119",
+"stores": ""
+},
+{
 "barcode": "4002566003149",
 "name": "Jogurt",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4002566003149",
-"stores": "Ümit Karlsruhe"
+"stores": "Umit Karlsruhe"
 },
 {
 "barcode": "4002566003118",
 "name": "Jogurt Natur",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2747,9 +4447,29 @@
 "stores": ""
 },
 {
+"barcode": "4002566004832",
+"name": "Kasar Peyniri",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566004832",
+"stores": ""
+},
+{
+"barcode": "4002566002845",
+"name": "Kashkaval",
+"brand": "GAZi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566002845",
+"stores": ""
+},
+{
 "barcode": "4002566002852",
 "name": "Kaşar Peyniri",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2758,8 +4478,8 @@
 },
 {
 "barcode": "4002566006362",
-"name": "Schafkäse in Salzlake Koyun",
-"brand": "Gazi",
+"name": "Schafkäse in Salzlake - koyun peyniri",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2769,7 +4489,7 @@
 {
 "barcode": "4002566114012",
 "name": "Schafskäse",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2779,7 +4499,7 @@
 {
 "barcode": "4002566114029",
 "name": "Ziegen-Käse",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2789,7 +4509,7 @@
 {
 "barcode": "4002566011700",
 "name": "Ziegenkäse",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -2799,12 +4519,22 @@
 {
 "barcode": "4002566005396",
 "name": "Ziegenkäse traditionelle Art",
-"brand": "Gazi",
+"brand": "GAZi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4002566005396",
-"stores": "sky"
+"stores": "Sky"
+},
+{
+"barcode": "4002566010901",
+"name": "Grill- & Pfannenkäse 4in1 Mix",
+"brand": "GAZİ",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566010901",
+"stores": "REWE"
 },
 {
 "barcode": "4250642385188",
@@ -2817,14 +4547,14 @@
 "stores": ""
 },
 {
-"barcode": "8888003250309",
-"name": "Tyj spring rolls pantry",
-"brand": "Geia food",
+"barcode": "4779057570151",
+"name": "Gefriergetrocknetes Eis - Kakao",
+"brand": "Geld Baltic",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8888003250309",
-"stores": ""
+"url": "https://world.openfoodfacts.org/product/4779057570151",
+"stores": "Netto Md"
 },
 {
 "barcode": "9120071080846",
@@ -2857,23 +4587,43 @@
 "stores": ""
 },
 {
-"barcode": "8990044000024",
-"name": "Pocky Cookies & Cream",
-"brand": "Glico",
+"barcode": "8991002202719",
+"name": "Ginger Candy",
+"brand": "Gingerbon",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8990044000024",
+"url": "https://world.openfoodfacts.org/product/8991002202719",
 "stores": ""
 },
 {
 "barcode": "9556474123628",
-"name": "Glinter Sparkling Beverage Lychee Flavour",
-"brand": "Glinter",
+"name": "SPARKLING BEVERAGE WITH LYCHEE FLAVOUR",
+"brand": "Glinteг",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/9556474123628",
+"stores": ""
+},
+{
+"barcode": "8938505644844",
+"name": "Rice Paper",
+"brand": "go asia",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8938505644844",
+"stores": ""
+},
+{
+"barcode": "8719979203436",
+"name": "Golden Rolls",
+"brand": "Golden Rolls",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8719979203436",
 "stores": ""
 },
 {
@@ -2907,34 +4657,34 @@
 "stores": ""
 },
 {
-"barcode": "6921180820025",
-"name": "Helle Soja Sauce",
-"brand": "guandong pro bio tech",
+"barcode": "0760203011271",
+"name": "Culebritas",
+"brand": "Guandy",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/6921180820025",
+"url": "https://world.openfoodfacts.org/product/0760203011271",
 "stores": ""
 },
 {
-"barcode": "4311501016138",
-"name": "Dürum",
-"brand": "Gut & günstig",
+"barcode": "4260127932028",
+"name": "Kayseri Pastirma",
+"brand": "Gurkan",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4311501016138",
+"url": "https://world.openfoodfacts.org/product/4260127932028",
 "stores": ""
 },
 {
-"barcode": "4311501062968",
-"name": "frische fettarme Milch",
-"brand": "gut&günstig",
+"barcode": "20046750",
+"name": "Hähnchen-Minutenschnitzel",
+"brand": "Gut Langenhof",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4311501062968",
-"stores": ""
+"url": "https://world.openfoodfacts.org/product/20046750",
+"stores": "Norma"
 },
 {
 "barcode": "5410976826019",
@@ -2944,7 +4694,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5410976826019",
-"stores": "Carrefour, REWE, Noz"
+"stores": "Carrefour, Noz, Rewe"
 },
 {
 "barcode": "5410976675013",
@@ -2954,7 +4704,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5410976675013",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "0837328000005",
@@ -2967,14 +4717,64 @@
 "stores": "Woolworths, Coles"
 },
 {
+"barcode": "4002231175706",
+"name": "Hähnchen Innenfutter Stücke Mediterran",
+"brand": "Hanna",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002231175706",
+"stores": ""
+},
+{
+"barcode": "4002231233307",
+"name": "Hähnchen-Frikadelle Gegart",
+"brand": "Hanna Geflügel-Genuss Pur",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002231233307",
+"stores": ""
+},
+{
+"barcode": "9120086394785",
+"name": "Fisch Soße",
+"brand": "HANSUNG",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9120086394785",
+"stores": ""
+},
+{
 "barcode": "9020200019511",
-"name": "",
+"name": "Happy Coconut",
 "brand": "Happy Coconut",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/9020200019511",
 "stores": "Tamda"
+},
+{
+"barcode": "6009900471426",
+"name": "Kombucha",
+"brand": "Happy Culture",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6009900471426",
+"stores": ""
+},
+{
+"barcode": "9008700128971",
+"name": "Cranberrysaft",
+"brand": "Happy Day",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9008700128971",
+"stores": "Billa, Billa Plus, Eurospar, Interspar, Spar"
 },
 {
 "barcode": "8691216014909",
@@ -2984,7 +4784,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8691216014909",
-"stores": "carrefour.fr"
+"stores": "Carrefour.Fr"
 },
 {
 "barcode": "0001000686813",
@@ -2994,6 +4794,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0001000686813",
+"stores": ""
+},
+{
+"barcode": "9002975000864",
+"name": "haribo",
+"brand": "Haribo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9002975000864",
 "stores": ""
 },
 {
@@ -3007,6 +4817,16 @@
 "stores": ""
 },
 {
+"barcode": "4001686006160",
+"name": "Haribo- Mäkké červiky s cukrom 80g",
+"brand": "Haribo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4001686006160",
+"stores": ""
+},
+{
 "barcode": "4001686327753",
 "name": "Sauer Brenner",
 "brand": "Haribo",
@@ -3014,16 +4834,6 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4001686327753",
-"stores": ""
-},
-{
-"barcode": "86912160733",
-"name": "Tropifrutti",
-"brand": "Haribo",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/86912160733",
 "stores": ""
 },
 {
@@ -3037,6 +4847,16 @@
 "stores": ""
 },
 {
+"barcode": "86912160733",
+"name": "Tropifrutti",
+"brand": "Haribo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/86912160733",
+"stores": ""
+},
+{
 "barcode": "8850206060054",
 "name": "Sweet Soja Sauce",
 "brand": "Healthy Boy Brand",
@@ -3047,6 +4867,16 @@
 "stores": ""
 },
 {
+"barcode": "0705632472484",
+"name": "Rindswurst",
+"brand": "Helal Et",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0705632472484",
+"stores": ""
+},
+{
 "barcode": "8000080000268",
 "name": "Hero - miele",
 "brand": "Hero",
@@ -3054,6 +4884,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8000080000268",
+"stores": ""
+},
+{
+"barcode": "4014153126193",
+"name": "Tavuk Dilim Salam",
+"brand": "Hikmet",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4014153126193",
+"stores": ""
+},
+{
+"barcode": "8888192901853",
+"name": "Honey",
+"brand": "Hosen Quality",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8888192901853",
 "stores": ""
 },
 {
@@ -3074,7 +4924,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5430001593013",
-"stores": "crazy market"
+"stores": "Crazy Market"
+},
+{
+"barcode": "5000111001007",
+"name": "hp sauce 255g",
+"brand": "HP Foods",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5000111001007",
+"stores": "Morrisons"
 },
 {
 "barcode": "5060495115370",
@@ -3104,7 +4964,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "Certifier: halal food authority",
 "url": "https://world.openfoodfacts.org/product/5060495115417",
-"stores": "Huel.com"
+"stores": "Huel.Com"
 },
 {
 "barcode": "5060495115479",
@@ -3127,6 +4987,16 @@
 "stores": ""
 },
 {
+"barcode": "8007990406982",
+"name": "HuLaLa",
+"brand": "Hulalà",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food council of europe",
+"url": "https://world.openfoodfacts.org/product/8007990406982",
+"stores": "Tesco"
+},
+{
 "barcode": "4270002509665",
 "name": "Pain kebab",
 "brand": "Hünker",
@@ -3134,6 +5004,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4270002509665",
+"stores": ""
+},
+{
+"barcode": "5060083071712",
+"name": "Zinc Picolinate & Bisglycinate",
+"brand": "Igennus",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5060083071712",
 "stores": ""
 },
 {
@@ -3147,6 +5027,26 @@
 "stores": ""
 },
 {
+"barcode": "0089686386219",
+"name": "Racik bumbu tumis",
+"brand": "indofood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0089686386219",
+"stores": ""
+},
+{
+"barcode": "8994963002244",
+"name": "Fried Noodles",
+"brand": "indomie",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8994963002244",
+"stores": "Ah"
+},
+{
 "barcode": "0089686170139",
 "name": "Instant Noodles Shrimp Flavour",
 "brand": "Indomie",
@@ -3155,6 +5055,26 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0089686170139",
 "stores": "Oliven Eksotisk Mat"
+},
+{
+"barcode": "8994963002800",
+"name": "Mi Goreng",
+"brand": "indomie",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8994963002800",
+"stores": "Co Op Food"
+},
+{
+"barcode": "0089686171679",
+"name": "Mi goreng Hot & Spicy Flavour",
+"brand": "indomie",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0089686171679",
+"stores": ""
 },
 {
 "barcode": "8994963002176",
@@ -3184,7 +5104,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4251097420097",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "4251097403083",
@@ -3195,6 +5115,26 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4251097403083",
 "stores": ""
+},
+{
+"barcode": "4251097408026",
+"name": "Beef Jerky Sweet & Hot",
+"brand": "Jack Link's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251097408026",
+"stores": "Edeka, Karstadt"
+},
+{
+"barcode": "4251097408057",
+"name": "Beef Jerky Teriyaki",
+"brand": "Jack Link's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251097408057",
+"stores": "Edeka, Normal, Rewe"
 },
 {
 "barcode": "4251097406770",
@@ -3217,16 +5157,6 @@
 "stores": ""
 },
 {
-"barcode": "4251097408057",
-"name": "Beef Jerky Teriyaki",
-"brand": "Jack Links",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4251097408057",
-"stores": "EDEKA, REWE, Normal"
-},
-{
 "barcode": "8600114006930",
 "name": "Munchmallow White",
 "brand": "Jaffa",
@@ -3234,6 +5164,36 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8600114006930",
+"stores": ""
+},
+{
+"barcode": "8600114000020",
+"name": "Munchallow",
+"brand": "Jaffa Crvenka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8600114000020",
+"stores": ""
+},
+{
+"barcode": "8809200510034",
+"name": "Jangsoo kimchi flavor laver",
+"brand": "Jangsoo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8809200510034",
+"stores": ""
+},
+{
+"barcode": "9319545033727",
+"name": "Sesam Öl",
+"brand": "jia",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9319545033727",
 "stores": ""
 },
 {
@@ -3247,13 +5207,43 @@
 "stores": ""
 },
 {
+"barcode": "8720618181565",
+"name": "CravingzvSpongies",
+"brand": "Jouy & Co",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8720618181565",
+"stores": ""
+},
+{
+"barcode": "6974018051832",
+"name": "Blackberry in Syrup",
+"brand": "JST",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6974018051832",
+"stores": ""
+},
+{
 "barcode": "8410300344384",
-"name": "Jumbo checken",
-"brand": "Jumbo",
+"name": "Jumbo Chicken Stock Cubes",
+"brand": "JUMBO",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8410300344384",
+"stores": ""
+},
+{
+"barcode": "4260383940355",
+"name": "Slim to Go",
+"brand": "Kajnok",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260383940355",
 "stores": ""
 },
 {
@@ -3297,6 +5287,16 @@
 "stores": ""
 },
 {
+"barcode": "4008460254533",
+"name": "Geflügel Wiener",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460254533",
+"stores": ""
+},
+{
 "barcode": "4008460266741",
 "name": "Geflügelbratwurst",
 "brand": "Kamar",
@@ -3337,6 +5337,26 @@
 "stores": ""
 },
 {
+"barcode": "4008460254700",
+"name": "Pullo Franks",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460254700",
+"stores": ""
+},
+{
+"barcode": "4008460245500",
+"name": "Salami",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460245500",
+"stores": ""
+},
+{
 "barcode": "4008460257404",
 "name": "Sliced chicken sausage",
 "brand": "Kamar",
@@ -3344,6 +5364,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4008460257404",
+"stores": ""
+},
+{
+"barcode": "4008460243056",
+"name": "Sucuk",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460243056",
+"stores": "Aldi"
+},
+{
+"barcode": "4008460243049",
+"name": "Sucuk",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460243049",
 "stores": ""
 },
 {
@@ -3357,23 +5397,13 @@
 "stores": ""
 },
 {
-"barcode": "4008460243056",
-"name": "Sucuk",
-"brand": "Kamar",
+"barcode": "4607086730737",
+"name": "Chak—Chak",
+"brand": "Karpaysky",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4008460243056",
-"stores": ""
-},
-{
-"barcode": "4008460243049",
-"name": "Sucuk",
-"brand": "Kamar",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4008460243049",
+"url": "https://world.openfoodfacts.org/product/4607086730737",
 "stores": ""
 },
 {
@@ -3387,24 +5417,124 @@
 "stores": ""
 },
 {
+"barcode": "4037400345901",
+"name": "Fred Ferkel",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037400345901",
+"stores": "Kaufland"
+},
+{
+"barcode": "4037400346281",
+"name": "Katjes Glücks Herzen Sauer",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037400346281",
+"stores": "Netto"
+},
+{
+"barcode": "4037400345956",
+"name": "katjes pfotchen",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037400345956",
+"stores": ""
+},
+{
+"barcode": "4037400346199",
+"name": "Milchkater",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: eurohalal",
+"url": "https://world.openfoodfacts.org/product/4037400346199",
+"stores": "Edeka, Netto"
+},
+{
+"barcode": "4037400345932",
+"name": "Tropenfrüchte",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037400345932",
+"stores": ""
+},
+{
+"barcode": "4037400345888",
+"name": "Wunderland Sauer",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: eurohalal",
+"url": "https://world.openfoodfacts.org/product/4037400345888",
+"stores": "Netto"
+},
+{
+"barcode": "4037400345864",
+"name": "Yoghurt-Gums",
+"brand": "Katjes",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: eurohalal",
+"url": "https://world.openfoodfacts.org/product/4037400345864",
+"stores": "Edeka, Netto"
+},
+{
+"barcode": "4037400346229",
+"name": "katjes",
+"brand": "Katjes Family",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4037400346229",
+"stores": ""
+},
+{
+"barcode": "5053990175949",
+"name": "Pringles Hot Smokin BBQ Ribs Flavour",
+"brand": "Kellogg Europe Trading Ltd",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5053990175949",
+"stores": "Noz"
+},
+{
 "barcode": "3159470000120",
-"name": "Corn Flakes",
-"brand": "Kellogg's",
+"name": "CORN FLAKES",
+"brand": "KELLOGG S PRODUITS ALIMENT SAS",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "Certifier: halal food authority",
 "url": "https://world.openfoodfacts.org/product/3159470000120",
-"stores": "Cora, Magasins U, Delhaize, Carrefour, carrefour.fr"
+"stores": "Carrefour, Cora, Delhaize, Magasins U, Carrefour.Fr"
 },
 {
 "barcode": "3159470001424",
 "name": "Céréales All Bran Kellogg's Fibre Plus",
-"brand": "Kellogg's",
+"brand": "KELLOGG S PRODUITS ALIMENT SAS",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "Certifier: halal food authority",
 "url": "https://world.openfoodfacts.org/product/3159470001424",
-"stores": "Intermarché, Leclerc, E.Leclerc, Géant, Auchan, Carrefour"
+"stores": "Auchan, Carrefour, E.Leclerc, Géant, Hyper U, Intermarché"
+},
+{
+"barcode": "5053827199438",
+"name": "Crunchy Muesli Cacao & Hazelnut",
+"brand": "Kellogg's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/5053827199438",
+"stores": ""
 },
 {
 "barcode": "5000127533196",
@@ -3417,6 +5547,16 @@
 "stores": "Tesco"
 },
 {
+"barcode": "5053990188710",
+"name": "Loaded Fries",
+"brand": "Kellogg's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/5053990188710",
+"stores": "Coop Extra, Rewe"
+},
+{
 "barcode": "5053827101424",
 "name": "Smacks",
 "brand": "Kellogg's",
@@ -3424,7 +5564,27 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5053827101424",
-"stores": "Carrefour Market, Carrefour, Spar"
+"stores": "Carrefour, Carrefour Market, Delhaize, Spar"
+},
+{
+"barcode": "8694587103661",
+"name": "jöle-Gelee-gele",
+"brand": "Kent",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8694587103661",
+"stores": ""
+},
+{
+"barcode": "8690547101210",
+"name": "",
+"brand": "Kenton",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690547101210",
+"stores": ""
 },
 {
 "barcode": "8690146112549",
@@ -3447,6 +5607,16 @@
 "stores": ""
 },
 {
+"barcode": "8715035150300",
+"name": "Kikkoman Soy Sauce glutenfrei",
+"brand": "Kikkoman",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8715035150300",
+"stores": "Alcampo, Asda, Caprabo, Carrefour, El Corte Inglés, Eroski"
+},
+{
 "barcode": "8852018141082",
 "name": "Carton Yumyum Kimchi",
 "brand": "Kim Chi",
@@ -3454,6 +5624,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8852018141082",
+"stores": ""
+},
+{
+"barcode": "8809395750017",
+"name": "17000059 KCK Kimnori Original Flavor Seasoned Seaweed",
+"brand": "Kimnori",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8809395750017",
 "stores": ""
 },
 {
@@ -3467,6 +5647,16 @@
 "stores": ""
 },
 {
+"barcode": "4260688126720",
+"name": "ANGEL HAIR SCHOKOLADE",
+"brand": "KINGCANS",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260688126720",
+"stores": ""
+},
+{
 "barcode": "8855702001815",
 "name": "Thai Cube - Sweet Chilli Chicken Teriyaki",
 "brand": "Kitchen Joy",
@@ -3474,11 +5664,11 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8855702001815",
-"stores": "Netto MD"
+"stores": "Netto Md"
 },
 {
 "barcode": "3870004003461",
-"name": "Jufka pâte phyllo",
+"name": "Jufka Teigblätter für Strudel, Baklava",
 "brand": "Klas",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
@@ -3489,21 +5679,11 @@
 {
 "barcode": "8718868485335",
 "name": "Hummus Classic Big",
-"brand": "Klilah",
+"brand": "klilah",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8718868485335",
-"stores": ""
-},
-{
-"barcode": "409883",
-"name": "Chorba marocaine",
-"brand": "Knorr",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/409883",
 "stores": ""
 },
 {
@@ -3517,9 +5697,19 @@
 "stores": ""
 },
 {
+"barcode": "409883",
+"name": "Chorba marocaine",
+"brand": "Knorr",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/409883",
+"stores": ""
+},
+{
 "barcode": "4260335837351",
 "name": "Soja Protein Crispies",
-"brand": "Koro",
+"brand": "KoRo",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -3535,6 +5725,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8690710030347",
 "stores": ""
+},
+{
+"barcode": "8690710143610",
+"name": "Tahin Halva",
+"brand": "Koska",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690710143610",
+"stores": "Express Shop, Koska Com"
 },
 {
 "barcode": "8690710030323",
@@ -3597,6 +5797,16 @@
 "stores": "Wiglo"
 },
 {
+"barcode": "8715589166215",
+"name": "Cheddar",
+"brand": "Kraatskaas",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8715589166215",
+"stores": ""
+},
+{
 "barcode": "3850102126552",
 "name": "Mini bananko",
 "brand": "Kras",
@@ -3608,12 +5818,32 @@
 },
 {
 "barcode": "41015476",
-"name": "Zitronenkuchen",
+"name": "Marmorkuchen",
 "brand": "Kuchenmeister",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/41015476",
+"stores": ""
+},
+{
+"barcode": "41015445",
+"name": "Marmorkuchen",
+"brand": "Kuchenmeister",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/41015445",
+"stores": "Netto, Tmarket"
+},
+{
+"barcode": "41015414",
+"name": "Rührkuchen, Marzipan 0,4 KG Pro Packung",
+"brand": "Kuchenmeister",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/41015414",
 "stores": ""
 },
 {
@@ -3637,16 +5867,6 @@
 "stores": ""
 },
 {
-"barcode": "41015445",
-"name": "Marmorkuchen",
-"brand": "Küchenmeister",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/41015445",
-"stores": "Netto, tmarket"
-},
-{
 "barcode": "9421902294129",
 "name": "Manuka Honig",
 "brand": "larnac",
@@ -3667,14 +5887,24 @@
 "stores": ""
 },
 {
-"barcode": "6194049100044",
-"name": "Harissa Scharfe Gewürzpaste",
-"brand": "Le Phare  Cap Bon",
+"barcode": "8001408875216",
+"name": "Grana kinara",
+"brand": "Le fattorie Fiandino",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/6194049100044",
-"stores": "Carrefour market, Woolworths, Grand Frais, kruiden-specerijen.nl, Marktkauf, Coles"
+"url": "https://world.openfoodfacts.org/product/8001408875216",
+"stores": ""
+},
+{
+"barcode": "6194049100105",
+"name": "Harissa du Cap-Bon",
+"brand": "Le Phare du Cap Bon",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6194049100105",
+"stores": "Auchan, Carrefour Fr, Netto"
 },
 {
 "barcode": "5000111041010",
@@ -3687,6 +5917,16 @@
 "stores": "super U, Carrefour, Magasins U, Delhaize, Migros, carrefour.fr"
 },
 {
+"barcode": "0078895126396",
+"name": "Premium Soy Sauce",
+"brand": "Lee Kum Kee",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0078895126396",
+"stores": "Asian Supermarkets, Coles, Globus, Tamda, Woolworths"
+},
+{
 "barcode": "0078895160468",
 "name": "Premium-Pilz-Würzpulver",
 "brand": "Lee Kum Kee",
@@ -3697,6 +5937,36 @@
 "stores": "Go Asia"
 },
 {
+"barcode": "0078895161205",
+"name": "soy sauce",
+"brand": "Lee Kum Kee",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0078895161205",
+"stores": ""
+},
+{
+"barcode": "4260024180089",
+"name": "Schlagcreme",
+"brand": "LeHA",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260024180089",
+"stores": "Edeka, Kupsch, Rohlik.Cz, Σκλαβενίτης"
+},
+{
+"barcode": "4260024180270",
+"name": "Sprühfertige Schlagcreme",
+"brand": "LeHA GmbH",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260024180270",
+"stores": "Billa, Puro Shop, Rewe"
+},
+{
 "barcode": "4026279981181",
 "name": "3x Türkische Pizza",
 "brand": "Lekker & Anders",
@@ -3704,7 +5974,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4026279981181",
-"stores": "REWE"
+"stores": "Rewe"
 },
 {
 "barcode": "4026279922252",
@@ -3757,6 +6027,26 @@
 "stores": ""
 },
 {
+"barcode": "8011845001024",
+"name": "San Martini",
+"brand": "Levante",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8011845001024",
+"stores": ""
+},
+{
+"barcode": "6922132400357",
+"name": "Gyoza Leaduck",
+"brand": "Licheng",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6922132400357",
+"stores": ""
+},
+{
 "barcode": "4056489277309",
 "name": "",
 "brand": "Lidl",
@@ -3777,14 +6067,54 @@
 "stores": ""
 },
 {
-"barcode": "3856020265366",
-"name": "Lino Lada Gold",
+"barcode": "4335619175938",
+"name": "Filet de poulet halal",
+"brand": "Lidl",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4335619175938",
+"stores": ""
+},
+{
+"barcode": "3856020259884",
+"name": "Lino Lada Duo",
 "brand": "Lino",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/3856020265366",
+"url": "https://world.openfoodfacts.org/product/3856020259884",
 "stores": ""
+},
+{
+"barcode": "3850104267109",
+"name": "Lino Lada Milk",
+"brand": "Lino",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104267109",
+"stores": "Hipermaxi, Carreffour"
+},
+{
+"barcode": "3850104267116",
+"name": "Lino Lada Duo",
+"brand": "Lino Lada",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104267116",
+"stores": "Hipermaxi, Idea, Roda"
+},
+{
+"barcode": "3856020265366",
+"name": "Lino Lada Gold",
+"brand": "Lino Lada",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3856020265366",
+"stores": "Hipermaxi"
 },
 {
 "barcode": "8850030116125",
@@ -3797,6 +6127,16 @@
 "stores": "Asian Supermarkets"
 },
 {
+"barcode": "8850030116569",
+"name": "Holy Basil Seasoning Paste",
+"brand": "Lobo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850030116569",
+"stores": ""
+},
+{
 "barcode": "8850030116514",
 "name": "Nam Ya Curry Paste",
 "brand": "Lobo",
@@ -3804,7 +6144,37 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8850030116514",
-"stores": "go asia"
+"stores": "Go Asia"
+},
+{
+"barcode": "8850030111717",
+"name": "Roast Duck Seasoning Mix",
+"brand": "Lobo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850030111717",
+"stores": ""
+},
+{
+"barcode": "8850030009632",
+"name": "Spicy Big Wings Marinade Mix",
+"brand": "Lobo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850030009632",
+"stores": ""
+},
+{
+"barcode": "2845496003498",
+"name": "Truthahn",
+"brand": "Lothar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/2845496003498",
+"stores": ""
 },
 {
 "barcode": "8720618181688",
@@ -3814,6 +6184,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8720618181688",
+"stores": ""
+},
+{
+"barcode": "8801062636358",
+"name": "Pepero White Cookie, Chocolate & Biscuit",
+"brand": "Lotte",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801062636358",
+"stores": ""
+},
+{
+"barcode": "8938506009192",
+"name": "Rice Vermicelli 1.2mm",
+"brand": "Lotus Grand",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8938506009192",
 "stores": ""
 },
 {
@@ -3827,6 +6217,16 @@
 "stores": ""
 },
 {
+"barcode": "6008155005943",
+"name": "Loya Milk",
+"brand": "Loya",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6008155005943",
+"stores": ""
+},
+{
 "barcode": "8018440000872",
 "name": "Olivenöl",
 "brand": "Luglio",
@@ -3834,6 +6234,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8018440000872",
+"stores": ""
+},
+{
+"barcode": "0044738102353",
+"name": "Green Curry Paste",
+"brand": "Mae Ploy",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0044738102353",
 "stores": ""
 },
 {
@@ -3858,23 +6268,13 @@
 },
 {
 "barcode": "4005500301004",
-"name": "Maggi",
+"name": "Maggi Würze",
 "brand": "Maggi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4005500301004",
-"stores": ""
-},
-{
-"barcode": "4005500310105",
-"name": "Maggi",
-"brand": "Maggi",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4005500310105",
-"stores": "REWE, real, Kaufland, PENNY, EDEKA"
+"stores": "Netto"
 },
 {
 "barcode": "44105422",
@@ -3887,14 +6287,44 @@
 "stores": ""
 },
 {
+"barcode": "4005500310105",
+"name": "Suppenwürze",
+"brand": "Maggi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4005500310105",
+"stores": "Edeka, Kaufland, Penny, Real, Rewe"
+},
+{
 "barcode": "8445290875365",
-"name": "unknown product",
+"name": "Würze",
 "brand": "Maggi",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8445290875365",
 "stores": ""
+},
+{
+"barcode": "8711327373105",
+"name": "Cookie Dough",
+"brand": "Magnum ICC Global Services B.V.",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/8711327373105",
+"stores": "Jumbo, Michus Supermercados"
+},
+{
+"barcode": "5310264001169",
+"name": "Fripsy - Sour Cream & Onion Flavour",
+"brand": "Maks",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5310264001169",
+"stores": "Netto Md"
 },
 {
 "barcode": "8850987101083",
@@ -3924,7 +6354,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5310146002673",
-"stores": "tegut..."
+"stores": "Tegut..."
+},
+{
+"barcode": "9557062332422",
+"name": "Stapelchips Sour Cream & Onion",
+"brand": "Mamee",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9557062332422",
+"stores": "Noz"
 },
 {
 "barcode": "4270001703538",
@@ -3938,12 +6378,22 @@
 },
 {
 "barcode": "4270001703507",
-"name": "",
+"name": "Das Filet der Strasse",
 "brand": "Mangal Döner",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4270001703507",
+"stores": ""
+},
+{
+"barcode": "4260744660014",
+"name": "lamacun",
+"brand": "mangal x Lukas Podolski",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260744660014",
 "stores": ""
 },
 {
@@ -3967,6 +6417,26 @@
 "stores": ""
 },
 {
+"barcode": "4809015189016",
+"name": "5 In 1 Plus One Coffee Mix",
+"brand": "Markcafe",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4809015189016",
+"stores": ""
+},
+{
+"barcode": "4012625504234",
+"name": "toast käse",
+"brand": "Marmara",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4012625504234",
+"stores": ""
+},
+{
 "barcode": "8690103114531",
 "name": "Natürliche schwarze Oliven",
 "brand": "Marmarabirlik",
@@ -3987,6 +6457,36 @@
 "stores": ""
 },
 {
+"barcode": "8690103119536",
+"name": "Schwarze Oliven",
+"brand": "Marmarabirlik",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690103119536",
+"stores": ""
+},
+{
+"barcode": "0011210000018",
+"name": "16000085 Tabasco Pepper Sauce",
+"brand": "Mc. Ilhenny Co.",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0011210000018",
+"stores": "Carrefour, Safeway, Tesco"
+},
+{
+"barcode": "0011210115224",
+"name": "Tabasco",
+"brand": "Mc.Ilhenny",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0011210115224",
+"stores": "Migros"
+},
+{
 "barcode": "0011210607033",
 "name": "Tabasco Chipotle 2yrs prod",
 "brand": "McILHENNY COMPANY",
@@ -3995,6 +6495,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0011210607033",
 "stores": ""
+},
+{
+"barcode": "0011210000032",
+"name": "Tabasco® brand pepper sauce",
+"brand": "McIlhenny Company",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0011210000032",
+"stores": "Gigaboks"
 },
 {
 "barcode": "8935270809447",
@@ -4017,6 +6527,16 @@
 "stores": ""
 },
 {
+"barcode": "8594158580238",
+"name": "Torte Medownik",
+"brand": "Medoks",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8594158580238",
+"stores": ""
+},
+{
 "barcode": "8594158580023",
 "name": "Torte Medownik",
 "brand": "medoks",
@@ -4027,13 +6547,43 @@
 "stores": ""
 },
 {
-"barcode": "8594158580238",
-"name": "Torte Medownik",
-"brand": "Medoks",
+"barcode": "0077101014052",
+"name": "Plum Sauce",
+"brand": "Mee Chun Canning Co",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8594158580238",
+"url": "https://world.openfoodfacts.org/product/0077101014052",
+"stores": ""
+},
+{
+"barcode": "0857451000314",
+"name": "Sardines in Tomato Sauce, Chili added",
+"brand": "Mega",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0857451000314",
+"stores": ""
+},
+{
+"barcode": "0857451000338",
+"name": "Sardinien in Öl",
+"brand": "Mega",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0857451000338",
+"stores": ""
+},
+{
+"barcode": "4026279977207",
+"name": "Frikandeln",
+"brand": "Meka Food",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279977207",
 "stores": ""
 },
 {
@@ -4064,7 +6614,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260745710060",
-"stores": "ALDI"
+"stores": "Aldi, Lidl"
 },
 {
 "barcode": "4260745710008",
@@ -4074,7 +6624,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260745710008",
-"stores": "ALDI, Aldi Süd"
+"stores": "Aldi, Aldi Süd"
 },
 {
 "barcode": "4026279976255",
@@ -4107,16 +6657,6 @@
 "stores": ""
 },
 {
-"barcode": "4026279977573",
-"name": "Frikadellen",
-"brand": "Mekkafood",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4026279977573",
-"stores": ""
-},
-{
 "barcode": "4026279977221",
 "name": "Frikadellen",
 "brand": "Mekkafood",
@@ -4125,6 +6665,56 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4026279977221",
 "stores": "Marktkauf"
+},
+{
+"barcode": "4026279977573",
+"name": "Frikadellen",
+"brand": "Mekkafood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279977573",
+"stores": "Jumbo"
+},
+{
+"barcode": "4026279970000",
+"name": "Kebab",
+"brand": "Mekkafood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279970000",
+"stores": ""
+},
+{
+"barcode": "4026279971601",
+"name": "Lahmacun",
+"brand": "Mekkafood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279971601",
+"stores": ""
+},
+{
+"barcode": "4026279972929",
+"name": "Röllchen nach cavapćíćí",
+"brand": "Mekkafood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279972929",
+"stores": ""
+},
+{
+"barcode": "5741200320721",
+"name": "Spring Roll Chicken",
+"brand": "Mekkafood",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5741200320721",
+"stores": ""
 },
 {
 "barcode": "8699073290252",
@@ -4137,6 +6727,46 @@
 "stores": ""
 },
 {
+"barcode": "4014500510071",
+"name": "Pudding Dessert Schoko",
+"brand": "Mertinger Milchhof",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4014500510071",
+"stores": ""
+},
+{
+"barcode": "4337182133360",
+"name": "Chicken Breast",
+"brand": "Metro Chef",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4337182133360",
+"stores": ""
+},
+{
+"barcode": "7503008588141",
+"name": "Mais Tortilla 15cm",
+"brand": "MexWrap",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7503008588141",
+"stores": ""
+},
+{
+"barcode": "8691707171845",
+"name": "Dubai Style Chocolate",
+"brand": "MiLanGo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8691707171845",
+"stores": ""
+},
+{
 "barcode": "8936007661062",
 "name": "PRESERVED BONELESS SNAKE HEAD FISH",
 "brand": "MINH HA FOODS",
@@ -4144,7 +6774,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8936007661062",
-"stores": "Lâm's Asia-Markt, Auchan"
+"stores": "Auchan, Lâm'S Asia Markt"
+},
+{
+"barcode": "7622210695802",
+"name": "oreo",
+"brand": "mini",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7622210695802",
+"stores": ""
 },
 {
 "barcode": "4110035105390",
@@ -4155,6 +6795,26 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4110035105390",
 "stores": ""
+},
+{
+"barcode": "4807770100406",
+"name": "Eggnog Cookies",
+"brand": "Monde Nissin",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4807770100406",
+"stores": ""
+},
+{
+"barcode": "80053835",
+"name": "Olivenöl",
+"brand": "Monini",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/80053835",
+"stores": "Aldi, Astro Indonesia, Interspar"
 },
 {
 "barcode": "0435493765066",
@@ -4197,6 +6857,16 @@
 "stores": ""
 },
 {
+"barcode": "8411037892490",
+"name": "Galactic Brownies With Chocolate Candies, Chocolate Candies",
+"brand": "Mr. Brownie",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8411037892490",
+"stores": "Alphamega, Consum"
+},
+{
 "barcode": "0846656006306",
 "name": "Vegetable",
 "brand": "Mr. Noodles",
@@ -4205,6 +6875,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0846656006306",
 "stores": ""
+},
+{
+"barcode": "6001092500052",
+"name": "Mrs H.S.Balls Original Recipe Chutney",
+"brand": "MRS H.S. BALL'S",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6001092500052",
+"stores": "Coles, Woolworths"
 },
 {
 "barcode": "8901042957517",
@@ -4237,6 +6917,16 @@
 "stores": ""
 },
 {
+"barcode": "0750515018488",
+"name": "Skyflakes Crackers 24 X 25G",
+"brand": "MY San",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0750515018488",
+"stores": ""
+},
+{
 "barcode": "4251313800108",
 "name": "Haselnuss",
 "brand": "mychoco",
@@ -4244,7 +6934,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4251313800108",
-"stores": "EDEKA"
+"stores": "Edeka"
 },
 {
 "barcode": "4607086730171",
@@ -4264,7 +6954,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8850173460130",
-"stores": "go asia"
+"stores": "Go Asia"
 },
 {
 "barcode": "8850173450131",
@@ -4274,7 +6964,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8850173450131",
-"stores": "go asia"
+"stores": "Go Asia"
 },
 {
 "barcode": "6210924594682",
@@ -4287,19 +6977,19 @@
 "stores": ""
 },
 {
-"barcode": "03790106",
-"name": "Maggi Würze",
-"brand": "Nestle",
+"barcode": "5425021580235",
+"name": "Sauce algérienne",
+"brand": "Nawhal s",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/03790106",
+"url": "https://world.openfoodfacts.org/product/5425021580235",
 "stores": ""
 },
 {
 "barcode": "8715000998630",
-"name": "Nido - Instant full cream milk powder",
-"brand": "Nestlé",
+"name": "Nido powder milk 400 g",
+"brand": "Nestle Nido",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -4307,34 +6997,114 @@
 "stores": ""
 },
 {
-"barcode": "8801043021883",
-"name": "China Nudeln",
-"brand": "Nongshim",
+"barcode": "4800361061322",
+"name": "All purpose  Cream",
+"brand": "Nestlé",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801043021883",
+"url": "https://world.openfoodfacts.org/product/4800361061322",
+"stores": ""
+},
+{
+"barcode": "8715000014026",
+"name": "Gezuckerte Kondensmilch /Nestlé lait concentré sucré",
+"brand": "Nestlé",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8715000014026",
+"stores": ""
+},
+{
+"barcode": "03790106",
+"name": "Maggi Würze",
+"brand": "Nestlé",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/03790106",
+"stores": ""
+},
+{
+"barcode": "4262458423329",
+"name": "Beef Ramen",
+"brand": "niom niom",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4262458423329",
+"stores": ""
+},
+{
+"barcode": "4807770101717",
+"name": "Bread Stix",
+"brand": "Nissin",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4807770101717",
 "stores": ""
 },
 {
 "barcode": "8801043150620",
-"name": "Shin Ramyun Instant Nudeln Spicy",
+"name": "Shin Ramyun Instant Noodles, scharf-würzig",
 "brand": "Nongshim",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801043150620",
-"stores": "Continent d'Asie, amazon"
+"stores": "Ah"
+},
+{
+"barcode": "8801043157742",
+"name": "Shin Ramyun Kimchi",
+"brand": "Nongshim",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801043157742",
+"stores": "Jumbo"
+},
+{
+"barcode": "8801043021883",
+"name": "Shin Ramyun Noodle Soup",
+"brand": "Nongshim",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801043021883",
+"stores": "Gigaboks"
+},
+{
+"barcode": "8801043018470",
+"name": "Shin Ramyun Stir Fry Toomba",
+"brand": "Nongshim",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801043018470",
+"stores": ""
+},
+{
+"barcode": "8801043069588",
+"name": "Shinramyun Spicy Chicken",
+"brand": "Nongshim",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801043069588",
+"stores": "Ah"
 },
 {
 "barcode": "8801043022705",
-"name": "SOON VEGGIE RAMYUN NOODLE SOUP",
+"name": "SOON VEGGIE RAMYUN NOODLE",
 "brand": "Nongshim",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801043022705",
-"stores": "supermarché asiatique, REWE, Tamda, Carrefour, Спар"
+"stores": "Ah, Kaufland"
 },
 {
 "barcode": "8801043043441",
@@ -4367,6 +7137,16 @@
 "stores": ""
 },
 {
+"barcode": "8712857981037",
+"name": "Korean Ramen",
+"brand": "Noodlicious",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8712857981037",
+"stores": ""
+},
+{
 "barcode": "0841165156856",
 "name": "Noodlicious beef Flavour",
 "brand": "Noodlicious",
@@ -4374,6 +7154,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0841165156856",
+"stores": ""
+},
+{
+"barcode": "8807354215683",
+"name": "Honey Butter almond",
+"brand": "Nuts Holic",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8807354215683",
 "stores": ""
 },
 {
@@ -4407,6 +7197,16 @@
 "stores": "New Asia Market"
 },
 {
+"barcode": "8720663430472",
+"name": "Aloe Vera Drink mit Melonengeschmack",
+"brand": "Okf",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8720663430472",
+"stores": ""
+},
+{
 "barcode": "4260557521311",
 "name": "Erdnuss & Sesam",
 "brand": "OLYMP",
@@ -4427,6 +7227,26 @@
 "stores": ""
 },
 {
+"barcode": "0648436100590",
+"name": "Paldo jjajangmen black bean sauce",
+"brand": "Paldo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0648436100590",
+"stores": ""
+},
+{
+"barcode": "0648436101054",
+"name": "Rabokki Noodle",
+"brand": "Paldo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0648436101054",
+"stores": ""
+},
+{
 "barcode": "2000000134040",
 "name": "Palerria - Griechische Dolmas, gefüllte Weinblätter mit Reis.",
 "brand": "Palerria (Palirroia)",
@@ -4434,6 +7254,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/2000000134040",
+"stores": ""
+},
+{
+"barcode": "8850058002721",
+"name": "Shrimp Paste",
+"brand": "Pantai",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850058002721",
+"stores": "Woolworths"
+},
+{
+"barcode": "8850058000796",
+"name": "Shrimp Paste / Garnelenpaste",
+"brand": "Pantai",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850058000796",
 "stores": ""
 },
 {
@@ -4447,14 +7287,44 @@
 "stores": ""
 },
 {
+"barcode": "8008110042608",
+"name": "Frankfurter Käsewurst",
+"brand": "PAVO",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8008110042608",
+"stores": ""
+},
+{
+"barcode": "2337870011316",
+"name": "Putenschnitzel",
+"brand": "Pavo Halal",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/2337870011316",
+"stores": ""
+},
+{
 "barcode": "6921180820087",
-"name": "Dunkle Sojasauce, Superior",
+"name": "Dunkle Soja-Sauce",
 "brand": "Pearl River Bridge",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/6921180820087",
 "stores": "Woolworths"
+},
+{
+"barcode": "6921180820025",
+"name": "Helle Soja Sauce",
+"brand": "Pearl River Bridge",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6921180820025",
+"stores": ""
 },
 {
 "barcode": "4062139001620",
@@ -4467,6 +7337,16 @@
 "stores": ""
 },
 {
+"barcode": "3838977085501",
+"name": "Poli classic",
+"brand": "Perutnina Ptuj",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3838977085501",
+"stores": ""
+},
+{
 "barcode": "8690565330289",
 "name": "Ayran",
 "brand": "Pinar",
@@ -4474,6 +7354,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8690565330289",
+"stores": ""
+},
+{
+"barcode": "4015271001447",
+"name": "Sucuk Baguette",
+"brand": "Pizza Lorenzo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4015271001447",
 "stores": ""
 },
 {
@@ -4497,6 +7387,26 @@
 "stores": ""
 },
 {
+"barcode": "3850104022524",
+"name": "Ajvar - scharf",
+"brand": "Podravka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104022524",
+"stores": "Tegut..."
+},
+{
+"barcode": "3850104051012",
+"name": "Ajvar Mild",
+"brand": "Podravka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104051012",
+"stores": "Denner"
+},
+{
 "barcode": "3850104050565",
 "name": "Ajvar scharf",
 "brand": "Podravka",
@@ -4504,7 +7414,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3850104050565",
-"stores": "Kaufland, Spar, ICA"
+"stores": "Ica, Kaufland, Spar"
 },
 {
 "barcode": "3850104008597",
@@ -4514,7 +7424,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3850104008597",
-"stores": "Maxi, Lidl"
+"stores": "Lidl, Maxi"
 },
 {
 "barcode": "3850104019784",
@@ -4537,6 +7447,26 @@
 "stores": ""
 },
 {
+"barcode": "3856020259945",
+"name": "Linolada",
+"brand": "Podravka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3856020259945",
+"stores": ""
+},
+{
+"barcode": "3850104050572",
+"name": "Podravka Ajvar Scharf",
+"brand": "Podravka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104050572",
+"stores": "Tommy"
+},
+{
 "barcode": "3856020214937",
 "name": "Rinderfruhstucksfleisch",
 "brand": "Podravka",
@@ -4548,12 +7478,32 @@
 },
 {
 "barcode": "8888196906311",
-"name": "Houjicha Roasted Tea",
+"name": "Houjicha Japanese Roasted Tea",
 "brand": "Pokka",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8888196906311",
+"stores": "Cold Storage, Fairprice, Giant, Sheng Siong"
+},
+{
+"barcode": "8992786400049",
+"name": "Pondan Unifood bakso goreng",
+"brand": "pondan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8992786400049",
+"stores": ""
+},
+{
+"barcode": "4007683074096",
+"name": "Frankfurter",
+"brand": "Poppenburger",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4007683074096",
 "stores": ""
 },
 {
@@ -4587,6 +7537,46 @@
 "stores": ""
 },
 {
+"barcode": "5053990167807",
+"name": "Pringles Original",
+"brand": "Pringles",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/5053990167807",
+"stores": "Colruyt, Lidl, Okay, PENNY, REWE"
+},
+{
+"barcode": "5053990161966",
+"name": "Pringles Texas BBQ",
+"brand": "Pringles",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/5053990161966",
+"stores": "Ah"
+},
+{
+"barcode": "5600380895187",
+"name": "Peanut Butter White Chocolate",
+"brand": "Prozis",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5600380895187",
+"stores": ""
+},
+{
+"barcode": "4250239126781",
+"name": "Pelmeni Halal",
+"brand": "Pure Halal",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4250239126781",
+"stores": ""
+},
+{
 "barcode": "7330989003505",
 "name": "Chicken Schnitzel",
 "brand": "Qibbla Halal Kött AB",
@@ -4597,23 +7587,23 @@
 "stores": ""
 },
 {
-"barcode": "8858306003490",
-"name": "Jasminreis",
-"brand": "QRice",
+"barcode": "8437025138258",
+"name": "Kebp Fleisch",
+"brand": "Quebap",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8858306003490",
+"url": "https://world.openfoodfacts.org/product/8437025138258",
 "stores": ""
 },
 {
-"barcode": "7613356113770",
-"name": "Lychees",
-"brand": "Qualité & Prix",
+"barcode": "8437025138265",
+"name": "Rinder Döner KEBAP",
+"brand": "Quebap",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/7613356113770",
+"url": "https://world.openfoodfacts.org/product/8437025138265",
 "stores": ""
 },
 {
@@ -4647,16 +7637,6 @@
 "stores": ""
 },
 {
-"barcode": "8858135002794",
-"name": "Kokosnussmilch",
-"brand": "Real Thai",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8858135002794",
-"stores": "REWE"
-},
-{
 "barcode": "8858135000059",
 "name": "Kokosnussmilch",
 "brand": "Real Thai",
@@ -4664,7 +7644,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8858135000059",
-"stores": "Cerise & Potiron, REWE"
+"stores": "Cerise & Potiron, Rewe"
 },
 {
 "barcode": "8858135001322",
@@ -4677,14 +7657,24 @@
 "stores": ""
 },
 {
-"barcode": "8850025000026",
-"name": "Coconut Water",
-"brand": "Refresh",
+"barcode": "8858135002794",
+"name": "Kokosnussmilch",
+"brand": "Real Thai",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8850025000026",
-"stores": "ASDA, Tesco"
+"url": "https://world.openfoodfacts.org/product/8858135002794",
+"stores": "Rewe"
+},
+{
+"barcode": "8721022801612",
+"name": "Flank Steak Vegan",
+"brand": "Redefine Meat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8721022801612",
+"stores": "Tegut"
 },
 {
 "barcode": "2000000025010",
@@ -4694,6 +7684,36 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/2000000025010",
+"stores": ""
+},
+{
+"barcode": "2000000025012",
+"name": "innergize!",
+"brand": "reliv",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/2000000025012",
+"stores": ""
+},
+{
+"barcode": "8693730020015",
+"name": "Kunafa Taze Kadayif",
+"brand": "Renan",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8693730020015",
+"stores": ""
+},
+{
+"barcode": "8004030352513",
+"name": "Insalatissime delizia di mais",
+"brand": "Rio Mare",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8004030352513",
 "stores": ""
 },
 {
@@ -4717,6 +7737,56 @@
 "stores": ""
 },
 {
+"barcode": "8033837720034",
+"name": "Pomodorini di Puglia",
+"brand": "Rosso Gargano",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8033837720034",
+"stores": ""
+},
+{
+"barcode": "8033837724001",
+"name": "Pomodoro di Puglia Basilico",
+"brand": "Rosso Gargano",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8033837724001",
+"stores": ""
+},
+{
+"barcode": "8033837724025",
+"name": "Verdure Sugo",
+"brand": "Rosso Gargano",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8033837724025",
+"stores": ""
+},
+{
+"barcode": "8033837720775",
+"name": "Passata di puglia",
+"brand": "Rossogargano",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8033837720775",
+"stores": ""
+},
+{
+"barcode": "4711931037060",
+"name": "Mochi Strawberry Cheesecake",
+"brand": "Royal Family",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4711931037060",
+"stores": "Rewe"
+},
+{
 "barcode": "4711931007292",
 "name": "Mochi Thé Vert 210G",
 "brand": "Royal Family",
@@ -4724,7 +7794,47 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4711931007292",
-"stores": "Woolworths, Paris Store"
+"stores": "Paris Store, Woolworths"
+},
+{
+"barcode": "4711931037077",
+"name": "Mochi Tiramisu & Creme",
+"brand": "Royal Family",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4711931037077",
+"stores": "Rewe"
+},
+{
+"barcode": "4711931037015",
+"name": "Mochi: Chocolate Flavor",
+"brand": "Royal Family",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4711931037015",
+"stores": ""
+},
+{
+"barcode": "4711931005106",
+"name": "Red Bean Mochi",
+"brand": "ROYAL FAMILY",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4711931005106",
+"stores": "Woolworths"
+},
+{
+"barcode": "7891515560560",
+"name": "shwarm düner",
+"brand": "Sadia",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7891515560560",
+"stores": ""
 },
 {
 "barcode": "7091143309115",
@@ -4734,6 +7844,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/7091143309115",
+"stores": ""
+},
+{
+"barcode": "4004074846515",
+"name": "Crunchy chik'n burger",
+"brand": "Salomon Food World",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4004074846515",
 "stores": ""
 },
 {
@@ -4747,34 +7867,14 @@
 "stores": "Mango Supermarked"
 },
 {
-"barcode": "8801073113312",
-"name": "Buldak Cheese Hot Chicken Flavor Ramen",
+"barcode": "8801073211254",
+"name": "Buldak Artificial Spicy Chicken Flavor Ramen",
 "brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801073113312",
-"stores": "Auchan"
-},
-{
-"barcode": "8801073113404",
-"name": "Buldak Curry",
-"brand": "samyang",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8801073113404",
-"stores": "Tain Kim Heng"
-},
-{
-"barcode": "8801073110502",
-"name": "buldak hot chicken black",
-"brand": "Samyang",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8801073110502",
-"stores": "freshasia.de, Carrefour, Terramar"
+"url": "https://world.openfoodfacts.org/product/8801073211254",
+"stores": "21°C Asia"
 },
 {
 "barcode": "8801073113893",
@@ -4784,67 +7884,107 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801073113893",
-"stores": "K-Supermarket"
+"stores": "K Supermarket"
 },
 {
-"barcode": "8801073113428",
-"name": "Buldak Hot Chicken Flavour Ramen 2x spicy",
+"barcode": "8801073114531",
+"name": "Buldak Hot Chicken Flavor Ramen Kimchi",
 "brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801073113428",
-"stores": "Netto, REWE"
-},
-{
-"barcode": "8801073411395",
-"name": "Buldak Hot Sauce 2x Spicy",
-"brand": "Samyang",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8801073411395",
+"url": "https://world.openfoodfacts.org/product/8801073114531",
 "stores": ""
 },
 {
-"barcode": "8801073142312",
-"name": "Buldak Spicy Chicken Carbonara",
+"barcode": "8801073411388",
+"name": "Buldak Hot Chicken Flavor Sauce",
 "brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801073142312",
-"stores": "supermarket, Woolworths, Oliven Eksotisk Mat"
+"url": "https://world.openfoodfacts.org/product/8801073411388",
+"stores": "Malina, Woolworths"
+},
+{
+"barcode": "8801073116467",
+"name": "Buldak hot chicken Flavour Ramen",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116467",
+"stores": "Ah"
+},
+{
+"barcode": "8801073116474",
+"name": "Buldak HOT Chicken Flavour Ramen Cheese Flavour",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116474",
+"stores": "Ah"
+},
+{
+"barcode": "8801073115378",
+"name": "Buldak Hot Chicken Rose",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073115378",
+"stores": ""
+},
+{
+"barcode": "8801073411432",
+"name": "Buldak hot sauce",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073411432",
+"stores": ""
 },
 {
 "barcode": "0074603005922",
 "name": "Chacharoni Blackbean Sauce Ramen",
-"brand": "samyang",
+"brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0074603005922",
-"stores": "Tain Kim Heng, Asian Market, go asia"
+"stores": "Asian Market, Tain Kim Heng, Go Asia"
+},
+{
+"barcode": "8801073115514",
+"name": "Habanero Lime Flavor Ramen",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073115514",
+"stores": "Mango Supermarked"
+},
+{
+"barcode": "8801073110502",
+"name": "HOT Chicken Flavor Ramen",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073110502",
+"stores": "Ah"
 },
 {
 "barcode": "8801073115057",
 "name": "Hot-Pepper Stir-Fried Ramen",
-"brand": "SamYang",
+"brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8801073115057",
 "stores": ""
-},
-{
-"barcode": "8801073113947",
-"name": "Jjajang Hot Chicken Flavor Ramen",
-"brand": "SAMYANG",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8801073113947",
-"stores": "Go Asia"
 },
 {
 "barcode": "8801073115422",
@@ -4857,14 +7997,44 @@
 "stores": "Mercado Yajia"
 },
 {
-"barcode": "8801073211216",
-"name": "Samyang 2X Spicy Bowl",
+"barcode": "8801073113428",
+"name": "Samyang 2x buldak spicy ramen",
 "brand": "Samyang",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8801073211216",
-"stores": "Woolworths"
+"url": "https://world.openfoodfacts.org/product/8801073113428",
+"stores": "Netto, REWE"
+},
+{
+"barcode": "8801073116849",
+"name": "Samyang tangle garlic oil",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116849",
+"stores": ""
+},
+{
+"barcode": "8801073116863",
+"name": "Tangle Creamy Bulgogi Flavour Pasta",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116863",
+"stores": ""
+},
+{
+"barcode": "8801073116832",
+"name": "tangle creamy mushrooms",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116832",
+"stores": ""
 },
 {
 "barcode": "8801073114685",
@@ -4887,6 +8057,26 @@
 "stores": ""
 },
 {
+"barcode": "8801073113947",
+"name": "سام يانج نودلز بالدجاج الحار",
+"brand": "Samyang",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073113947",
+"stores": "Go Asia"
+},
+{
+"barcode": "8719325004434",
+"name": "Seren Sucuk",
+"brand": "Sancak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8719325004434",
+"stores": ""
+},
+{
 "barcode": "4260024180096",
 "name": "Gesüßte Schlagcreme",
 "brand": "Schlagfix",
@@ -4897,24 +8087,24 @@
 "stores": ""
 },
 {
-"barcode": "4260024180089",
-"name": "Schlagcreme",
-"brand": "Schlagfix",
+"barcode": "8008698024188",
+"name": "PAN RUSTICO",
+"brand": "Schär",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260024180089",
-"stores": "Kupsch, Σκλαβενίτης, EDEKA, rohlik.cz"
+"url": "https://world.openfoodfacts.org/product/8008698024188",
+"stores": "Lidl"
 },
 {
-"barcode": "4260024180270",
-"name": "Sprühfertige Schlagcreme",
-"brand": "Schlagfix",
+"barcode": "4260188630024",
+"name": "TAVUK Sosis",
+"brand": "Se LIN",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260024180270",
-"stores": "Puro shop, Billa"
+"url": "https://world.openfoodfacts.org/product/4260188630024",
+"stores": ""
 },
 {
 "barcode": "5411944105822",
@@ -4927,6 +8117,26 @@
 "stores": ""
 },
 {
+"barcode": "4260659590109",
+"name": "Falafel",
+"brand": "Sebat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260659590109",
+"stores": ""
+},
+{
+"barcode": "4260382191000",
+"name": "Mantı",
+"brand": "Sebat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260382191000",
+"stores": ""
+},
+{
 "barcode": "3156889725323",
 "name": "Concentrate of African Spices for Fish",
 "brand": "Secret",
@@ -4934,6 +8144,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3156889725323",
+"stores": ""
+},
+{
+"barcode": "8718868538598",
+"name": "Adana Kebab",
+"brand": "Sel-In",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8718868538598",
 "stores": ""
 },
 {
@@ -4957,6 +8177,66 @@
 "stores": ""
 },
 {
+"barcode": "4047187002874",
+"name": "Sucuk",
+"brand": "Selam Seymen",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4047187002874",
+"stores": ""
+},
+{
+"barcode": "8801005171410",
+"name": "Gochujang",
+"brand": "Sempio",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801005171410",
+"stores": ""
+},
+{
+"barcode": "8801005000178",
+"name": "Sempio Gochujang korean chili paste 250g 3€. 12€",
+"brand": "Sempio",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801005000178",
+"stores": "Bulmag"
+},
+{
+"barcode": "4018342165260",
+"name": "Kyckling/kallunkorv",
+"brand": "Sentürk",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4018342165260",
+"stores": ""
+},
+{
+"barcode": "9556065000741",
+"name": "Baba Rendang  mix",
+"brand": "Serbuk rendang  babas",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9556065000741",
+"stores": ""
+},
+{
+"barcode": "8888166609594",
+"name": "Lemonia (Lemon Flavored Biscuits)",
+"brand": "Serena",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8888166609594",
+"stores": ""
+},
+{
 "barcode": "7331217261223",
 "name": "Original Corned Beef",
 "brand": "Sevan",
@@ -4964,6 +8244,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/7331217261223",
+"stores": ""
+},
+{
+"barcode": "8680659352907",
+"name": "Zitronensoße",
+"brand": "Sezgin Sayar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8680659352907",
+"stores": ""
+},
+{
+"barcode": "8009385331053",
+"name": "Spagetti",
+"brand": "Sgambaro",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8009385331053",
 "stores": ""
 },
 {
@@ -4987,13 +8287,33 @@
 "stores": "Super U"
 },
 {
-"barcode": "4009097010615",
-"name": "Wraps",
-"brand": "Sinnack",
+"barcode": "3760344350823",
+"name": "Choi's Ramyeon Chicken Flavour",
+"brand": "sias",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4009097010615",
+"url": "https://world.openfoodfacts.org/product/3760344350823",
+"stores": ""
+},
+{
+"barcode": "6194055551779",
+"name": "Harissa du Cap Bon Sicam",
+"brand": "Sicam",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6194055551779",
+"stores": ""
+},
+{
+"barcode": "8850999320007",
+"name": "Drinking Water",
+"brand": "SINGHA",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8850999320007",
 "stores": ""
 },
 {
@@ -5007,6 +8327,16 @@
 "stores": "Netto"
 },
 {
+"barcode": "4009097010615",
+"name": "Wraps",
+"brand": "Sinnack",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4009097010615",
+"stores": ""
+},
+{
 "barcode": "4009097010479",
 "name": "Wraps Mehrkorn mit Leinsamen",
 "brand": "Sinnack",
@@ -5015,6 +8345,26 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4009097010479",
 "stores": "Netto"
+},
+{
+"barcode": "4002566004207",
+"name": "Joghurt",
+"brand": "Sirtakis JOGHURT",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4002566004207",
+"stores": ""
+},
+{
+"barcode": "5310133003782",
+"name": "Softi orange",
+"brand": "SL technology",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5310133003782",
+"stores": ""
 },
 {
 "barcode": "9346976000349",
@@ -5038,22 +8388,62 @@
 },
 {
 "barcode": "3870009000014",
-"name": "krip",
+"name": "",
 "brand": "Solana Tuzla",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3870009000014",
+"stores": "Spar"
+},
+{
+"barcode": "8888003250309",
+"name": "pata samoussa Spring",
+"brand": "Spring Home",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8888003250309",
 "stores": ""
 },
 {
-"barcode": "4040328042029",
-"name": "Saucisses de Vienne",
+"barcode": "5310005021777",
+"name": "Magnus Corn Puffs with peanuts",
+"brand": "Stobi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5310005021777",
+"stores": "Rewe"
+},
+{
+"barcode": "8906064233205",
+"name": "Butter Chicken Masala",
+"brand": "Suhana",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8906064233205",
+"stores": ""
+},
+{
+"barcode": "4040328033430",
+"name": "Saucisse De Volaille Aux Pistaches",
+"brand": "Sunsatbaktat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4040328033430",
+"stores": "Gortat"
+},
+{
+"barcode": "4040328002344",
+"name": "Sucuk saucisson à l’ail",
 "brand": "Suntan",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4040328042029",
+"url": "https://world.openfoodfacts.org/product/4040328002344",
 "stores": ""
 },
 {
@@ -5077,6 +8467,16 @@
 "stores": ""
 },
 {
+"barcode": "4040328081141",
+"name": "Frischkäse",
+"brand": "Suntat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4040328081141",
+"stores": ""
+},
+{
 "barcode": "4040328074372",
 "name": "Kaymak",
 "brand": "Suntat",
@@ -5084,6 +8484,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4040328074372",
+"stores": ""
+},
+{
+"barcode": "4040328042029",
+"name": "Saucisses de Vienne",
+"brand": "Suntat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4040328042029",
 "stores": ""
 },
 {
@@ -5104,7 +8514,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4040328086238",
-"stores": ""
+"stores": "Super U"
 },
 {
 "barcode": "4040328083398",
@@ -5125,6 +8535,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8690804355196",
 "stores": ""
+},
+{
+"barcode": "8690612502997",
+"name": "Börek",
+"brand": "SuperFresh",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690612502997",
+"stores": "Alim Markt"
 },
 {
 "barcode": "0608171025015",
@@ -5167,6 +8587,26 @@
 "stores": ""
 },
 {
+"barcode": "5407003034752",
+"name": "Agave Sirup",
+"brand": "SYRUP",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5407003034752",
+"stores": ""
+},
+{
+"barcode": "9011900134727",
+"name": "Garlic Pepper Sauce",
+"brand": "Tabasco",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/9011900134727",
+"stores": ""
+},
+{
 "barcode": "0011210002173",
 "name": "Gewürz - Tabasco Classic",
 "brand": "Tabasco",
@@ -5184,7 +8624,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/0011210006508",
-"stores": "Delhaize, HIT"
+"stores": "Delhaize, Hit"
 },
 {
 "barcode": "8809061670380",
@@ -5197,6 +8637,16 @@
 "stores": "Asia Supermarkt"
 },
 {
+"barcode": "4589479572097",
+"name": "Halal Certified Baumkuchen Cake (Chocolate)",
+"brand": "Taiyo",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4589479572097",
+"stores": ""
+},
+{
 "barcode": "8606108498279",
 "name": "Adela Riza",
 "brand": "Tako",
@@ -5207,6 +8657,26 @@
 "stores": ""
 },
 {
+"barcode": "8719992004065",
+"name": "Spicy Chicken Tenders",
+"brand": "Tammo‘s Food",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8719992004065",
+"stores": ""
+},
+{
+"barcode": "00455268",
+"name": "Rindersalami",
+"brand": "Tamtürk",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/00455268",
+"stores": ""
+},
+{
 "barcode": "4040357012925",
 "name": "SIGIR DILIM SALAM",
 "brand": "TAMTÜRK",
@@ -5214,6 +8684,46 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4040357012925",
+"stores": ""
+},
+{
+"barcode": "8801073116825",
+"name": "chunky Tomato",
+"brand": "Tangle",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116825",
+"stores": ""
+},
+{
+"barcode": "8801073116405",
+"name": "Tangle Noodles",
+"brand": "Tangle",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8801073116405",
+"stores": ""
+},
+{
+"barcode": "8858702411806",
+"name": "Taokaenoi Crispy Seaweed (japanese Sauce Flavour)",
+"brand": "Tao Kae Noi",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8858702411806",
+"stores": ""
+},
+{
+"barcode": "6938957110685",
+"name": "Beef with Sauerkraut",
+"brand": "Tasty Treat",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/6938957110685",
 "stores": ""
 },
 {
@@ -5237,24 +8747,24 @@
 "stores": ""
 },
 {
-"barcode": "8011845001024",
-"name": "San Martini",
-"brand": "Tenuta San Martino",
+"barcode": "4823086115026",
+"name": "Eis Monaco Mango",
+"brand": "Three Bears",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8011845001024",
+"url": "https://world.openfoodfacts.org/product/4823086115026",
 "stores": ""
 },
 {
-"barcode": "8934663900372",
-"name": "Instant Reisnudelsuppe mit Hähnchenfleischgeschmack",
-"brand": "Thien Huong Food Joint Stock Company",
+"barcode": "4823086113060",
+"name": "Eis Pistachio",
+"brand": "Three Bears",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8934663900372",
-"stores": "Kaufland"
+"url": "https://world.openfoodfacts.org/product/4823086113060",
+"stores": ""
 },
 {
 "barcode": "4045198904392",
@@ -5277,6 +8787,26 @@
 "stores": ""
 },
 {
+"barcode": "7622202288333",
+"name": "toblerone",
+"brand": "Tobelerone",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7622202288333",
+"stores": ""
+},
+{
+"barcode": "7622201437336",
+"name": "Orange Twist",
+"brand": "Toblerone",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7622201437336",
+"stores": ""
+},
+{
 "barcode": "7312930002744",
 "name": "Toblerone schokoladen torte",
 "brand": "Toblerone",
@@ -5294,17 +8824,27 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/7614500010310",
-"stores": "Coop, Action"
+"stores": "Action, Coop"
+},
+{
+"barcode": "5904405412695",
+"name": "Tortilla",
+"brand": "Tortil Love",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5904405412695",
+"stores": ""
 },
 {
 "barcode": "29020805",
-"name": "ALDI TRADER JOE'S Röstzwiebeln 0.99€ 200g. Beutel 1kg 4.95€",
+"name": "Röstzwiebeln",
 "brand": "Trader Joe's",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/29020805",
-"stores": "ALDI, ALDI Nord, Trader Joe's"
+"stores": "Aldi, Aldi Nord"
 },
 {
 "barcode": "5017689020378",
@@ -5314,6 +8854,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5017689020378",
+"stores": ""
+},
+{
+"barcode": "8720301108633",
+"name": "Frühlingsrollen 60",
+"brand": "Tsingtao",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8720301108633",
 "stores": ""
 },
 {
@@ -5327,6 +8877,16 @@
 "stores": ""
 },
 {
+"barcode": "4022705028680",
+"name": "Rindswurst",
+"brand": "TURK-ET",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4022705028680",
+"stores": ""
+},
+{
 "barcode": "8851011119258",
 "name": "Mango in light syrup",
 "brand": "Twin Elephants",
@@ -5337,14 +8897,14 @@
 "stores": ""
 },
 {
-"barcode": "5319990708120",
-"name": "Pashtetë",
-"brand": "Uka",
+"barcode": "8850025000026",
+"name": "Refresh Eau de Noix de Coco",
+"brand": "UFC",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/5319990708120",
-"stores": "Oliven Eksotisk Mat"
+"url": "https://world.openfoodfacts.org/product/8850025000026",
+"stores": "Asda, Loblaws, London Drugs, Save On Foods, Sobeys, T&T"
 },
 {
 "barcode": "8690723163506",
@@ -5377,6 +8937,26 @@
 "stores": ""
 },
 {
+"barcode": "4262505160023",
+"name": "Uludağ Gazoz - Orange",
+"brand": "Uludag",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "Certifier: halal food authority",
+"url": "https://world.openfoodfacts.org/product/4262505160023",
+"stores": "Edeka, Netto Md"
+},
+{
+"barcode": "4262505160269",
+"name": "Uludağ Gazoz",
+"brand": "Uludağ",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4262505160269",
+"stores": ""
+},
+{
 "barcode": "8690723373400",
 "name": "Uludağ Gazoz Orange",
 "brand": "Uludağ",
@@ -5387,39 +8967,29 @@
 "stores": "Kaufland"
 },
 {
-"barcode": "8711327371002",
-"name": "Ben & Jerry's Half Baked",
-"brand": "Unilever norge",
+"barcode": "6009644653539",
+"name": "Pure Creatine Monohydrate powder",
+"brand": "USN",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8711327371002",
-"stores": "City Gross, Carrefour, Maxima"
+"url": "https://world.openfoodfacts.org/product/6009644653539",
+"stores": ""
 },
 {
-"barcode": "8711327370708",
-"name": "Chocolate Fudge Brownie",
-"brand": "Unilever norge",
+"barcode": "8683052666718",
+"name": "N'Joy!",
+"brand": "Veg'n Snack",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8711327370708",
-"stores": "Coop, carrefour.fr"
-},
-{
-"barcode": "8711327373105",
-"name": "Cookie Dough",
-"brand": "Unilever norge",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8711327373105",
+"url": "https://world.openfoodfacts.org/product/8683052666718",
 "stores": ""
 },
 {
 "barcode": "3850104008443",
 "name": "Podravka Vegeta Würzmischung mit Gemüse",
-"brand": "VegetaPodravka",
+"brand": "Vegeta",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -5447,6 +9017,16 @@
 "stores": ""
 },
 {
+"barcode": "5202390015434",
+"name": "Bloc saveur cheddar",
+"brand": "Violife",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5202390015434",
+"stores": "Amazon, Carrefour, Colruyt, Delhaize, Edeka"
+},
+{
 "barcode": "5202390024238",
 "name": "Bloc saveur Emmental",
 "brand": "Violife",
@@ -5454,7 +9034,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390024238",
-"stores": "Delhaize, EDEKA, Amazon, Carrefour, Colruyt, Match"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
 },
 {
 "barcode": "5202390021121",
@@ -5474,7 +9054,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390021510",
-"stores": "Carrefour, Amazon, Delhaize, Colruyt, EDEKA, Match"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
 },
 {
 "barcode": "5202390024368",
@@ -5484,7 +9064,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390024368",
-"stores": "Colruyt, Carrefour, Amazon, Delhaize, Match, Cora"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Match"
 },
 {
 "barcode": "5202390024597",
@@ -5494,7 +9074,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390024597",
-"stores": "Delhaize, Colruyt, Carrefour, EDEKA, Amazon, Match"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
 },
 {
 "barcode": "5202390019319",
@@ -5514,7 +9094,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390018855",
-"stores": "Colruyt, Carrefour, EDEKA, Amazon, Delhaize, Match"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
 },
 {
 "barcode": "5202390024221",
@@ -5524,17 +9104,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390024221",
-"stores": "Colruyt, Carrefour, EDEKA, Amazon, Delhaize, Match"
+"stores": "Amazon, Carrefour, Carrefour Trifontaine, Colruyt, Cora, Delhaize"
 },
 {
-"barcode": "5202390015885",
-"name": "Tranches saveur Cheddar",
+"barcode": "5202390013836",
+"name": "Supreme Creamy",
 "brand": "Violife",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/5202390015885",
-"stores": "Amazon, Delhaize, Colruyt, Carrefour, EDEKA, Match"
+"url": "https://world.openfoodfacts.org/product/5202390013836",
+"stores": "Amazon, Carrefour, Colruyt, Continente, Cora, Delhaize"
 },
 {
 "barcode": "5202390024214",
@@ -5544,7 +9124,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390024214",
-"stores": "Colruyt, Carrefour, EDEKA, Delhaize, Amazon, Match"
+"stores": "Amazon, Carrefour, Carrefour Trifontaine, Colruyt, Cora, Delhaize"
 },
 {
 "barcode": "5202390016325",
@@ -5554,17 +9134,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/5202390016325",
-"stores": "EDEKA, Carrefour, Amazon, Colruyt, Delhaize, Cora"
-},
-{
-"barcode": "5202390015878",
-"name": "Violife 100% vegan original flavour slices",
-"brand": "Violife",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/5202390015878",
-"stores": "Delhaize, Colruyt, Carrefour, EDEKA, Amazon, Match"
+"stores": "Amazon, Carrefour, Colruyt, Cora, Delhaize, Edeka"
 },
 {
 "barcode": "5202390023224",
@@ -5597,14 +9167,14 @@
 "stores": "Kaufland"
 },
 {
-"barcode": "5053827199438",
-"name": "Crunchy Muesli Cacao & Hazelnut",
-"brand": "W.K. Kellogg",
+"barcode": "4712905016043",
+"name": "Japane Style Sesame Mochi",
+"brand": "Walong",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
-"note": "Certifier: halal food authority",
-"url": "https://world.openfoodfacts.org/product/5053827199438",
-"stores": ""
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4712905016043",
+"stores": "Mix Markt"
 },
 {
 "barcode": "4260499040819",
@@ -5647,6 +9217,16 @@
 "stores": "Netto"
 },
 {
+"barcode": "4019467483697",
+"name": "Geflügel Bacon-Würfel",
+"brand": "WIESENHOF",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467483697",
+"stores": ""
+},
+{
 "barcode": "4019467470505",
 "name": "Geflügel-Bierschinken",
 "brand": "Wiesenhof",
@@ -5654,7 +9234,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4019467470505",
-"stores": "EDEKA"
+"stores": "Edeka"
 },
 {
 "barcode": "4019467483505",
@@ -5667,6 +9247,16 @@
 "stores": ""
 },
 {
+"barcode": "4019467470604",
+"name": "Geflügeljagdwurst",
+"brand": "Wiesenhof",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467470604",
+"stores": "Edeka, Rewe"
+},
+{
 "barcode": "4019467470000",
 "name": "Geflügelsalami",
 "brand": "Wiesenhof",
@@ -5674,7 +9264,17 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4019467470000",
-"stores": "EDEKA"
+"stores": "Edeka"
+},
+{
+"barcode": "4019467437904",
+"name": "Gegrillte Geflügel Brühwurst",
+"brand": "Wiesenhof",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467437904",
+"stores": "Rewe"
 },
 {
 "barcode": "4019467438307",
@@ -5704,17 +9304,27 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4019467438208",
-"stores": "EDEKA"
+"stores": "Edeka, Rewe"
 },
 {
 "barcode": "4019467470703",
 "name": "Mortadella",
-"brand": "Wiesenhof",
+"brand": "WIESENHOF",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4019467470703",
 "stores": ""
+},
+{
+"barcode": "4019467466706",
+"name": "Wiesenhof Geflügel Wiener, Geflügel",
+"brand": "Wiesenhof",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4019467466706",
+"stores": "Edeka"
 },
 {
 "barcode": "3700453800055",
@@ -5727,6 +9337,16 @@
 "stores": ""
 },
 {
+"barcode": "8997219060876",
+"name": "Banana Chips Dark Choco",
+"brand": "Woh naturally delicious",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8997219060876",
+"stores": "Go Asia"
+},
+{
 "barcode": "8053904630028",
 "name": "Konjac Grain",
 "brand": "Wokfoods",
@@ -5734,7 +9354,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630028",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Edeka, Esselunga"
 },
 {
 "barcode": "8053904630011",
@@ -5744,7 +9364,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630011",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Edeka, Esselunga"
 },
 {
 "barcode": "8053904630004",
@@ -5754,7 +9374,7 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8053904630004",
-"stores": "Carrefour, Auchan, Coop, Migross, Conad, Jumbo"
+"stores": "Auchan, Carrefour, Conad, Coop, Edeka, Esselunga"
 },
 {
 "barcode": "8053904630592",
@@ -5787,6 +9407,26 @@
 "stores": "Woolworths"
 },
 {
+"barcode": "4710597050475",
+"name": "Plat Végétarien Abalone",
+"brand": "Wu chung",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4710597050475",
+"stores": ""
+},
+{
+"barcode": "4710597100828",
+"name": "Mock Duck",
+"brand": "Wu Chung Brand",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4710597100828",
+"stores": "Paris Store, Tamda"
+},
+{
 "barcode": "4013138010625",
 "name": "Corn Flakes, Ohne Zuckerzusatz",
 "brand": "Wurzener",
@@ -5809,22 +9449,32 @@
 {
 "barcode": "4031446863719",
 "name": "Apfel Chips",
-"brand": "xox",
+"brand": "XOX Snack",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4031446863719",
-"stores": "Thomas Philipps"
+"stores": "Edeka, Kaufland, Thomas Philipps"
 },
 {
-"barcode": "4031446820453",
-"name": "Krupuk",
-"brand": "XOX",
+"barcode": "8804074000063",
+"name": "drinkable Konjac Jelly",
+"brand": "YaCoya",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4031446820453",
-"stores": "Netto"
+"url": "https://world.openfoodfacts.org/product/8804074000063",
+"stores": ""
+},
+{
+"barcode": "5701638139999",
+"name": "Weichkäse",
+"brand": "Yasar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5701638139999",
+"stores": ""
 },
 {
 "barcode": "4027394004137",
@@ -5867,6 +9517,16 @@
 "stores": ""
 },
 {
+"barcode": "4027394003864",
+"name": "Msnara Köy Peyniri",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394003864",
+"stores": ""
+},
+{
 "barcode": "4027394004083",
 "name": "Sosis",
 "brand": "Yayla",
@@ -5884,6 +9544,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4027394005370",
+"stores": ""
+},
+{
+"barcode": "4027394050721",
+"name": "Sucuk",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394050721",
 "stores": ""
 },
 {
@@ -5907,16 +9577,6 @@
 "stores": ""
 },
 {
-"barcode": "4027394050721",
-"name": "Sucuk",
-"brand": "Yayla",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4027394050721",
-"stores": ""
-},
-{
 "barcode": "4027394005707",
 "name": "Sucuk, Knoblauchwurst",
 "brand": "Yayla",
@@ -5934,6 +9594,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4027394005257",
+"stores": ""
+},
+{
+"barcode": "4027394005011",
+"name": "Tavuk Salami, Füme, Geflügelfleischwurst",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394005011",
 "stores": ""
 },
 {
@@ -5967,9 +9637,39 @@
 "stores": ""
 },
 {
+"barcode": "4027394005714",
+"name": "Yayla Sucuk",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394005714",
+"stores": ""
+},
+{
+"barcode": "4027394010411",
+"name": "Yayla Ücgen YAYLA dreieckiger Blätterteig Ücgen Yufka (23 Stück) 360g 2,49€",
+"brand": "Yayla Ücgen Yufka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394010411",
+"stores": ""
+},
+{
+"barcode": "0077521273497",
+"name": "Asia - Szechuan Kung Po Sauce",
+"brand": "Yeo's",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0077521273497",
+"stores": ""
+},
+{
 "barcode": "0077521273367",
 "name": "Plum sauce",
-"brand": "Yeo’s",
+"brand": "Yeo's",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -5977,14 +9677,24 @@
 "stores": "Tain Kim Heng"
 },
 {
-"barcode": "4712905016043",
-"name": "Japane Style Sesame Mochi",
-"brand": "Yuki & Love",
+"barcode": "8852018201021",
+"name": "Chicken Flavour",
+"brand": "Yum Yum",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4712905016043",
-"stores": "MIX-Markt"
+"url": "https://world.openfoodfacts.org/product/8852018201021",
+"stores": "Jumbo"
+},
+{
+"barcode": "8852018250012",
+"name": "Green Curry Flavour",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018250012",
+"stores": "Go Asia"
 },
 {
 "barcode": "8852018101147",
@@ -5994,42 +9704,62 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8852018101147",
-"stores": "Magasins U, REWE"
+"stores": "Magasins U, Rewe"
 },
 {
-"barcode": "8852018101055",
-"name": "Instant Nudeln Shrimps",
+"barcode": "8852018101079",
+"name": "Instant Nudeln, Curry Flavour",
 "brand": "Yum Yum",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101055",
-"stores": "Citymarket, Prisma"
-},
-{
-"barcode": "8852018101031",
-"name": "Instant Nudeln, Duck Flavour",
-"brand": "Yum Yum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101031",
-"stores": "Magasins U"
+"url": "https://world.openfoodfacts.org/product/8852018101079",
+"stores": "Jumbo"
 },
 {
 "barcode": "8852018101154",
-"name": "Japanese Chicken Flavor",
+"name": "Instant Nudeln, Japanese Chicken Flavor",
 "brand": "Yum Yum",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8852018101154",
-"stores": "REWE"
+"stores": "Ah"
+},
+{
+"barcode": "8852018101031",
+"name": "Instantnudeln Duck Flavour",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018101031",
+"stores": "Jumbo"
+},
+{
+"barcode": "8852018511052",
+"name": "Instantnudeln Huhngeschmack 5er-Pack",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018511052",
+"stores": "Ah"
+},
+{
+"barcode": "8852018101055",
+"name": "Shrimp Flavour",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018101055",
+"stores": "Ah"
 },
 {
 "barcode": "8852018102021",
 "name": "Tomyum Shrimp",
-"brand": "YUM YUM",
+"brand": "Yum Yum",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
@@ -6037,54 +9767,44 @@
 "stores": "Go Asia"
 },
 {
-"barcode": "8852018101017",
-"name": "Beef",
-"brand": "YumYum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101017",
-"stores": "Tang Frères, Irma.dk, Magasins U, Kaufland, Auchan, carrefour.fr"
-},
-{
-"barcode": "8852018250012",
-"name": "Green Curry Flavour",
-"brand": "YumYum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018250012",
-"stores": "go asia"
-},
-{
-"barcode": "8852018101079",
-"name": "Instant Noodles Curry Flavour",
-"brand": "YumYum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101079",
-"stores": "EDEKA, Magasins U, Kaufland"
-},
-{
-"barcode": "8852018101024",
-"name": "Instant Nudeln, Chicken Flavour",
-"brand": "YumYum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101024",
-"stores": "EDEKA, Irma.dk, Kaufland, carrefour.fr, REWE, Go Asia"
-},
-{
 "barcode": "8852018101062",
-"name": "Yum Yum Vegetable",
-"brand": "YumYum",
+"name": "Vegetable Flavour",
+"brand": "Yum Yum",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8852018101062",
-"stores": "EDEKA, Magasins U, Kaufland"
+"stores": "Jumbo"
+},
+{
+"barcode": "8852018101024",
+"name": "Yum Yum Hühnergeschmack",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018101024",
+"stores": "Jumbo"
+},
+{
+"barcode": "8852018101017",
+"name": "YumYum Beef",
+"brand": "Yum Yum",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018101017",
+"stores": "Jumbo"
+},
+{
+"barcode": "4260193517570",
+"name": "Sosis cocktail",
+"brand": "yumurcak",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260193517570",
+"stores": ""
 },
 {
 "barcode": "4251235831013",
@@ -6094,6 +9814,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4251235831013",
+"stores": ""
+},
+{
+"barcode": "4251871700698",
+"name": "Anadolu Mix Peynir",
+"brand": "Yörem",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251871700698",
 "stores": ""
 },
 {
@@ -6107,6 +9837,16 @@
 "stores": ""
 },
 {
+"barcode": "4251871703132",
+"name": "Salep",
+"brand": "Yörem",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251871703132",
+"stores": ""
+},
+{
 "barcode": "4260193512131",
 "name": "Taze Ücgen Yufka",
 "brand": "Yörem",
@@ -6114,6 +9854,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4260193512131",
+"stores": ""
+},
+{
+"barcode": "4251180203989",
+"name": "Sucuk Kasap",
+"brand": "Yörükoglu",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251180203989",
 "stores": ""
 },
 {
@@ -6167,6 +9917,16 @@
 "stores": ""
 },
 {
+"barcode": "5011061135766",
+"name": "Screamers Razz&Haz",
+"brand": "Zed Candy",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5011061135766",
+"stores": "Action"
+},
+{
 "barcode": "8697422630117",
 "name": "mushahid",
 "brand": "ZER",
@@ -6174,6 +9934,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8697422630117",
+"stores": ""
+},
+{
+"barcode": "00000008",
+"name": "Aberfeldy 12 years",
+"brand": "Zuegg",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/00000008",
 "stores": ""
 },
 {
@@ -6197,18 +9967,18 @@
 "stores": ""
 },
 {
-"barcode": "4002566002241",
-"name": "Kaşar Peyniri, Schnittkäse",
-"brand": "Ömur",
+"barcode": "5949040205165",
+"name": "Pretzels caramelised Orion",
+"brand": "Éléphant",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4002566002241",
+"url": "https://world.openfoodfacts.org/product/5949040205165",
 "stores": ""
 },
 {
 "barcode": "4002566002470",
-"name": "Omur",
+"name": "Ömur Böreklik 60",
 "brand": "Ömur",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
@@ -6217,14 +9987,44 @@
 "stores": ""
 },
 {
-"barcode": "4002566002111",
-"name": "Yogurdu",
+"barcode": "4002566002241",
+"name": "Kaşar Peyniri, Schnittkäse",
 "brand": "Ömür",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
+"url": "https://world.openfoodfacts.org/product/4002566002241",
+"stores": ""
+},
+{
+"barcode": "4002566002111",
+"name": "Yogurdu",
+"brand": "ÖMÜR",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
 "url": "https://world.openfoodfacts.org/product/4002566002111",
-"stores": "Netto"
+"stores": "Netto Marken Discount"
+},
+{
+"barcode": "8693891700153",
+"name": "Dolmalık Patlican Kurusu",
+"brand": "Öncü",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8693891700153",
+"stores": ""
+},
+{
+"barcode": "8693730020886",
+"name": "Lavaş-Köy Ekmeği",
+"brand": "Öz Yufka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8693730020886",
+"stores": ""
 },
 {
 "barcode": "10270602",
@@ -6234,6 +10034,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/10270602",
+"stores": ""
+},
+{
+"barcode": "5412514930066",
+"name": "Dürüm",
+"brand": "Öz-Yul",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/5412514930066",
 "stores": ""
 },
 {
@@ -6267,13 +10077,43 @@
 "stores": ""
 },
 {
-"barcode": "4260193517570",
-"name": "Sosis cocktail",
+"barcode": "4260467593811",
+"name": "Tavuk Dilim Salam",
 "brand": "Özyörem",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
 "note": "",
-"url": "https://world.openfoodfacts.org/product/4260193517570",
+"url": "https://world.openfoodfacts.org/product/4260467593811",
+"stores": ""
+},
+{
+"barcode": "4260467596294",
+"name": "Vegan Bulgur Balls",
+"brand": "Özyörem",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260467596294",
+"stores": ""
+},
+{
+"barcode": "4260467596317",
+"name": "Vegan Bulgur Balls",
+"brand": "Özyörem",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4260467596317",
+"stores": ""
+},
+{
+"barcode": "4251871704450",
+"name": "özyörem kasekrainer",
+"brand": "Özyörem",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4251871704450",
 "stores": ""
 },
 {
@@ -6347,6 +10187,26 @@
 "stores": ""
 },
 {
+"barcode": "4026279002022",
+"name": "Tavuksosis",
+"brand": "Şakir",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4026279002022",
+"stores": ""
+},
+{
+"barcode": "3800061609801",
+"name": "",
+"brand": "Престиж",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3800061609801",
+"stores": ""
+},
+{
 "barcode": "3800061605902",
 "name": "Ная вафли класик",
 "brand": "Престиж",
@@ -6364,6 +10224,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/6959212300917",
+"stores": ""
+},
+{
+"barcode": "0855434002966",
+"name": "Johar Joshanda",
+"brand": "شاي اعشاب",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/0855434002966",
 "stores": ""
 },
 {
