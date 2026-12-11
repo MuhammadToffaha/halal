@@ -42,13 +42,12 @@ class InstallReceiver : BroadcastReceiver() {
     }
 }
 
-/** After the app was replaced by a newer version: short "updated" notification. */
+/** After the app was replaced by a newer version: keep the daily check scheduled (silently). */
 class UpdatedReceiver : BroadcastReceiver() {
     override fun onReceive(ctx: Context, intent: Intent) {
         if (intent.action != Intent.ACTION_MY_PACKAGE_REPLACED) return
         Lang.init(ctx)
         // silent: no "updated" notification
-        )
         UpdateWorker.schedule(ctx)
     }
 }
