@@ -36,31 +36,31 @@ fun SourcesScreen(state: AppState, onBack: () -> Unit) {
     ) {
         item {
             TextButton(onClick = onBack, modifier = Modifier.padding(top = 4.dp)) {
-                Text(L("← ⚙️ Settings", "← ⚙️ Einstellungen"))
+                Text(L("← Settings", "← Einstellungen"))
             }
-            SectionTitle(L("📚 Halal sources", "📚 Halal-Quellen"))
-            Text(L("European certifiers & references. Use 🔎 Search tab to search inside them.", "Europäische Zertifizierer & Referenzen. Im 🔎 Suche-Tab kannst du darin suchen."), fontSize = 13.sp)
+            SectionTitle(L("Halal sources", "Halal-Quellen"))
+            Text(L("European certifiers & references. Use Search tab to search inside them.", "Europäische Zertifizierer & Referenzen. Im Suche-Tab kannst du darin suchen."), fontSize = 13.sp)
         }
         items(d.resources) { r ->
             Card(
                 Modifier.fillMaxWidth(),
-                border = BorderStroke(1.dp, Gold.copy(alpha = 0.45f)),
+                border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
                 colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
             ) {
                 Column(Modifier.padding(12.dp)) {
                     Text("${r.country} ${r.name}", fontWeight = FontWeight.SemiBold)
                     if (r.description.isNotBlank()) Text(r.description, fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    if (r.url.isNotBlank()) TextButton(onClick = { ctx.openUrl(r.url) }) { Text(L("🌐 Open website", "🌐 Webseite öffnen")) }
+                    if (r.url.isNotBlank()) TextButton(onClick = { ctx.openUrl(r.url) }) { Text(L("Open website", "Webseite öffnen")) }
                 }
             }
         }
         item {
             Text(
                 L(
-                    "⚖️ How verdicts work: 1) your verified Halal database on GitHub, 2) halal label (auto list / Open Food Facts), " +
+                    "How verdicts work: 1) your verified Halal database on GitHub, 2) halal label (auto list / Open Food Facts), " +
                         "3) ingredient check (pork, alcohol, gelatine, carmine, animal emulsifiers, meat…). " +
                         "“No haram ingredients found” is NOT a certificate.",
-                    "⚖️ So entsteht das Ergebnis: 1) deine geprüfte Halal-Datenbank auf GitHub, 2) Halal-Siegel (Auto-Liste / Open Food Facts), " +
+                    "So entsteht das Ergebnis: 1) deine geprüfte Halal-Datenbank auf GitHub, 2) Halal-Siegel (Auto-Liste / Open Food Facts), " +
                         "3) Zutatenprüfung (Schwein, Alkohol, Gelatine, Karmin, tierische Emulgatoren, Fleisch…). " +
                         "„Keine Haram-Zutaten gefunden“ ist KEIN Zertifikat."
                 ),
@@ -78,9 +78,9 @@ fun UpdateBanner(state: AppState) {
     Surface(color = Color(0xFFFFF3CD), modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(horizontal = 12.dp, vertical = 6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(L("🎉 New version: ", "🎉 Neue Version: ") + r.name, color = Color(0xFF5D4300), modifier = Modifier.weight(1f))
+                Text(L("New version: ", "Neue Version: ") + r.name, color = Color(0xFF5D4300), modifier = Modifier.weight(1f))
                 TextButton(onClick = { state.installUpdate() }, enabled = state.updateProgress == null) {
-                    Text(L("⬇️ Update", "⬇️ Aktualisieren"))
+                    Text(L("Update", "Aktualisieren"))
                 }
             }
             state.updateProgress?.let { LinearProgressIndicator(progress = { it }, modifier = Modifier.fillMaxWidth()) }

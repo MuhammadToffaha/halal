@@ -58,22 +58,22 @@ data class Product(
 data class Finding(val level: Level, val label: String, val note: String, val matched: String)
 
 enum class Verdict(
-    val emoji: String, val title: String, val subtitle: String, val color: Long,
+    val icon: String, val title: String, val subtitle: String, val color: Long,
     private val titleDe: String, private val subtitleDe: String,
 ) {
-    HALAL_CERTIFIED("✅", "HALAL", "Halal certification label on product", 0xFF1E8E3E,
+    HALAL_CERTIFIED("circle-check", "HALAL", "Halal certification label on product", 0xFF2F7A4B,
         "HALAL", "Halal-Siegel auf dem Produkt"),
-    HALAL_LISTED("✅", "HALAL", "Confirmed in Halal database", 0xFF1E8E3E,
+    HALAL_LISTED("circle-check", "HALAL", "Confirmed in Halal database", 0xFF2F7A4B,
         "HALAL", "In der Halal-Datenbank bestätigt"),
-    NO_HARAM_FOUND("🟢", "No haram ingredients found", "Not certified · based on ingredient check", 0xFF558B2F,
+    NO_HARAM_FOUND("check", "No haram ingredients found", "Not certified · based on ingredient check", 0xFF4E7A3A,
         "Keine Haram-Zutaten gefunden", "Nicht zertifiziert · basiert auf Zutatenprüfung"),
-    DOUBTFUL("🟠", "DOUBTFUL · Mashbooh", "Contains questionable ingredients", 0xFFE67E00,
+    DOUBTFUL("triangle-alert", "DOUBTFUL · Mashbooh", "Contains questionable ingredients", 0xFFA8650A,
         "ZWEIFELHAFT · Mashbooh", "Enthält fragliche Zutaten"),
-    HARAM("⛔", "NOT HALAL", "Contains haram ingredients", 0xFFC62828,
+    HARAM("octagon-x", "NOT HALAL", "Contains haram ingredients", 0xFFB3352B,
         "NICHT HALAL", "Enthält Haram-Zutaten"),
-    UNKNOWN("❔", "Unknown", "No ingredient list available", 0xFF607D8B,
+    UNKNOWN("circle-help", "Unknown", "No ingredient list available", 0xFF62645F,
         "Unbekannt", "Keine Zutatenliste vorhanden"),
-    NOT_FOUND("❔", "Product not found", "Not in Open Food / Beauty Facts or Halal database", 0xFF607D8B,
+    NOT_FOUND("circle-help", "Product not found", "Not in Open Food / Beauty Facts or Halal database", 0xFF62645F,
         "Produkt nicht gefunden", "Nicht in Open Food / Beauty Facts oder Halal-Datenbank");
 
     val titleL get() = L(title, titleDe)

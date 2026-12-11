@@ -28,7 +28,7 @@ class InstallReceiver : BroadcastReceiver() {
                 } else {
                     Notify.show(
                         ctx, 2,
-                        L("⬆️ Halal update ready", "⬆️ Halal-Update bereit"),
+                        L("Halal update ready", "Halal-Update bereit"),
                         L("Tap to install. Next updates install silently.", "Tippen zum Installieren. Weitere Updates laufen automatisch."),
                         confirm
                     )
@@ -49,7 +49,7 @@ class UpdatedReceiver : BroadcastReceiver() {
         Lang.init(ctx)
         Notify.show(
             ctx, 1,
-            L("✅ Halal updated", "✅ Halal aktualisiert"),
+            L("Halal updated", "Halal aktualisiert"),
             L("Now on version ", "Jetzt Version ") + BuildConfig.VERSION_NAME,
             ctx.packageManager.getLaunchIntentForPackage(ctx.packageName)
         )

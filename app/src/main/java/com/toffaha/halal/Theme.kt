@@ -35,12 +35,13 @@ import androidx.compose.ui.unit.sp
 import kotlin.math.cos
 import kotlin.math.sin
 
-// 🕌 Islamic palette: emerald + gold on warm cream
-val Emerald = Color(0xFF0B6B43)
-val EmeraldDeep = Color(0xFF053B26)
-val Gold = Color(0xFFD4AF37)
-val GoldSoft = Color(0xFFE9D9A6)
-val Cream = Color(0xFFFBF7EC)
+// Direction: a German supermarket shelf label. Neutral greys; colour lives only in the verdict stamp.
+val Emerald = Color(0xFF2F7A4B)
+val EmeraldDeep = Color(0xFF1C1D1B)
+val Gold = Color(0xFF8A8A84)
+val GoldSoft = Color(0xFFEDEDEA)
+val Cream = Color(0xFFF4F4F2)
+val Ink = Color(0xFF1C1D1B)
 
 /** kept for older references */
 val Green = Emerald
@@ -49,19 +50,23 @@ val Green = Emerald
 fun HalalTheme(content: @Composable () -> Unit) {
     val scheme = if (isSystemInDarkTheme())
         darkColorScheme(
-            primary = Color(0xFF7BD8A6), onPrimary = EmeraldDeep,
-            secondary = Gold, onSecondary = EmeraldDeep,
-            secondaryContainer = Color(0xFF3A3114), onSecondaryContainer = GoldSoft,
-            background = Color(0xFF07170F), surface = Color(0xFF0C2218),
-            surfaceVariant = Color(0xFF14301F), onSurfaceVariant = Color(0xFFC9D6CC),
+            primary = Color(0xFFECECE9), onPrimary = Color(0xFF161715),
+            secondary = Color(0xFFA9A9A3), onSecondary = Color(0xFF161715),
+            secondaryContainer = Color(0xFF2A2B28), onSecondaryContainer = Color(0xFFECECE9),
+            background = Color(0xFF161715), surface = Color(0xFF161715), onSurface = Color(0xFFECECE9), onBackground = Color(0xFFECECE9),
+            surfaceVariant = Color(0xFF1F201E), onSurfaceVariant = Color(0xFFA9A9A3),
+            surfaceContainer = Color(0xFF1F201E),
+            outline = Color(0xFF3A3B38), outlineVariant = Color(0xFF2C2D2A),
         )
     else
         lightColorScheme(
-            primary = Emerald, onPrimary = Color.White,
-            secondary = Color(0xFFA8841E), onSecondary = Color.White,
-            secondaryContainer = GoldSoft, onSecondaryContainer = EmeraldDeep,
-            background = Cream, surface = Cream,
-            surfaceVariant = Color(0xFFF1EADA), onSurfaceVariant = Color(0xFF4F5B52),
+            primary = Ink, onPrimary = Color.White,
+            secondary = Color(0xFF5E5F5A), onSecondary = Color.White,
+            secondaryContainer = Color(0xFFE6E6E2), onSecondaryContainer = Ink,
+            background = Cream, surface = Cream, onSurface = Ink, onBackground = Ink,
+            surfaceVariant = Color.White, onSurfaceVariant = Color(0xFF5E5F5A),
+            surfaceContainer = Color.White,
+            outline = Color(0xFFC9C9C4), outlineVariant = Color(0xFFE2E2DE),
         )
     MaterialTheme(colorScheme = scheme, content = content)
 }
@@ -108,57 +113,29 @@ fun StarOrnament(size: Dp = 12.dp, color: Color = Gold) {
     Canvas(Modifier.size(size)) { star8(center, this.size.minDimension / 2, color) }
 }
 
-/** ── ✦ ── gold divider */
+/** Plain hairline divider */
 @Composable
 fun GoldDivider(modifier: Modifier = Modifier) {
-    Row(modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.weight(1f).height(1.dp).background(Brush.horizontalGradient(listOf(Color.Transparent, Gold))))
-        Spacer(Modifier.width(6.dp))
-        StarOrnament(10.dp)
-        Spacer(Modifier.width(6.dp))
-        Box(Modifier.weight(1f).height(1.dp).background(Brush.horizontalGradient(listOf(Gold, Color.Transparent))))
-    }
+    Box(modifier.fillMaxWidth().height(1.dp).background(MaterialTheme.colorScheme.outlineVariant))
 }
 
-/** Header: emerald gradient, gold star pattern, Arabic + Latin title */
+/** Header: flat, the 8-point star as a one-colour mark, the name, the basmala in quiet text */
 @Composable
 fun IslamicHeader() {
-    Box(
-        Modifier.fillMaxWidth()
-            .background(Brush.verticalGradient(listOf(EmeraldDeep, Emerald)))
-    ) {
-        IslamicPattern(Modifier.matchParentSize(), Gold.copy(alpha = 0.16f), 30.dp)
-        Column(
-            Modifier.fillMaxWidth().statusBarsPadding().padding(top = 10.dp, bottom = 8.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                StarOrnament(14.dp)
-                Spacer(Modifier.width(10.dp))
-                Text("حلال", color = Gold, fontSize = 26.sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Serif)
-                Spacer(Modifier.width(10.dp))
-                Text("Halal Scanner", color = Color.White, fontSize = 20.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.SemiBold)
-                Spacer(Modifier.width(10.dp))
-                StarOrnament(14.dp)
-            }
-            Text(
-                "بسم الله الرحمن الرحيم",
-                color = GoldSoft.copy(alpha = 0.9f), fontSize = 12.sp, fontFamily = FontFamily.Serif
-            )
+    Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background).statusBarsPadding()) {
+        Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+            StarOrnament(16.dp, Emerald)
+            Spacer(Modifier.width(8.dp))
+            Text("Halal Scanner", color = MaterialTheme.colorScheme.onBackground, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+            Spacer(Modifier.weight(1f))
+            Text("بسم الله الرحمن الرحيم", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
         }
-        Box(
-            Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(2.dp)
-                .background(Brush.horizontalGradient(listOf(Color.Transparent, Gold, Color.Transparent)))
-        )
+        Box(Modifier.fillMaxWidth().height(1.dp).background(MaterialTheme.colorScheme.outlineVariant))
     }
 }
 
-/** Section title with star: ✦ Title */
+/** Section title: plain text, hierarchy from size and colour */
 @Composable
 fun SectionTitle(text: String) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        StarOrnament(12.dp, MaterialTheme.colorScheme.secondary)
-        Spacer(Modifier.width(8.dp))
-        Text(text, fontWeight = FontWeight.Bold, fontSize = 17.sp, fontFamily = FontFamily.Serif, color = MaterialTheme.colorScheme.primary)
-    }
+    Text(text, fontWeight = FontWeight.SemiBold, fontSize = 15.sp, color = MaterialTheme.colorScheme.onSurface)
 }

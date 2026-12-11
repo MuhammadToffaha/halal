@@ -1,5 +1,6 @@
 package com.toffaha.halal
 
+import androidx.compose.foundation.layout.width
 import android.Manifest
 import android.content.pm.PackageManager
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -95,7 +96,7 @@ fun ScanScreen(state: AppState) {
                 // aiming frame
                 Box(
                     Modifier.fillMaxWidth(0.8f).height(150.dp)
-                        .border(BorderStroke(3.dp, Gold), RoundedCornerShape(16.dp))
+                        .border(BorderStroke(2.dp, Color.White), RoundedCornerShape(12.dp))
                 )
                 Text(
                     L("Point the camera at the barcode", "Kamera auf den Barcode richten"),
@@ -109,12 +110,12 @@ fun ScanScreen(state: AppState) {
                     modifier = Modifier.align(Alignment.BottomEnd).padding(12.dp)
                 ) {
                     Surface(shape = RoundedCornerShape(50), color = Color.Black.copy(alpha = 0.5f)) {
-                        Text(if (torch) L("🔦 On", "🔦 An") else L("🔦 Off", "🔦 Aus"), color = Color.White, modifier = Modifier.padding(horizontal = 14.dp, vertical = 8.dp))
+                        Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) { LineIcon("flashlight", 18.dp, Color.White); Spacer(Modifier.width(8.dp)); Text(if (torch) L("On", "An") else L("Off", "Aus"), color = Color.White) }
                     }
                 }
             } else {
                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(24.dp)) {
-                    Text("📷", fontSize = 56.sp)
+                    LineIcon("camera", 44.dp, Color.White)
                     Text(L("Camera permission is needed to scan barcodes", "Kamerazugriff wird zum Scannen benötigt"), color = Color.White, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(12.dp))
                     Button(onClick = { launcher.launch(Manifest.permission.CAMERA) }) { Text(L("Allow camera", "Kamera erlauben")) }
@@ -147,7 +148,7 @@ fun ScanScreen(state: AppState) {
             OutlinedTextField(
                 value = manual,
                 onValueChange = { manual = it.filter(Char::isDigit).take(14) },
-                label = { Text(L("⌨️ Or type barcode", "⌨️ Oder Barcode eingeben")) },
+                label = { Text(L("Or type barcode", "Oder Barcode eingeben")) },
                 singleLine = true,
                 keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Search),
                 keyboardActions = KeyboardActions(onSearch = { state.lookup(manual) }),

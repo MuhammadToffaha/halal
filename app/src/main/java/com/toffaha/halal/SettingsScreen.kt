@@ -50,12 +50,12 @@ fun SettingsScreen(state: AppState, onSources: () -> Unit) {
         Card(
             onClick = onSources,
             modifier = Modifier.fillMaxWidth(),
-            border = BorderStroke(1.dp, Gold),
+            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.secondaryContainer)
         ) {
             Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    SectionTitle(L("📚 Halal sources", "📚 Halal-Quellen"))
+                    SectionTitle(L("Halal sources", "Halal-Quellen"))
                     Text(
                         L("Certifiers & references (${d.resources.size})", "Zertifizierer & Referenzen (${d.resources.size})"),
                         fontSize = 13.sp
@@ -66,32 +66,32 @@ fun SettingsScreen(state: AppState, onSources: () -> Unit) {
         }
 
         // 🌐 Language
-        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, Gold.copy(alpha = 0.45f)), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                SectionTitle(L("🌐 Language", "🌐 Sprache"))
+                SectionTitle(L("Language", "Sprache"))
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    FilterChip(selected = !Lang.german, onClick = { Lang.set(ctx, false) }, label = { Text("🇬🇧 English") })
-                    FilterChip(selected = Lang.german, onClick = { Lang.set(ctx, true) }, label = { Text("🇩🇪 Deutsch") })
+                    FilterChip(selected = !Lang.german, onClick = { Lang.set(ctx, false) }, label = { Text("English") })
+                    FilterChip(selected = Lang.german, onClick = { Lang.set(ctx, true) }, label = { Text("Deutsch") })
                 }
             }
         }
 
         // ⬆️ App update
-        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, Gold.copy(alpha = 0.45f)), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                SectionTitle(L("⬆️ App update", "⬆️ App-Update"))
-                Text(L("📱 Installed: ", "📱 Installiert: ") + BuildConfig.VERSION_NAME)
+                SectionTitle(L("App update", "App-Update"))
+                Text(L("Installed: ", "Installiert: ") + BuildConfig.VERSION_NAME)
                 val r = state.release
                 if (r != null) {
-                    Text(L("🎉 New version available: ", "🎉 Neue Version verfügbar: ") + r.name)
+                    Text(L("New version available: ", "Neue Version verfügbar: ") + r.name)
                     if (r.notes.isNotBlank()) Text(r.notes.take(400), fontSize = 13.sp)
                     Button(onClick = { state.installUpdate() }, enabled = state.updateProgress == null, modifier = Modifier.fillMaxWidth()) {
-                        Text(L("⬇️ Download & install", "⬇️ Herunterladen & installieren"))
+                        Text(L("Download & install", "Herunterladen & installieren"))
                     }
                     state.updateProgress?.let { LinearProgressIndicator(progress = { it }, modifier = Modifier.fillMaxWidth()) }
                 } else {
                     Button(onClick = { state.checkUpdate(true) }, modifier = Modifier.fillMaxWidth()) {
-                        Text(L("🔄 Check for updates", "🔄 Nach Updates suchen"))
+                        Text(L("Check for updates", "Nach Updates suchen"))
                     }
                 }
                 state.updateMsg?.let { Text(it) }
@@ -104,7 +104,7 @@ fun SettingsScreen(state: AppState, onSources: () -> Unit) {
                 LifecycleResumeEffect(Unit) { canInstall = Updater.canInstall(ctx); onPauseOrDispose {} }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text(L("🤫 Silent auto-update", "🤫 Stilles Auto-Update"), fontWeight = FontWeight.SemiBold)
+                        Text(L("Silent auto-update", "Stilles Auto-Update"), fontWeight = FontWeight.SemiBold)
                         Text(
                             L("Checks once a day and installs new versions in the background.",
                               "Prüft einmal am Tag und installiert neue Versionen im Hintergrund."),
@@ -118,15 +118,15 @@ fun SettingsScreen(state: AppState, onSources: () -> Unit) {
                 }
                 if (auto) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(L("📶 Wi-Fi only", "📶 Nur über WLAN"), modifier = Modifier.weight(1f))
+                        Text(L("Wi-Fi only", "Nur über WLAN"), modifier = Modifier.weight(1f))
                         Switch(checked = wifi, onCheckedChange = { wifi = it; AppPrefs.setWifiOnly(ctx, it) })
                     }
                     if (!canInstall) {
                         OutlinedButton(onClick = { Updater.askInstallPermission(ctx) }, modifier = Modifier.fillMaxWidth()) {
-                            Text(L("🔓 Allow Halal to install updates", "🔓 Halal Updates installieren lassen"))
+                            Text(L("Allow Halal to install updates", "Halal Updates installieren lassen"))
                         }
                     } else {
-                        Text(L("✅ Ready", "✅ Bereit"), fontSize = 13.sp, color = MaterialTheme.colorScheme.primary)
+                        Text(L("Ready", "Bereit"), fontSize = 13.sp, color = MaterialTheme.colorScheme.primary)
                     }
                     Text(
                         L("ℹ️ Android rule: the first update asks once, all later updates install silently (Android 12+).",
@@ -138,23 +138,23 @@ fun SettingsScreen(state: AppState, onSources: () -> Unit) {
         }
 
         // 📗 Data
-        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, Gold.copy(alpha = 0.45f)), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
+        Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                SectionTitle(L("📗 Halal database", "📗 Halal-Datenbank"))
-                Text(L("🏷️ Halal-labelled products (Germany): ", "🏷️ Halal-gekennzeichnete Produkte (DE): ") +
+                SectionTitle(L("Halal database", "Halal-Datenbank"))
+                Text(L("Halal-labelled products (Germany): ", "Halal-gekennzeichnete Produkte (DE): ") +
                     d.imported.size + (if (d.importedUpdated.isNotBlank()) " · ${d.importedUpdated}" else ""))
-                Text(L("✍️ Your verified products: ", "✍️ Deine geprüften Produkte: ") + d.products.size)
-                Text(L("🧪 Ingredient rules: ", "🧪 Zutaten-Regeln: ") + d.rules.size +
+                Text(L("Your verified products: ", "Deine geprüften Produkte: ") + d.products.size)
+                Text(L("Ingredient rules: ", "Zutaten-Regeln: ") + d.rules.size +
                     (if (d.rulesVersion.isNotBlank()) " · ${d.rulesVersion}" else ""))
-                d.lastSync?.let { Text(L("🔄 Last sync: ", "🔄 Zuletzt synchronisiert: ") + it, fontSize = 13.sp) }
+                d.lastSync?.let { Text(L("Last sync: ", "Zuletzt synchronisiert: ") + it, fontSize = 13.sp) }
                 OutlinedButton(onClick = { state.syncData() }, modifier = Modifier.padding(top = 4.dp)) {
-                    Text(L("🔄 Sync data now", "🔄 Daten jetzt synchronisieren"))
+                    Text(L("Sync data now", "Daten jetzt synchronisieren"))
                 }
             }
         }
 
         GoldDivider(Modifier.padding(vertical = 4.dp))
-        TextButton(onClick = { ctx.openUrl(Config.REPO_URL) }, modifier = Modifier.align(Alignment.CenterHorizontally)) { Text("🐙 GitHub") }
+        TextButton(onClick = { ctx.openUrl(Config.REPO_URL) }, modifier = Modifier.align(Alignment.CenterHorizontally)) { Text("GitHub") }
         Text("Designed by Muhammad Toffaha", fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant,
             modifier = Modifier.align(Alignment.CenterHorizontally).padding(bottom = 8.dp))
     }

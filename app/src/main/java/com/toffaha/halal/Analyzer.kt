@@ -71,11 +71,11 @@ object Analyzer {
                 "haram" -> Verdict.HARAM
                 else -> Verdict.DOUBTFUL
             }
-            reasons += L("📗 Halal database: ", "📗 Halal-Datenbank: ") + listed.status.uppercase() +
+            reasons += L("Halal database: ", "Halal-Datenbank: ") + listed.status.uppercase() +
                 (if (listed.source.isNotBlank()) L(" · source: ", " · Quelle: ") + listed.source else "")
-            if (listed.note.isNotBlank()) reasons += "📝 ${listed.note}"
-            if (listed.stores.isNotBlank()) reasons += L("🏪 Sold at: ", "🏪 Erhältlich bei: ") + listed.stores
-            if (auto) reasons += L("👀 Confirm the certifier logo on the package.", "👀 Zertifizierer-Logo auf der Packung prüfen.")
+            if (listed.note.isNotBlank()) reasons += "${listed.note}"
+            if (listed.stores.isNotBlank()) reasons += L("Sold at: ", "Erhältlich bei: ") + listed.stores
+            if (auto) reasons += L("Confirm the certifier logo on the package.", "Zertifizierer-Logo auf der Packung prüfen.")
             return ScanResult(barcode, v, product, listed, findings, reasons)
         }
 
@@ -83,9 +83,9 @@ object Analyzer {
 
         val halalLabels = product.labels.filter { it.contains("halal", true) }
         if (halalLabels.isNotEmpty()) {
-            reasons += L("🏷️ Label on pack: ", "🏷️ Siegel auf Packung: ") + halalLabels.joinToString { it.substringAfter(':').replace('-', ' ') }
-            reasons += L("👀 Confirm the certifier logo on the package.", "👀 Zertifizierer-Logo auf der Packung prüfen.")
-            if (findings.isNotEmpty()) reasons += L("⚠️ Ingredient check still flagged items below — verify.", "⚠️ Zutatenprüfung hat unten Punkte markiert — bitte prüfen.")
+            reasons += L("Label on pack: ", "Siegel auf Packung: ") + halalLabels.joinToString { it.substringAfter(':').replace('-', ' ') }
+            reasons += L("Confirm the certifier logo on the package.", "Zertifizierer-Logo auf der Packung prüfen.")
+            if (findings.isNotEmpty()) reasons += L("Ingredient check still flagged items below — verify.", "Zutatenprüfung hat unten Punkte markiert — bitte prüfen.")
             return ScanResult(barcode, Verdict.HALAL_CERTIFIED, product, null, findings, reasons)
         }
 
@@ -96,8 +96,8 @@ object Analyzer {
             else -> Verdict.NO_HARAM_FOUND
         }
         if (verdict == Verdict.NO_HARAM_FOUND) {
-            if (product.analysis.contains("en:vegan")) reasons += L("🌱 Marked vegan", "🌱 Als vegan markiert")
-            if (product.cosmetic) reasons += L("💄 Cosmetic product (Open Beauty Facts)", "💄 Kosmetikprodukt (Open Beauty Facts)")
+            if (product.analysis.contains("en:vegan")) reasons += L("Marked vegan", "Als vegan markiert")
+            if (product.cosmetic) reasons += L("Cosmetic product (Open Beauty Facts)", "Kosmetikprodukt (Open Beauty Facts)")
             reasons += L("ℹ️ No halal certificate known for this product.", "ℹ️ Kein Halal-Zertifikat für dieses Produkt bekannt.")
         }
         return ScanResult(barcode, verdict, product, null, findings, reasons)

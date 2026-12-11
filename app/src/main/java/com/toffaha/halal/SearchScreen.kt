@@ -1,5 +1,6 @@
 package com.toffaha.halal
 
+import androidx.compose.ui.graphics.Color
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -60,9 +61,9 @@ fun SearchScreen(state: AppState) {
         scope.launch {
             try {
                 found = withContext(Dispatchers.IO) { OpenFoodFacts.search(q) }
-                if (found.isEmpty() && listed.isEmpty()) msg = L("🤷 Nothing found — try German name or brand", "🤷 Nichts gefunden — deutschen Namen oder Marke versuchen")
+                if (found.isEmpty() && listed.isEmpty()) msg = L("Nothing found — try German name or brand", "Nichts gefunden — deutschen Namen oder Marke versuchen")
             } catch (e: Exception) {
-                found = emptyList(); msg = L("📶 Open Food Facts not reachable", "📶 Open Food Facts nicht erreichbar")
+                found = emptyList(); msg = L("Open Food Facts not reachable", "Open Food Facts nicht erreichbar")
             } finally { busy = false }
         }
     }
@@ -72,7 +73,7 @@ fun SearchScreen(state: AppState) {
             OutlinedTextField(
                 value = query,
                 onValueChange = { query = it },
-                label = { Text(L("🔎 Product, brand, shop or barcode", "🔎 Produkt, Marke, Laden oder Barcode")) },
+                label = { Text(L("Product, brand, shop or barcode", "Produkt, Marke, Laden oder Barcode")) },
                 singleLine = true,
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
                 keyboardActions = KeyboardActions(onSearch = { run() }),
@@ -84,7 +85,7 @@ fun SearchScreen(state: AppState) {
 
         // search the same text inside every halal source website
         if (query.isNotBlank() && state.data.resources.isNotEmpty()) {
-            Text(L("📚 Search in sources:", "📚 In Quellen suchen:"), fontSize = 13.sp, modifier = Modifier.padding(top = 8.dp))
+            Text(L("Search in sources:", "In Quellen suchen:"), fontSize = 13.sp, modifier = Modifier.padding(top = 8.dp))
             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(state.data.resources.filter { it.search.isNotBlank() }) { res ->
                     AssistChip(
@@ -99,12 +100,12 @@ fun SearchScreen(state: AppState) {
         msg?.let { Text(it, modifier = Modifier.padding(12.dp)) }
 
         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
-            if (listed.isNotEmpty()) item { Text(L("📗 Halal database", "📗 Halal-Datenbank"), fontWeight = FontWeight.Bold) }
+            if (listed.isNotEmpty()) item { Text(L("Halal database", "Halal-Datenbank"), fontWeight = FontWeight.Bold) }
             items(listed) { l ->
                 Card(Modifier.fillMaxWidth().clickable { state.lookup(l.barcode) }) {
                     Column(Modifier.padding(12.dp)) {
-                        val icon = when (l.status) { "halal" -> "✅"; "haram" -> "⛔"; else -> "🟠" }
-                        Text("$icon ${l.name}", fontWeight = FontWeight.SemiBold)
+                        Text(l.name, fontWeight = FontWeight.SemiBold)
+                        Text(when (l.status) { "halal" -> "HALAL"; "haram" -> L("NOT HALAL", "NICHT HALAL"); else -> L("DOUBTFUL", "ZWEIFELHAFT") }, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, color = Color(when (l.status) { "halal" -> 0xFF2F7A4B; "haram" -> 0xFFB3352B; else -> 0xFFA8650A }))
                         Text(
                             listOf(l.brand, l.stores.ifBlank { l.source }).filter { it.isNotBlank() }.joinToString(" · "),
                             fontSize = 13.sp, color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -112,14 +113,14 @@ fun SearchScreen(state: AppState) {
                     }
                 }
             }
-            if (found.isNotEmpty()) item { Text(L("🌐 Open Food Facts (Germany)", "🌐 Open Food Facts (Deutschland)"), fontWeight = FontWeight.Bold) }
+            if (found.isNotEmpty()) item { Text(L("Open Food Facts (Germany)", "Open Food Facts (Deutschland)"), fontWeight = FontWeight.Bold) }
             items(found) { p ->
                 val v = remember(p, state.data.rules) {
                     Analyzer.analyze(p.code, p, state.data.find(p.code), state.data.rules).verdict
                 }
                 Card(Modifier.fillMaxWidth().clickable { state.show(p) }) {
                     Row(Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
-                        Text(v.emoji, fontSize = 24.sp)
+                        LineIcon(v.icon, 24.dp, Color(v.color))
                         Spacer(Modifier.size(10.dp))
                         Column {
                             Text(p.name.ifBlank { p.code }, fontWeight = FontWeight.SemiBold)

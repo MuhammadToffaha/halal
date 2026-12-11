@@ -88,7 +88,7 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
 
     fun lookup(raw: String) {
         val code = raw.filter { it.isDigit() }
-        if (code.length < 6) { error = L("⚠️ Barcode looks invalid", "⚠️ Barcode scheint ungültig"); return }
+        if (code.length < 6) { error = L("Barcode looks invalid", "Barcode scheint ungültig"); return }
         val listed = data.find(code)
         if (listed != null) {
             // ⚡ instant answer from the on-phone list, then enrich with ingredients in the background
@@ -108,7 +108,7 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
                 result = Analyzer.analyze(code, product, listed, data.rules)
             } catch (e: Exception) {
                 if (listed != null) result = Analyzer.analyze(code, null, listed, data.rules)
-                else error = L("📶 No connection to product database — try again", "📶 Keine Verbindung zur Produktdatenbank — nochmal versuchen")
+                else error = L("No connection to product database — try again", "Keine Verbindung zur Produktdatenbank — nochmal versuchen")
             } finally {
                 loading = false
                 if (result == null) scanEpoch++
@@ -124,14 +124,14 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
 
     fun checkUpdate(manual: Boolean) {
         scope.launch {
-            if (manual) updateMsg = L("🔄 Checking…", "🔄 Prüfe…")
+            if (manual) updateMsg = L("Checking…", "Prüfe…")
             try {
                 val r = withContext(Dispatchers.IO) { Updater.latest() }
                 if (r != null && r.code > BuildConfig.VERSION_CODE) {
                     release = r; updateMsg = null
-                } else if (manual) updateMsg = L("✅ You have the latest version", "✅ Du hast die neueste Version")
+                } else if (manual) updateMsg = L("You have the latest version", "Du hast die neueste Version")
             } catch (e: Exception) {
-                if (manual) updateMsg = L("📶 Could not reach GitHub", "📶 GitHub nicht erreichbar")
+                if (manual) updateMsg = L("Could not reach GitHub", "GitHub nicht erreichbar")
             }
         }
     }
@@ -145,10 +145,10 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
                 val file = withContext(Dispatchers.IO) {
                     Updater.download(ctx, r.apkUrl) { p -> scope.launch { updateProgress = p } }
                 }
-                if (withContext(Dispatchers.IO) { Updater.install(ctx, file) }) updateMsg = L("⏳ Installing… app restarts by itself", "⏳ Installiere… App startet neu")
-                else updateMsg = L("🔓 Allow installs from Halal, then tap Update again", "🔓 Installation für Halal erlauben, dann erneut auf Update tippen")
+                if (withContext(Dispatchers.IO) { Updater.install(ctx, file) }) updateMsg = L("Installing… app restarts by itself", "Installiere… App startet neu")
+                else updateMsg = L("Allow installs from Halal, then tap Update again", "Installation für Halal erlauben, dann erneut auf Update tippen")
             } catch (e: Exception) {
-                updateMsg = L("❌ Download failed", "❌ Download fehlgeschlagen")
+                updateMsg = L("Download failed", "Download fehlgeschlagen")
             } finally {
                 updateProgress = null
             }
@@ -158,14 +158,14 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
     fun syncData() {
         scope.launch {
             val ok = data.refresh()
-            Toast.makeText(ctx, if (ok) L("✅ Data updated from GitHub", "✅ Daten von GitHub aktualisiert") else L("📶 Using offline data", "📶 Offline-Daten werden genutzt"), Toast.LENGTH_SHORT).show()
+            Toast.makeText(ctx, if (ok) L("Data updated from GitHub", "Daten von GitHub aktualisiert") else L("Using offline data", "Offline-Daten werden genutzt"), Toast.LENGTH_SHORT).show()
         }
     }
 }
 
 enum class Tab(val icon: String, private val en: String, private val de: String) {
-    SCAN("📷", "Scan", "Scannen"), SEARCH("🔎", "Search", "Suche"),
-    SETTINGS("⚙️", "Settings", "Einstellungen");
+    SCAN("scan-barcode", "Scan", "Scannen"), SEARCH("search", "Search", "Suche"),
+    SETTINGS("settings", "Settings", "Einstellungen");
 
     val label get() = L(en, de)
 }
@@ -193,18 +193,20 @@ fun HalalApp() {
         topBar = { IslamicHeader() },
         bottomBar = {
             Column {
-                Box(Modifier.fillMaxWidth().height(2.dp).background(Brush.horizontalGradient(listOf(Color.Transparent, Gold, Color.Transparent))))
-                NavigationBar(containerColor = EmeraldDeep) {
+                Box(Modifier.fillMaxWidth().height(1.dp).background(MaterialTheme.colorScheme.outlineVariant))
+                NavigationBar(containerColor = MaterialTheme.colorScheme.background, tonalElevation = 0.dp) {
                     Tab.entries.forEach { t ->
                         NavigationBarItem(
                             selected = tab == t,
                             onClick = { tab = t; showSources = false; state.close() },
-                            icon = { Text(t.icon, fontSize = 22.sp) },
+                            icon = { LineIcon(t.icon, 22.dp) },
                             label = { Text(t.label, maxLines = 1, fontSize = 12.sp, fontWeight = FontWeight.SemiBold) },
                             colors = NavigationBarItemDefaults.colors(
-                                selectedTextColor = Gold,
-                                unselectedTextColor = Color.White.copy(alpha = 0.75f),
-                                indicatorColor = Gold.copy(alpha = 0.28f),
+                                selectedIconColor = MaterialTheme.colorScheme.onSurface,
+                                selectedTextColor = MaterialTheme.colorScheme.onSurface,
+                                unselectedIconColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                                unselectedTextColor = MaterialTheme.colorScheme.onSurfaceVariant,
+                                indicatorColor = MaterialTheme.colorScheme.secondaryContainer,
                             )
                         )
                     }
@@ -232,11 +234,11 @@ fun HalalApp() {
     if (rel != null && !popDismissed && state.updateProgress == null) {
         AlertDialog(
             onDismissRequest = { popDismissed = true },
-            icon = { Text("🎁", fontSize = 34.sp) },
-            title = { Text(L("New update 1.0.${rel.code} 🎉", "Neues Update 1.0.${rel.code} 🎉"), fontWeight = FontWeight.Bold) },
+            icon = { LineIcon("gift", 28.dp) },
+            title = { Text(L("New update 1.0.${rel.code} ", "Neues Update 1.0.${rel.code} "), fontWeight = FontWeight.Bold) },
             text = { Text(L("A newer Halal Scanner is ready — update now to get the latest features.",
                 "Eine neuere Version von Halal Scanner ist bereit — jetzt aktualisieren für die neuesten Funktionen.")) },
-            confirmButton = { Button(onClick = { popDismissed = true; state.installUpdate() }) { Text(L("⬇️ Update now", "⬇️ Jetzt aktualisieren")) } },
+            confirmButton = { Button(onClick = { popDismissed = true; state.installUpdate() }) { Text(L("Update now", "Jetzt aktualisieren")) } },
             dismissButton = { TextButton(onClick = { popDismissed = true }) { Text(L("Later", "Später")) } }
         )
     }
