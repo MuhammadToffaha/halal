@@ -4,7 +4,7 @@ Imports every product sold in Germany that carries a HALAL label on
 Open Food Facts (food, supermarkets) and Open Beauty Facts (cosmetics, dm / Rossmann)
 into data/off_halal.json. Run weekly by .github/workflows/import-products.yml.
 """
-import json, os, sys, time, datetime, urllib.request, urllib.parse
+import json, os, sys, time, datetime, urllib.request, urllib.error, urllib.parse
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "off_halal.json")
 UA = "HalalScanner-import/1.0 (https://github.com/MuhammadToffaha/halal)"
@@ -26,15 +26,20 @@ STORE_NAMES = {
 }
 
 
-def get(url):
-    for attempt in range(3):
+def get(url, tries=4):
+    for attempt in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=90) as r:
                 return json.load(r)
+        except urllib.error.HTTPError as e:
+            print(f"  retry {attempt + 1}: {e}", file=sys.stderr)
+            if e.code in (400, 401, 403, 404):
+                break  # endpoint refuses this request — no point retrying
+            time.sleep(30 * (attempt + 1))  # 429 / 5xx: OFF is busy, wait longer
         except Exception as e:
             print(f"  retry {attempt + 1}: {e}", file=sys.stderr)
-            time.sleep(20 * (attempt + 1))
+            time.sleep(30 * (attempt + 1))
     raise RuntimeError("failed: " + url)
 
 
@@ -93,25 +98,42 @@ def parse_page(d):
 
 
 def fetch(name, base):
+    """Returns (items, complete). A page that fails on every endpoint is retried once
+    after a pause; if it still fails the import stops early and complete=False."""
     items, page, pages, method = [], 1, 1, None
+    complete = True
     while page <= pages:
-        prods, count = [], 0
-        candidates = page_urls(base, page)
-        if method:
-            candidates = [c for c in candidates if c[0] == method]
-        for m, url in candidates:
-            try:
-                prods, count = parse_page(get(url))
-            except Exception as e:
-                warn(f"{name} {m} failed: {e}")
-                continue
-            if prods or method:
-                method = m
+        prods, count, ok, answered = [], 0, False, False
+        for round_ in range(2):
+            candidates = page_urls(base, page)
+            if method:  # the endpoint that worked first, then the others as fallback
+                candidates.sort(key=lambda c: c[0] != method)
+            for m, url in candidates:
+                try:
+                    prods, count = parse_page(get(url))
+                except Exception as e:
+                    warn(f"{name} {m} page {page} failed: {e}")
+                    continue
+                answered = True
+                if prods or (method and m == method):
+                    method = method or m
+                    ok = True
+                    break
+                warn(f"{name} {m}: 0 results")
+            if ok or page == 1:
                 break
-            warn(f"{name} {m}: 0 results")
+            print(f"{name}: page {page} failed everywhere — waiting 2 min and trying again")
+            time.sleep(120)
         if page == 1:
+            if not ok and not answered:
+                warn(f"{name}: no endpoint answered — keeping older products")
+                complete = False
             print(f"::notice::{name}: method={method} count={count}")
-        pages = max(1, -(-count // PAGE_SIZE))
+            pages = max(1, -(-count // PAGE_SIZE))
+        elif not ok:
+            warn(f"{name}: stopped at page {page}/{pages} — keeping older products for the rest")
+            complete = False
+            break
         print(f"{name}: page {page}/{pages} ({count} total)")
         for p in prods:
             code = str(p.get("code") or "").strip()
@@ -133,20 +155,33 @@ def fetch(name, base):
             break
         page += 1
         time.sleep(SLEEP)
-    return items
+    return items, complete
 
 
 def main():
-    all_items, stats = {}, {}
+    all_items, stats, complete = {}, {}, True
     for name, base in SOURCES:
         try:
-            items = fetch(name, base)
+            items, done = fetch(name, base)
         except Exception as e:
             warn(f"{name} failed: {e}")
-            items = []
+            items, done = [], False
+        complete = complete and done
         stats[name] = len(items)
         for it in items:
             all_items.setdefault(it["barcode"], it)
+
+    old = []
+    if os.path.exists(OUT):
+        old = json.load(open(OUT, encoding="utf-8")).get("products", [])
+    if not complete:
+        # partial run (OFF busy): never lose products — keep the older ones we could not refresh
+        kept = 0
+        for it in old:
+            if it.get("barcode") and it["barcode"] not in all_items:
+                all_items[it["barcode"]] = it
+                kept += 1
+        print(f"::notice::partial import — kept {kept} older products")
 
     products = sorted(all_items.values(), key=lambda x: (x["brand"].lower(), x["name"].lower()))
     by_store = {}
@@ -158,9 +193,6 @@ def main():
     if not products:
         print("::error::0 products imported — all search endpoints failed")
         sys.exit(1)
-    old = []
-    if os.path.exists(OUT):
-        old = json.load(open(OUT, encoding="utf-8")).get("products", [])
     if len(products) < 0.5 * len(old):
         print(f"❌ only {len(products)} products vs {len(old)} before — keeping old file")
         sys.exit(1)

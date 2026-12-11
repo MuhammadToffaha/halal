@@ -1,5 +1,5 @@
 {
-  "version": "2026-10-21",
+  "version": "2026-12-11",
   "_help": "Ingredient rules. match: text contained in the ingredient list (lowercase). '=word' = whole word only. except: phrases removed before matching. vegan_ok: skip rule if product is marked vegan/vegetarian on Open Food Facts. Edit on GitHub -> app picks it up automatically. cosmetic_level: level used for cosmetics (Open Beauty Facts). label_de / note_de: German texts.",
   "rules": [
     {
@@ -492,6 +492,74 @@
       "except": [],
       "label_de": "Insekten",
       "note_de": "Insekten-Zutaten sind unter den Rechtsschulen umstritten."
+    },
+    {
+      "id": "polysorbates",
+      "level": "doubtful",
+      "label": "Polysorbates / polyoxyethylene esters",
+      "note": "E430–E436 are made from fatty acids (often stearic) that can come from animal fat unless stated plant-based.",
+      "match": [
+        "=e430",
+        "=e431",
+        "=e432",
+        "=e433",
+        "=e434",
+        "=e435",
+        "=e436",
+        "polysorbat",
+        "polysorbate",
+        "polyoxyethylen"
+      ],
+      "except": [],
+      "vegan_ok": true,
+      "cosmetic_level": "doubtful",
+      "label_de": "Polysorbate (evtl. tierisch)",
+      "note_de": "E430–E436 werden aus Fettsäuren hergestellt, die aus tierischem Fett stammen können, wenn nicht pflanzlich angegeben."
+    },
+    {
+      "id": "collagen-casing",
+      "level": "doubtful",
+      "label": "Collagen / natural casing",
+      "note": "Collagen and natural sausage casings are usually from pork or non-halal slaughtered cattle/sheep unless certified halal.",
+      "match": [
+        "kollagen",
+        "collagen",
+        "naturdarm",
+        "saitling",
+        "=darm"
+      ],
+      "except": [
+        "halal-kollagen",
+        "halal kollagen",
+        "kollagen (halal",
+        "halal collagen",
+        "pflanzliches kollagen",
+        "vegan collagen"
+      ],
+      "vegan_ok": true,
+      "label_de": "Kollagen / Naturdarm",
+      "note_de": "Kollagen und Naturdarm stammen meist vom Schwein oder nicht halal geschlachteten Rind/Schaf, wenn nicht halal-zertifiziert."
+    },
+    {
+      "id": "flavour-enhancers-animal",
+      "level": "doubtful",
+      "label": "Flavour enhancers E627 / E631 / E635",
+      "note": "Inosinate/guanylate can be made from meat or fish; usually fermented from plants — ask the maker if unsure.",
+      "match": [
+        "=e627",
+        "=e631",
+        "=e635",
+        "inosinat",
+        "guanylat",
+        "ribonukleotid",
+        "inosinate",
+        "guanylate",
+        "ribonucleotide"
+      ],
+      "except": [],
+      "vegan_ok": true,
+      "label_de": "Geschmacksverstärker E627 / E631 / E635",
+      "note_de": "Inosinat/Guanylat kann aus Fleisch oder Fisch stammen; meist pflanzlich fermentiert — im Zweifel Hersteller fragen."
     }
   ]
 }

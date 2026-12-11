@@ -4,16 +4,37 @@
     {
       "name": "Halal Control GmbH",
       "country": "🇩🇪",
-      "description": "German halal certification body (Rüsselsheim). Certifies many German food producers.",
+      "description": "German halal certification body (Rüsselsheim, since 2001). Food (except meat), chemicals, cosmetics, pharma. Accredited e.g. by Turkey's HAK and Saudi SFDA.",
       "url": "https://www.halalcontrol.de",
       "search": "https://www.google.com/search?q=%22Halal+Control%22+{q}"
     },
     {
       "name": "HQC – Halal Quality Control",
       "country": "🇳🇱",
-      "description": "European halal certifier active in NL, DE and across the EU.",
+      "description": "European halal certifier with a German GmbH; listed as active by Saudi SFDA.",
       "url": "https://hqc.eu/en",
       "search": "https://www.google.com/search?q=site%3Ahqc.eu+{q}"
+    },
+    {
+      "name": "EHZ – Europäisches Halal Zertifizierungsinstitut",
+      "country": "🇩🇪",
+      "description": "Non-profit halal certifier in Cologne. Accredited by Turkey's HAK (OIC/SMIIC) since Sept 2025.",
+      "url": "https://www.eurohalal.eu",
+      "search": "https://www.google.com/search?q=%22EHZ%22+halal+{q}"
+    },
+    {
+      "name": "IIDC – Islamic Information Documentation and Certification",
+      "country": "🇦🇹",
+      "description": "Austrian certifier with a German branch (Straubing). HAK, GAC and SFDA accredited.",
+      "url": "https://www.iidc.eu",
+      "search": "https://www.google.com/search?q=%22IIDC%22+halal+{q}"
+    },
+    {
+      "name": "HCS – Halal Certification Services",
+      "country": "🇨🇭",
+      "description": "Swiss certifier (since 1987) with German clients; recognised by JAKIM, MUI and MUIS.",
+      "url": "https://www.halalcs.org",
+      "search": "https://www.google.com/search?q=%22Halal+Certification+Services%22+{q}"
     },
     {
       "name": "HFCE – Halal Food Council of Europe",
@@ -35,6 +56,34 @@
       "description": "Fatwas for Muslims in Europe (e.g. on gelatine, alcohol traces, E-numbers).",
       "url": "https://www.e-cfr.org",
       "search": "https://www.google.com/search?q=site%3Ae-cfr.org+{q}"
+    },
+    {
+      "name": "HalalCheck.net",
+      "country": "🇩🇪",
+      "description": "German volunteer product search: makers asked directly about animal & alcohol ingredients. Traffic-light system; meat products not included.",
+      "url": "https://www.halalcheck.net",
+      "search": "https://www.google.com/search?q=site%3Ahalalcheck.net+{q}"
+    },
+    {
+      "name": "Halal Zulal",
+      "country": "🇩🇪",
+      "description": "App for Muslims in Germany: verdict on German food products by barcode (iOS / Android).",
+      "url": "https://apps.apple.com/app/id1262753032",
+      "search": ""
+    },
+    {
+      "name": "Verbraucherzentrale – Halal essen",
+      "country": "🇩🇪",
+      "description": "German consumer centre guide: what is haram/doubtful (gelatine, alcohol in flavours, E471, juice clarified with gelatine).",
+      "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/kennzeichnung-und-inhaltsstoffe/halal-essen-wann-ist-ein-produkt-halal-12283",
+      "search": ""
+    },
+    {
+      "name": "HAK – halal certifiers in Germany",
+      "country": "🇹🇷",
+      "description": "Turkish Halal Accreditation Agency's list of German certifiers (HC, IIDC accredited; ~27 halal marks on the German market).",
+      "url": "https://english.hak.gov.tr/international-relations/country-based-regulations/europe/germany",
+      "search": ""
     },
     {
       "name": "Open Food Facts",
