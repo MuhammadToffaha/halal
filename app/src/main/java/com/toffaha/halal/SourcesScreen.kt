@@ -75,6 +75,7 @@ fun SourcesScreen(state: AppState, onBack: () -> Unit) {
 @Composable
 fun UpdateBanner(state: AppState) {
     val r = state.release ?: return
+    if (state.updateProgress == null && state.updateMsg == null) return   // silent unless you started it
     Surface(color = Color(0xFFFFF3CD), modifier = Modifier.fillMaxWidth()) {
         Column(Modifier.padding(horizontal = 12.dp, vertical = 6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {

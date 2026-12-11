@@ -61,7 +61,12 @@ class MainActivity : ComponentActivity() {
     override fun onStop() {
         super.onStop()
         AppPrefs.inForeground = false
-        // 🤫 updates: checked once a day in the background (UpdateWorker.schedule)
+        // 🤫 silent update right after leaving the app (at most once an hour), plus the daily check
+        val p = getSharedPreferences("silent-update", MODE_PRIVATE)
+        if (System.currentTimeMillis() - p.getLong("at", 0) > 3_600_000) {
+            p.edit().putLong("at", System.currentTimeMillis()).apply()
+            UpdateWorker.runSoon(this)
+        }
     }
 }
 
@@ -178,7 +183,6 @@ fun HalalApp() {
     val state = remember { AppState(ctx.applicationContext, scope) }
     var tab by remember { mutableStateOf(Tab.SCAN) }
     var showSources by remember { mutableStateOf(false) }
-    var popDismissed by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         state.data.loadLocal()
@@ -229,17 +233,5 @@ fun HalalApp() {
         }
     }
 
-    // 🎁 small pop-up on app start when a new version exists
-    val rel = state.release
-    if (rel != null && !popDismissed && state.updateProgress == null) {
-        AlertDialog(
-            onDismissRequest = { popDismissed = true },
-            icon = { LineIcon("gift", 28.dp) },
-            title = { Text(L("New update 1.0.${rel.code} ", "Neues Update 1.0.${rel.code} "), fontWeight = FontWeight.Bold) },
-            text = { Text(L("A newer Halal Scanner is ready — update now to get the latest features.",
-                "Eine neuere Version von Halal Scanner ist bereit — jetzt aktualisieren für die neuesten Funktionen.")) },
-            confirmButton = { Button(onClick = { popDismissed = true; state.installUpdate() }) { Text(L("Update now", "Jetzt aktualisieren")) } },
-            dismissButton = { TextButton(onClick = { popDismissed = true }) { Text(L("Later", "Später")) } }
-        )
-    }
+    // updates are silent: downloaded and installed in the background after you leave the app
 }
