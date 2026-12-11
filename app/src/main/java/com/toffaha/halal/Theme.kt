@@ -35,10 +35,11 @@ import androidx.compose.ui.unit.sp
 import kotlin.math.cos
 import kotlin.math.sin
 
-// Direction: a German supermarket shelf label. Neutral greys; colour lives only in the verdict stamp.
+// Direction: a German supermarket shelf label under a halal-green band with a gold star. Verdict colours: green halal, amber doubtful, red haram.
 val Emerald = Color(0xFF2F7A4B)
 val EmeraldDeep = Color(0xFF1C1D1B)
-val Gold = Color(0xFF8A8A84)
+val Gold = Color(0xFFD4AF37)
+val HalalGreen = Color(0xFF1E6B47)
 val GoldSoft = Color(0xFFEDEDEA)
 val Cream = Color(0xFFF4F4F2)
 val Ink = Color(0xFF1C1D1B)
@@ -50,9 +51,9 @@ val Green = Emerald
 fun HalalTheme(content: @Composable () -> Unit) {
     val scheme = if (isSystemInDarkTheme())
         darkColorScheme(
-            primary = Color(0xFFECECE9), onPrimary = Color(0xFF161715),
+            primary = Color(0xFF7CC9A0), onPrimary = Color(0xFF06231A),
             secondary = Color(0xFFA9A9A3), onSecondary = Color(0xFF161715),
-            secondaryContainer = Color(0xFF2A2B28), onSecondaryContainer = Color(0xFFECECE9),
+            secondaryContainer = Color(0xFF1D3A2B), onSecondaryContainer = Color(0xFFCFEBDC),
             background = Color(0xFF161715), surface = Color(0xFF161715), onSurface = Color(0xFFECECE9), onBackground = Color(0xFFECECE9),
             surfaceVariant = Color(0xFF1F201E), onSurfaceVariant = Color(0xFFA9A9A3),
             surfaceContainer = Color(0xFF1F201E),
@@ -60,9 +61,9 @@ fun HalalTheme(content: @Composable () -> Unit) {
         )
     else
         lightColorScheme(
-            primary = Ink, onPrimary = Color.White,
+            primary = HalalGreen, onPrimary = Color.White,
             secondary = Color(0xFF5E5F5A), onSecondary = Color.White,
-            secondaryContainer = Color(0xFFE6E6E2), onSecondaryContainer = Ink,
+            secondaryContainer = Color(0xFFD7EBDF), onSecondaryContainer = Color(0xFF0E3B25),
             background = Cream, surface = Cream, onSurface = Ink, onBackground = Ink,
             surfaceVariant = Color.White, onSurfaceVariant = Color(0xFF5E5F5A),
             surfaceContainer = Color.White,
@@ -119,18 +120,17 @@ fun GoldDivider(modifier: Modifier = Modifier) {
     Box(modifier.fillMaxWidth().height(1.dp).background(MaterialTheme.colorScheme.outlineVariant))
 }
 
-/** Header: flat, the 8-point star as a one-colour mark, the name, the basmala in quiet text */
+/** Header: flat halal-green band, the 8-point star in gold, the name, the basmala */
 @Composable
 fun IslamicHeader() {
-    Column(Modifier.fillMaxWidth().background(MaterialTheme.colorScheme.background).statusBarsPadding()) {
+    Column(Modifier.fillMaxWidth().background(HalalGreen).statusBarsPadding()) {
         Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-            StarOrnament(16.dp, Emerald)
+            StarOrnament(16.dp, Gold)
             Spacer(Modifier.width(8.dp))
-            Text("Halal Scanner", color = MaterialTheme.colorScheme.onBackground, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
+            Text("Halal Scanner", color = Color.White, fontSize = 18.sp, fontWeight = FontWeight.SemiBold)
             Spacer(Modifier.weight(1f))
-            Text("بسم الله الرحمن الرحيم", color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
+            Text("بسم الله الرحمن الرحيم", color = Color.White.copy(alpha = 0.8f), fontSize = 13.sp)
         }
-        Box(Modifier.fillMaxWidth().height(1.dp).background(MaterialTheme.colorScheme.outlineVariant))
     }
 }
 
