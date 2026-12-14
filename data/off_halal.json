@@ -1,21 +1,21 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-14",
 "_help": "AUTO-GENERATED weekly from Open Food Facts / Open Beauty Facts (products sold in Germany with a halal label). Do not edit — put your own corrections in products.json (it wins).",
 "stats": {
-"total": 1022,
+"total": 1023,
 "by_source": {
 "Open Food Facts": 1000,
 "Open Beauty Facts": 0
 },
 "by_store": {
 "Edeka": 37,
-"Carrefour": 33,
+"Carrefour": 34,
 "Rewe": 24,
 "Delhaize": 24,
 "Jumbo": 21,
-"Kaufland": 19,
+"Kaufland": 20,
+"Woolworths": 16,
 "Colruyt": 16,
-"Woolworths": 15,
 "Amazon": 15,
 "Netto": 15,
 "Coles": 15,
@@ -26,16 +26,6 @@
 }
 },
 "products": [
-{
-"barcode": "4003573488509",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4003573488509",
-"stores": ""
-},
 {
 "barcode": "4260059989053",
 "name": "",
@@ -217,46 +207,6 @@
 "stores": ""
 },
 {
-"barcode": "8759470017156",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8759470017156",
-"stores": ""
-},
-{
-"barcode": "8600104007459",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8600104007459",
-"stores": ""
-},
-{
-"barcode": "8683985395211",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8683985395211",
-"stores": ""
-},
-{
-"barcode": "8690146653813",
-"name": "",
-"brand": "",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8690146653813",
-"stores": ""
-},
-{
 "barcode": "7258894000009",
 "name": "",
 "brand": "",
@@ -324,6 +274,56 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8438001616555",
+"stores": ""
+},
+{
+"barcode": "4003573488509",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4003573488509",
+"stores": ""
+},
+{
+"barcode": "8759470017156",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8759470017156",
+"stores": ""
+},
+{
+"barcode": "8600104007459",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8600104007459",
+"stores": ""
+},
+{
+"barcode": "8683985395211",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8683985395211",
+"stores": ""
+},
+{
+"barcode": "8690146653813",
+"name": "",
+"brand": "",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8690146653813",
 "stores": ""
 },
 {
@@ -2337,16 +2337,6 @@
 "stores": ""
 },
 {
-"barcode": "8076802085981",
-"name": "Barilla Fusilli",
-"brand": "Barilla",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8076802085981",
-"stores": "Coles, Continente, Kaufland, Lidl, Pingo Doce"
-},
-{
 "barcode": "8076802085738",
 "name": "Barilla Penne Rigate Nº73",
 "brand": "Barilla",
@@ -2445,6 +2435,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8076809513692",
 "stores": "Michus Supermercados, Netto, Carrefour Fr, Coles, Coop, Franprix"
+},
+{
+"barcode": "8076802085981",
+"name": "Unbekannt Vorrat Barilla Collezione Fusilli Nº98 italienisch Nudeln 500 g pack 1.00€ 1kg 1,99€",
+"brand": "Barilla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8076802085981",
+"stores": "Coles, Continente, Kaufland, Lidl, Pingo Doce"
 },
 {
 "barcode": "8690146160236",
@@ -2562,7 +2562,7 @@
 "brand": "Ben & Jerry's",
 "status": "halal",
 "source": "Halal label (Open Food Facts)",
-"note": "",
+"note": "Certifier: halal food authority",
 "url": "https://world.openfoodfacts.org/product/8711327370708",
 "stores": "Jumbo"
 },
@@ -5277,16 +5277,6 @@
 "stores": ""
 },
 {
-"barcode": "4008460254144",
-"name": "Geflügel Wiener",
-"brand": "Kamar",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4008460254144",
-"stores": ""
-},
-{
 "barcode": "4008460254533",
 "name": "Geflügel Wiener",
 "brand": "Kamar",
@@ -5294,6 +5284,16 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4008460254533",
+"stores": ""
+},
+{
+"barcode": "4008460254144",
+"name": "Geflügel Wiener",
+"brand": "Kamar",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4008460254144",
 "stores": ""
 },
 {
@@ -5817,16 +5817,6 @@
 "stores": ""
 },
 {
-"barcode": "41015476",
-"name": "Marmorkuchen",
-"brand": "Kuchenmeister",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/41015476",
-"stores": ""
-},
-{
 "barcode": "41015445",
 "name": "Marmorkuchen",
 "brand": "Kuchenmeister",
@@ -5835,6 +5825,16 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/41015445",
 "stores": "Netto, Tmarket"
+},
+{
+"barcode": "41015476",
+"name": "Marmorkuchen",
+"brand": "Kuchenmeister",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/41015476",
+"stores": ""
 },
 {
 "barcode": "41015414",
@@ -6897,6 +6897,16 @@
 "stores": "Coles"
 },
 {
+"barcode": "8852018101024",
+"name": "MIXED",
+"brand": "Mum's Choice",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/8852018101024",
+"stores": "Jumbo"
+},
+{
 "barcode": "4251313830013",
 "name": "Haselnuss",
 "brand": "My Choco",
@@ -7417,6 +7427,16 @@
 "stores": "Ica, Kaufland, Spar"
 },
 {
+"barcode": "3850104050572",
+"name": "Ajvar, Scharf",
+"brand": "Podravka",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/3850104050572",
+"stores": "Tommy"
+},
+{
 "barcode": "3850104008597",
 "name": "Gewürze - Vegeta - Würzmischung mit Gemüse",
 "brand": "Podravka",
@@ -7455,16 +7475,6 @@
 "note": "",
 "url": "https://world.openfoodfacts.org/product/3856020259945",
 "stores": ""
-},
-{
-"barcode": "3850104050572",
-"name": "Podravka Ajvar Scharf",
-"brand": "Podravka",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/3850104050572",
-"stores": "Tommy"
 },
 {
 "barcode": "3856020214937",
@@ -8797,6 +8807,16 @@
 "stores": ""
 },
 {
+"barcode": "7312930002201",
+"name": "ALDI Nord Almondy Schokoladentorte Toblerone 400g 1kg",
+"brand": "Toblerone",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/7312930002201",
+"stores": "Carrefour, Hofer, Kaufland, Woolworths"
+},
+{
 "barcode": "7622201437336",
 "name": "Orange Twist",
 "brand": "Toblerone",
@@ -9537,26 +9557,6 @@
 "stores": ""
 },
 {
-"barcode": "4027394005370",
-"name": "SUCUK",
-"brand": "Yayla",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4027394005370",
-"stores": ""
-},
-{
-"barcode": "4027394050721",
-"name": "Sucuk",
-"brand": "Yayla",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/4027394050721",
-"stores": ""
-},
-{
 "barcode": "4027394050806",
 "name": "Sucuk",
 "brand": "Yayla",
@@ -9574,6 +9574,26 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/4027394005424",
+"stores": ""
+},
+{
+"barcode": "4027394005370",
+"name": "SUCUK",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394005370",
+"stores": ""
+},
+{
+"barcode": "4027394050721",
+"name": "Sucuk",
+"brand": "Yayla",
+"status": "halal",
+"source": "Halal label (Open Food Facts)",
+"note": "",
+"url": "https://world.openfoodfacts.org/product/4027394050721",
 "stores": ""
 },
 {
@@ -9774,16 +9794,6 @@
 "source": "Halal label (Open Food Facts)",
 "note": "",
 "url": "https://world.openfoodfacts.org/product/8852018101062",
-"stores": "Jumbo"
-},
-{
-"barcode": "8852018101024",
-"name": "Yum Yum Hühnergeschmack",
-"brand": "Yum Yum",
-"status": "halal",
-"source": "Halal label (Open Food Facts)",
-"note": "",
-"url": "https://world.openfoodfacts.org/product/8852018101024",
 "stores": "Jumbo"
 },
 {
