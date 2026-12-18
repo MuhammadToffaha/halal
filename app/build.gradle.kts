@@ -82,6 +82,8 @@ dependencies {
 
     // On-device barcode reading (model bundled, works offline)
     implementation("com.google.mlkit:barcode-scanning:17.3.0")
+    // On-device text reading for 📸 photo check of ingredient lists (model bundled, works offline)
+    implementation("com.google.mlkit:text-recognition:16.0.1")
 
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 }

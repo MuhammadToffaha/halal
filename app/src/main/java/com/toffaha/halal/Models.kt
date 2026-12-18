@@ -87,6 +87,11 @@ data class ScanResult(
     val listed: Listed?,
     val findings: List<Finding>,
     val reasons: List<String>,
+    /** 📸 verdict made from a photo of the label (text read on the phone) */
+    val photo: Boolean = false,
+    val photoText: String = "",
+    /** possible database matches found in the background from the name on the photo */
+    val matches: List<Product> = emptyList(),
 )
 
 // ---------- JSON helpers ----------

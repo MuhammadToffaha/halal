@@ -74,7 +74,7 @@ fun ResultScreen(r: ScanResult, state: AppState) {
             Column(Modifier.padding(16.dp)) {
                 Text("$name", fontWeight = FontWeight.Bold, fontSize = 18.sp)
                 if (brand.isNotBlank()) Text("$brand")
-                Text("${r.barcode}", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(if (r.barcode == "📸") L("📸 From photo", "📸 Aus Foto") else "${r.barcode}", color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
         }
 
@@ -107,7 +107,10 @@ fun ResultScreen(r: ScanResult, state: AppState) {
             }
         }
 
-        r.product?.ingredients?.takeIf { it.isNotBlank() }?.let { ing ->
+        if (r.photo) PhotoDetails(r, state)
+        else if (r.verdict == Verdict.NOT_FOUND || r.verdict == Verdict.UNKNOWN) PhotoInvite(state, r.barcode)
+
+        if (!r.photo) r.product?.ingredients?.takeIf { it.isNotBlank() }?.let { ing ->
             Card(Modifier.fillMaxWidth(), border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant), colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)) {
                 Column(Modifier.padding(16.dp)) {
                     TextButton(onClick = { showIngredients = !showIngredients }) {
@@ -122,7 +125,7 @@ fun ResultScreen(r: ScanResult, state: AppState) {
             Text(L("Scan next product", "Nächstes Produkt scannen"), fontSize = 16.sp)
         }
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
-            OutlinedButton(onClick = { ctx.openUrl(OpenFoodFacts.productUrl(r.barcode, r.product?.cosmetic == true)) }, modifier = Modifier.weight(1f)) {
+            if (r.barcode != "📸") OutlinedButton(onClick = { ctx.openUrl(OpenFoodFacts.productUrl(r.barcode, r.product?.cosmetic == true)) }, modifier = Modifier.weight(1f)) {
                 Text(if (r.product?.cosmetic == true) "Beauty Facts" else "Food Facts")
             }
             OutlinedButton(onClick = { ctx.openUrl(reportUrl(r)) }, modifier = Modifier.weight(1f)) {

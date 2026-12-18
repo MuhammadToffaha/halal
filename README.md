@@ -24,6 +24,13 @@ This GitHub repo is the **central place** for everything: code, halal database, 
 
 > ⚖️ Guidance only. Certified status always comes from the certifier (Halal Control, HQC, HFCE …).
 
+## 📸 Not found? Take a photo
+- On the scan screen, or on a "not found / unknown" result: **📸 Photo of ingredients** (or pick from the gallery)
+- The phone reads the label itself (ML Kit text recognition, offline) → cuts out the *Zutaten* list → checks it with `data/rules.json`
+- A barcode in the photo is looked up as usual; the word "halal" on the pack is shown (confirm the certifier logo)
+- 🔎 In the background the product name is searched in Open Food Facts → "Maybe it is one of these?"
+- Misread word? Fix the text and tap **Check again**
+
 ## 🗂️ Repo layout
 ```
 data/products.json    📗 verified products  (edit → app syncs live, no new APK)

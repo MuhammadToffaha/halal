@@ -121,6 +121,51 @@ class AppState(private val ctx: Context, private val scope: CoroutineScope) {
         }
     }
 
+    /** 📸 check a product from a photo of its label (barcode = the one that was not found, if any) */
+    fun photoCheck(uri: Uri, barcode: String = "") {
+        scope.launch {
+            loading = true; error = null; result = null
+            try {
+                val read = withContext(Dispatchers.IO) { PhotoCheck.read(ctx, uri) }
+                if (read.text.isBlank() && read.barcode == null) {
+                    error = L("Could not read text — take the photo closer, sharp and with good light", "Kein Text erkannt — näher, scharf und hell fotografieren")
+                    return@launch
+                }
+                val code = read.barcode ?: barcode
+                // a barcode in the photo that we know → normal answer, photo text as fallback ingredients
+                val listed = if (code.isNotBlank()) data.find(code) else null
+                val dbProduct = if (code.isNotBlank() && read.barcode != null && read.barcode != barcode)
+                    runCatching { withContext(Dispatchers.IO) { OpenFoodFacts.product(code) } }.getOrNull() else null
+                if (listed != null || (dbProduct != null && dbProduct.ingredients.isNotBlank())) {
+                    result = Analyzer.analyze(code, dbProduct, listed, data.rules); return@launch
+                }
+                showPhoto(code, read.text)
+                // 🔎 background: look for the product by the name on the label
+                val q = PhotoCheck.nameGuess(read.text)
+                if (q.length >= 4) {
+                    val found = runCatching { withContext(Dispatchers.IO) { OpenFoodFacts.search(q) } }.getOrDefault(emptyList())
+                        .filter { it.ingredients.isNotBlank() || it.labels.any { l -> l.contains("halal", true) } }.take(5)
+                    if (found.isNotEmpty() && result?.photo == true) result = result?.copy(matches = found)
+                }
+            } catch (e: Exception) {
+                error = L("Photo check failed: ", "Foto-Prüfung fehlgeschlagen: ") + (e.message ?: e.javaClass.simpleName)
+            } finally {
+                loading = false
+                if (result == null) scanEpoch++
+            }
+        }
+    }
+
+    /** verdict from label text (also used after the user corrects the read text) */
+    fun showPhoto(code: String, text: String) {
+        val product = PhotoCheck.productFrom(code, text)
+        val r = Analyzer.analyze(code.ifBlank { "📸" }, product, null, data.rules)
+        val reasons = mutableListOf(L("📸 Checked from your photo of the label — check the read text below.", "📸 Aus deinem Foto der Packung geprüft — erkannten Text unten prüfen."))
+        if (product.labels.isNotEmpty()) reasons += L("The word “halal” was read on the pack — confirm the certifier logo.", "Das Wort „Halal“ steht auf der Packung — Zertifizierer-Logo prüfen.")
+        reasons += r.reasons.filterNot { it.startsWith(L("Label on pack: ", "Siegel auf Packung: ")) }
+        result = r.copy(reasons = reasons, photo = true, photoText = text, matches = result?.matches ?: emptyList())
+    }
+
     fun show(p: Product) {
         result = Analyzer.analyze(p.code, p, data.find(p.code), data.rules)
     }

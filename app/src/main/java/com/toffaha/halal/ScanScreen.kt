@@ -156,6 +156,8 @@ fun ScanScreen(state: AppState) {
             )
             Button(onClick = { state.lookup(manual) }, enabled = manual.length >= 6) { Text(L("Check", "Prüfen")) }
         }
+        // 📸 no barcode / not found: check from a photo of the ingredient list
+        Column(Modifier.padding(start = 12.dp, end = 12.dp, bottom = 12.dp)) { PhotoButtons(state) }
     }
 }
 
